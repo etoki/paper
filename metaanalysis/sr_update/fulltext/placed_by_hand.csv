@@ -1,7 +1,7 @@
 file,record_id,matched_by,also_placed_as,note
 10.4018@ijhcitp.2016070103.pdf,R07357,doi,,
 383009-1104717-1-SM.pdf,R00963,doi,,
-Academic_success_online_The_mediating_role_of_self.pdf,R05708,title,,
+Academic_success_online_The_mediating_role_of_self.pdf,R00042,"title (longer title contains the first match)",,"first placed under R05708, whose whole title 'Personality and Academic Performance' is a phrase inside this paper's title. R00042's own title missed because the PDF prints 'self-e cacy'. Found by an extraction subagent; place_pdfs now prefers the longer title."
 BIGFIVEPERSONALITYTRAITSANDSTUDENTSSATISFACTIONWITHSOAL.pdf,R06026,doi,,
 BesserFlettZeigler-Hill2020.pdf,R06745,doi,,
 COVID_19_Mental_Health_and_Academic_Perf.pdf,R02008,doi,,
@@ -147,7 +147,7 @@ risenga-2010-attributes-of-students-success-and-failure-in-typical-odl-instituti
 1981-1802-eq-60-64-e28633.pdf,R06899,title (by hand),,
 EJ1163190.pdf,R00060,doi,,already present; left in place
 EJ1299693.pdf,R00099,title (by hand),,
-P05.pdf,R02570,title (by hand),,
+P05.pdf,,"wrong paper",,"mapped to R02570 by hand and that was wrong: the file is Aretoulis et al. INTED2024, a different report of the same project, and belongs to no record. Moved to wrong_paper/P05_Aretoulis_INTED2024.pdf."
 Towards_Actionable_Learning_Analytics_Us.pdf,R00117,title (by hand),,
 "weiser et al-participation in synchronous elearning, published, tihe 2018.pdf",R08588,title (by hand),,
 Maltsev2021-1.doc,R08643,"title (by hand, .doc)",,"author manuscript in .doc; converted to PDF with textutil + PyMuPDF. Table cells run together with no delimiters (e.g. Extroversion0,7*0,00,0), and the tables are a factor matrix and a regression on factors, not trait-level statistics."
@@ -155,3 +155,5 @@ Maltsev2021-1.doc,R08643,"title (by hand, .doc)",,"author manuscript in .doc; co
 (twin of R06899.pdf),R08598,same paper (by hand),R06899,Scholar record carries the English translation of the Portuguese title; dedup did not catch it
 (twin of R00019.pdf),R00175,same paper (by hand),R00019,"same title and year; the twin's PDF came from the automatic fetch, so place_pdfs never ran its duplicate copy"
 (twin of R05899.pdf),R08568,same paper (by hand),R05899,"same title and year; the twin's PDF came from the automatic fetch, so place_pdfs never ran its duplicate copy"
+Academic_success_online_The_mediating_role_of_self.pdf,R00042,"title (longer title contains the first match)",,"first placed under R05708, whose whole title 'Personality and Academic Performance' is a phrase inside this paper's title. R00042's own title missed because the PDF prints 'self-e cacy'. Found by an extraction subagent; place_pdfs now prefers the longer title."
+EJ1163190.pdf,R00060,doi,,already present; left in place

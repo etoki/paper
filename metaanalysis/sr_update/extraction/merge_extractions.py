@@ -57,6 +57,8 @@ def num(v):
 def check(name):
     inp = read_jsonl(HERE / "batches" / f"{name}.jsonl")
     out_path = HERE / "extractions" / f"{name}.jsonl"
+    if not inp:
+        return inp, {}, []          # an emptied batch file, e.g. a duplicate
     if not out_path.exists():
         return inp, {}, [f"{name}: no extractions file"]
     out = read_jsonl(out_path)
@@ -71,7 +73,9 @@ def check(name):
             problems.append(f"{where} bad ft_decision {d!r}")
         if d == "exclude" and o.get("ft_reason") not in CODES:
             problems.append(f"{where} exclude without a valid reason")
-        if d != "exclude" and o.get("ft_reason"):
+        # An unclear record may say why it is unclear; include may not,
+        # because the reason field is where the E-code lives.
+        if d in ("include", "include_with_caveat") and o.get("ft_reason"):
             problems.append(f"{where} reason given for {d}")
         if d == "include_with_caveat" and not (o.get("caveat") or "").strip():
             problems.append(f"{where} include_with_caveat without a caveat")
@@ -89,8 +93,14 @@ def check(name):
                 problems.append(f"{where} {k} = {v} is outside -1 to 1")
         for k in ("n_total", "n_analyzed", "n_for_correlations"):
             v = num(f.get(k))
-            if v is not None and (v < 10 or v != int(v)):
-                problems.append(f"{where} {k} = {f.get(k)!r} is not a count of 10 or more")
+            if v is None or v == int(v) and v >= 10:
+                continue
+            # The registered minimum of 10 is an eligibility rule, so a
+            # smaller sample is a reason to exclude, not a bad reading:
+            # R02167 really did analyse 8 students and is excluded.
+            if d == "exclude" and v == int(v) and v > 0:
+                continue
+            problems.append(f"{where} {k} = {f.get(k)!r} is not a count of 10 or more")
         v = num(f.get("pct_female"))
         if v is not None and not 0 <= v <= 100:
             problems.append(f"{where} pct_female = {v} is outside 0 to 100")

@@ -1,0 +1,5 @@
+record_id,note
+R02564,"PDF holds only the thesis front matter (pages i-xv of the Massey PhD); every chapter is missing. The extraction proposal (exclude E1) rests on those pages naming the MBTI and no Big Five term. Re-download the complete thesis to decide on the full text."
+R00707,"PDF is a single page scraped from the Springer landing page (title, series data, abstract); pages 276-287 of the chapter are absent. Extraction proposal is unclear, text_route partial. Re-fetch the complete chapter."
+R03636,"PDF is a 20-page ProQuest preview (every page watermarked PREVIEW): title page, table of contents and pp. 1-12 only. Methods, Measures, Participants, Results and all nine tables are absent. Extraction proposal is unclear. Re-fetch the complete dissertation."
+R07289,"PDF is a two-page HUB working-paper cover plus abstract; no Introduction, Method, Results or tables. The text layer reads fine, so this is not an OCR problem: the file does not hold the report. Extraction proposal is unclear. Re-fetch the Learning and Individual Differences version."

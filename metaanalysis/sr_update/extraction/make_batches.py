@@ -60,7 +60,8 @@ def records():
 
 def line(rid, rec):
     r = rec[rid]
-    out = {"record_id": rid, "pdf": f"fulltext/pdf/{rid}.pdf"}
+    out = {"record_id": rid,
+           "pdf": f"metaanalysis/sr_update/fulltext/pdf/{rid}.pdf"}
     out.update({k: r.get(k, "") for k in BIB})
     return out
 
@@ -110,21 +111,32 @@ def main():
 
     ids = [r for r, d in keep.items() if d == "include"] if args.include_only else list(keep)
     if not args.redo:
+        # Already extracted, and also already batched: a batch whose agent
+        # is still reading has written no proposal yet, and leaving those
+        # ids in would hand the same reports to a second agent. ft_035 was
+        # built that way and duplicated ft_033.
         done = set()
-        for q in (HERE / "extractions").glob("*.jsonl"):
-            for ln in q.open(encoding="utf-8"):
-                if ln.strip():
-                    done.add(json.loads(ln).get("record_id"))
+        for d in ("extractions", "batches"):
+            for q in (HERE / d).glob("*.jsonl"):
+                for ln in q.open(encoding="utf-8"):
+                    if ln.strip():
+                        done.add(json.loads(ln).get("record_id"))
         before = len(ids)
         ids = [r for r in ids if r not in done]
         if before != len(ids):
-            print(f"{before - len(ids)} already extracted, left out "
-                  f"(pass --redo to read them again)")
+            print(f"{before - len(ids)} already extracted or already in a "
+                  f"batch, left out (pass --redo to read them again)")
     # include first, then maybe; within a group by record_id, so the
     # reports most likely to be included are read first.
     ids.sort(key=lambda r: (0 if keep[r] == "include" else 1, r))
+    # Number on from the batches already written: a later run must not
+    # overwrite ft_001.jsonl, because extractions/ft_001.jsonl is the
+    # proposal for the records that batch held.
+    used = [int(p.stem[3:]) for p in OUT.glob("ft_[0-9]*.jsonl")
+            if p.stem[3:].isdigit()]
+    off = max(used, default=0)
     for i in range(0, len(ids), BATCH_SIZE):
-        write_jsonl(OUT / f"ft_{i // BATCH_SIZE + 1:03d}.jsonl",
+        write_jsonl(OUT / f"ft_{off + i // BATCH_SIZE + 1:03d}.jsonl",
                     [line(r, rec) for r in ids[i:i + BATCH_SIZE]])
     n = (len(ids) + BATCH_SIZE - 1) // BATCH_SIZE
     inc = sum(1 for r in ids if keep[r] == "include")

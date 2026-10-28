@@ -79,9 +79,13 @@ BY_HAND = {
     # The title is set with dotless Turkish i (Analysıs, Traıts), which
     # normalisation drops rather than folding to "i".
     "EJ1299693.pdf": "R00099",
-    # Conference paper; the first page is all capitals and the record's
-    # title continues past what the PDF prints.
-    "P05.pdf": "R02570",
+    # P05.pdf was mapped to R02570 here and that was wrong: it is
+    # Aretoulis et al., INTED2024 pp. 6845-6852, "… the Rationale and
+    # Methodology of an Innovative and Effective Framework", while R02570
+    # is the 2026 IJOTB article on the results of the same project. The
+    # INTED paper is in no record, so the file is in wrong_paper/ and
+    # R02570 is back on the by-hand list. An extraction subagent found
+    # this by reading the PDF, as with R01507.
     # Extra space inside the first word ("T owards") from the type-setter.
     "Towards_Actionable_Learning_Analytics_Us.pdf": "R00117",
     # Ligature in "aﬀect"; the 2017 paper by the same authors (R00060) is
@@ -173,7 +177,7 @@ def identify(path, by_doi, cands):
         if hit:
             return hit["record_id"], "doi"
     head = norm(raw)[:1200]
-    best, score = None, 0.0
+    best, score, best_t = None, 0.0, ""
     for rid, nt, names in cands:
         if len(nt) < TITLE_MIN:
             continue
@@ -181,8 +185,25 @@ def identify(path, by_doi, cands):
             continue
         s = 1.0 if nt in head else SequenceMatcher(None, nt, head[:len(nt) + 60]).ratio()
         if s > score:
-            best, score = rid, s
-    return (best, "title") if score >= TITLE_SCORE else ("", "")
+            best, score, best_t = rid, s, nt
+    if score < TITLE_SCORE:
+        return "", ""
+    # A short title that is a phrase inside a longer one matches the longer
+    # paper's first page: "Personality and Academic Performance" (R05708)
+    # took the preprint of "Academic Success Online: The Mediating Role of
+    # Self-Efficacy on Personality and Academic Performance" (R00042),
+    # whose own title missed because the PDF prints "self-e cacy". So when
+    # another candidate's title contains this one and nearly matches the
+    # same page, the longer title wins.
+    for rid, nt, _ in cands:
+        if rid == best or best_t not in nt or len(nt) <= len(best_t):
+            continue
+        at = head.find(nt[:20])
+        if at < 0:
+            continue
+        if SequenceMatcher(None, nt, head[at:at + len(nt) + 12]).ratio() >= 0.85:
+            return rid, "title (longer title contains the first match)"
+    return best, "title"
 
 
 def main():

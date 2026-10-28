@@ -108,6 +108,13 @@ unclear → exclude。常盤さんは `et_ft_decision` 欄に判定を入れる�
 You are proposing a full-text eligibility decision and a data extraction
 for a systematic review.
 
+Work in /Users/eisuke/paper. All paths below are relative to it.
+
+Other agents are reading other batches at the same time and the session
+scratchpad is shared, so put every temporary file of your own in a
+subdirectory named <name> inside it. One agent has already had a helper
+script overwritten by another.
+
 1. Read metaanalysis/sr_update/extraction/criteria_ft.md in full. It is
    version <N>. Follow it exactly.
 2. Read metaanalysis/sr_update/extraction/batches/<name>.jsonl. Each line

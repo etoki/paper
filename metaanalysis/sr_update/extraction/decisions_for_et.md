@@ -1,0 +1,83 @@
+# Decisions that are the author's, not Claude's
+
+Written 2026-10-28, after reading 163 full texts under criteria_ft.md version 3.
+Claude proposes; the judgement is ET's. Each record's `notes` column in
+`extraction_ft.csv` holds the figures needed to change a call without
+re-reading the PDF.
+
+## 1. Does a validated measure of fewer than all five traits meet the exposure criterion?
+
+`screening/criteria.md` excludes "single-trait measures" while listing the five
+domains as eligible exposures, so it can be read either way. **Evidence from v4's
+own extraction**: study A-11 in `analysis/data_extraction_populated.csv` has
+`personality_instrument` = `BFI_C_only` and `r_C_outcome` = -0.39, and it is in the
+pool. On that reading the exclusion means single constructs outside the Big Five
+(grit, proactive personality), and a Big Five domain on its own is eligible.
+Claude's proposals follow that reading.
+
+Records in the proposed pool carrying fewer than five traits (11):
+
+| record_id | traits with a value | n | first author |
+|---|---|---|---|
+| R00019 | C | 226 | COVID-19's impact on learning processes in Aus |
+| R00052 | OC | 542 | Assessing the Utility of an Online Adaptive Le |
+| R00065 | C | 84 | The Impact of Learner Characteristics on Learn |
+| R00105 | C | 96 | The Effect of Individual Motivation and Cognit |
+| R00663 | O | 93 | A Study on the Effect of Online Course Adaptab |
+| R01144 | EN | 142 | Impact of satisfaction, personality and learni |
+| R01284 | CN | 644 | The role of adaptability on students’ response |
+| R02051 | C | 438 | Deadlines don't prevent cramming: Course instr |
+| R05874 | O | 76 | The Impact of Personality Characteristics on O |
+| R06275 | C | 83 | IT TAKES A VILLAGE DURING THE PANDEMIC: PREDIC |
+| R08643 | C | 139 | A model of personal factors promoting the succ |
+
+Some of these measured only that domain; others measured all five and printed a
+coefficient only for the significant ones. The `notes` column says which.
+
+If ET reads the criterion the other way, the records that measured a single domain
+leave the pool and become exclude E1, and several currently excluded E1 records
+(single-domain measures) stay excluded, so the change is one-directional.
+
+## 2. Is an attitude towards the delivery mode an eligible outcome?
+
+This is an inconsistency inside Claude's own rules, not in the registration:
+`criteria_ft.md`'s `outcome_type` vocabulary includes `perception`, while
+`criteria.md`'s E4 lists only achievement, satisfaction, engagement, LMS
+behaviour, dropout and persistence. Reports whose only outcome is an attitude
+towards online learning were proposed `exclude` E4, with every coefficient kept
+in `notes`: R06412 (Randler 2014, n=769, distance-learning willingness and
+anxiety, all five traits), R06467 (Rimasiute-Knabikiene 2026, e-learning
+motivation), R06004 and R06871 (Novikova, attitudes to digital educational
+technologies), R06865 (Kashirsky 2024, attitudes to digitalization), R06806
+(Alshareef 2026, intrinsic motivation, proposed include_with_caveat).
+
+Records already coded `outcome_type` = perception (8): R00077, R00130, R05761, R06243, R06291, R06412, R06806, R08568
+
+## 3. Duplicate records and conflicts
+
+`extraction/check_overlap.py` lists these; run it after any new batch.
+
+- **R00019 / R00175** (Eckley 2023), **R00060 / R08560** (Blau 2017),
+  **R05899 / R08568** (Bhagat 2019): the same paper under two record_ids,
+  because `dedup()` missed the pair and the same PDF was filed under both.
+  The twin is marked `include_with_caveat` with `pool` = no so the study counts
+  once. R00019 and R00175 were both read as include/pool=yes independently.
+- **R00126 / R06243** (Baker 2019): the two readings disagree,
+  include_with_caveat against exclude E1, on exactly the question in section 1.
+- **R02253 / R02504** (Matcha 2020), **R02248 / R07063** (Nakayama 2017),
+  **R06024 / R06152** (Baruth 2023): same author and year, different record_ids,
+  none of them in the pool, so no double counting; ET may still want one row each.
+
+## 4. PDFs that are not the report
+
+Two files were the wrong paper, both found by reading the full text:
+
+- `P05.pdf` was filed as R02570 but is Aretoulis et al., INTED2024, which is in no
+  record. Moved to `fulltext/wrong_paper/`; R02570 is unread and back on the list.
+- The Research Square preprint filed as R05708 is R00042 (Code, Zap & Ralph).
+  Moved to `pdf/R00042.pdf` and read as R00042; R05708 is unread.
+
+Four PDFs hold only part of the report, listed in `fulltext/incomplete.csv`:
+R02564 (front matter), R00707 (Springer landing page), R03636 (ProQuest preview),
+R07289 (working-paper cover). All four are proposed `unclear`.
+
