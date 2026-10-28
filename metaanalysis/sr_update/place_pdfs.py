@@ -64,6 +64,12 @@ PAGES = 3
 BY_HAND = {
     "The_Association_of_Formative_Feedback_with_Engagement_and_Student_Performance.pdf": "R03949",
     "downs2019.pdf": "R06021",
+    # No text layer at all; the filename carries the full title.
+    "View of Examining Student Characteristics, Self-Regulated Learning Strategies, and Their Perceived Effects on Satisfaction and Academic Performance in MOOCs.pdf": "R00758",
+    # First page carries the journal and date but not the title; the
+    # journal (J. of e-Learning and Knowledge Society, Sept 2019) and the
+    # author in the filename match De Santis et al.
+    "DeSantis-PredictiveModelMOOCs.pdf": "R00356",
 }
 
 
