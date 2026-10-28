@@ -68,6 +68,33 @@ python metaanalysis/sr_update/extraction/make_batches.py
 python metaanalysis/sr_update/extraction/merge_extractions.py
 ```
 
+### ★束をまたぐ確認（⛔子エージェントには見えない）
+
+子エージェントは PDF 1本しか見ないので、**標本の重複は原理的に見つけられない**。
+全部終わったあとに自分で確認する。
+
+```bash
+# 著者と年と標本の大きさが近い組を出す
+python3 - <<'EOF'
+import csv, json, collections
+from pathlib import Path
+E=Path("metaanalysis/sr_update/extraction")
+rows=[json.loads(l) for p in sorted((E/"extractions").glob("ft_[0-9]*.jsonl"))
+      for l in open(p,encoding="utf-8") if l.strip()]
+by=collections.defaultdict(list)
+for o in rows:
+    f=o.get("fields") or {}
+    by[(str(f.get("first_author","")).lower(), str(f.get("country","")))].append(
+        (o["record_id"], f.get("year"), f.get("n_analyzed")))
+for k,v in by.items():
+    if len(v)>1: print(k, v)
+EOF
+```
+
+2026-10-28 の試験では、R05745（Audet 2023）が本文で「Fall 2020 の標本は Audet et al.
+2021 と同じ」と述べていた。その 2021 年の論文は R06231 として同じレビューに入っている。
+v4 は A-05 を `exclude_overlap` としていた。**重複の規則は、この段で適用する。**
+
 検証を通ると `extraction_ft.csv` ができる。並び順は include → include_with_caveat →
 unclear → exclude。常盤さんは `et_ft_decision` 欄に判定を入れる。
 

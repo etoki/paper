@@ -97,6 +97,20 @@ def check(name):
         if d in ("include", "include_with_caveat") and o.get("pool") == "yes":
             if not any(num(f.get(k)) is not None for k in CORR + BETA):
                 problems.append(f"{where} pool = yes but no correlation or beta")
+            if str(f.get("primary_achievement", "")).strip() not in ("yes", "partial"):
+                problems.append(f"{where} pool = yes but primary_achievement is "
+                                f"{f.get('primary_achievement')!r} (version 2: the "
+                                f"pool is achievement only)")
+        if any(num(f.get(k)) is not None for k in CORR + BETA):
+            if f.get("outcome_direction") not in ("higher_is_better", "lower_is_better"):
+                problems.append(f"{where} an effect size is recorded but "
+                                f"outcome_direction is {f.get('outcome_direction')!r}")
+        if str(f.get("education_level", "")).strip() == "Mixed":
+            problems.append(f"{where} education_level is a bare 'Mixed'; "
+                            f"use Mixed_UG_Grad or Mixed_secondary_postsecondary")
+        if str(f.get("design", "")).strip() == "longitudinal":
+            problems.append(f"{where} design is a bare 'longitudinal'; "
+                            f"say the number of waves")
         by_id[rid] = o
     want = [r["record_id"] for r in inp]
     missing = [r for r in want if r not in by_id]

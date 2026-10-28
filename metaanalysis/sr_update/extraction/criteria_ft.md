@@ -9,7 +9,18 @@ Claude only **proposes**. The reviewer (ET) makes the final decision and
 confirms every value. 20% of the full texts are re-read after at least
 seven days, as registered.
 
-Version: 2 (2026-10-28). Any change gets a new version number and date.
+Version: 3 (2026-10-28). Any change gets a new version number and date.
+- v2 to v3, after the second pilot on the same 25 studies:
+  - the order of outcomes said nothing about **which achievement measure**
+    to take when a study reports more than one. One study's five
+    correlations all differed from v4's because a quiz average was taken
+    where v4 took the grade for the whole course.
+  - nothing said what to do when the **full text never names the
+    delivery mode**. Two reports were excluded E2 on that ground, which
+    is right, but the rule was not written down.
+  - two PDFs lost **every minus sign** in their text layer, as
+    `(cid:0)` in one and as a NUL byte in the other. An unchecked read of
+    those tables reverses the sign of every negative correlation.
 - v1 to v2, after the pilot on the 25 studies of manuscript v4:
   - `pool` was not tied to the outcome. v4's pool is achievement only, so
     every satisfaction or engagement study came out of the pilot with
@@ -45,9 +56,16 @@ Do not stop at "the PDF is an image". Work down this ladder and say in
 3. **No text layer:** OCR the pages that hold the method, the sample and
    the correlation table. Say that the numbers came from OCR, because a
    misread digit changes an effect size.
-4. **Still unreadable:** take what the abstract and any readable part
+4. **Check the signs before trusting a table.** Some text layers drop
+   every minus sign: one publisher's PDF renders it as `(cid:0)` and
+   another as a NUL byte, so `-0.13` reads as `0.13`. Before recording a
+   correlation table, find one value the running text calls negative and
+   check that your extracted copy of that cell is negative too. If it is
+   not, re-read the table with a layout-aware extractor (`pdfplumber`)
+   or from the characters' positions, and say so in `notes`.
+5. **Still unreadable:** take what the abstract and any readable part
    give, fill only the fields you can support, and leave the rest empty.
-5. **Never** report "could not read it" as the whole answer. Say which
+6. **Never** report "could not read it" as the whole answer. Say which
    fields you could not fill and why.
 
 ## Eligibility, decided at full text
@@ -67,6 +85,16 @@ now judged against the whole report rather than the abstract.
 - `unclear`: the full text does not settle it, for example because the
   method section is missing from the file. Say what is missing in `notes`.
   Do not guess.
+
+**The delivery mode is never named.** At the title/abstract stage a
+record whose abstract does not say how teaching was delivered is kept as
+`maybe`, because abstracts leave it out. At full text that reasoning
+ends: a complete report that never uses *online*, *distance*, *remote*,
+*blended*, *e-learning*, *MOOC* or the name of a platform, and whose
+sample sits in timetabled classes on a campus, is not a study of online
+learning. That is `exclude` with `E2`, and `notes` says which terms were
+searched for and found nowhere. Use `unclear` only when the file is
+incomplete, not when the report is complete and silent.
 
 ### Caveats that are registered decisions
 
@@ -118,6 +146,14 @@ Rules:
   grade, exam or test score, learning performance) first, then
   satisfaction, engagement, LMS behaviour, dropout or persistence. Name
   the chosen one in `outcome_type` and list the others in `notes`.
+- **Which achievement measure:** when a study reports more than one,
+  take the one that covers the **whole course or programme** (final
+  course grade, semester or cumulative GPA, final exam) over one that
+  covers a part of it (a quiz average, one assignment, one unit test).
+  Where two measures cover the whole course equally, take the one the
+  authors call the primary outcome, and otherwise the one reported
+  first. Put the other measures' values in `notes` so the choice can be
+  changed without re-reading.
 - **Which n:** `n_for_correlations` is the n the correlation table is
   based on, which is often smaller than `n_analyzed`. If the table does
   not say, leave it empty and say so in `notes`.
@@ -215,9 +251,32 @@ version 1 and compared with v4's own extraction.
 | In the quantitative pool, version 2's rule | 23 of 24 agree |
 | Reports needing OCR | 0 of 25 |
 
+The same 25 were then read again under version 2.
+
+| | version 1 | version 2 |
+|---|---|---|
+| In the evidence map | 19 of 24 | 20 of 24 |
+| In the quantitative pool | 15 of 24 | 23 of 24 |
+| `education_level` | 65% | 95% |
+| `design` | 88% | 96% |
+| Correlation cells agreeing exactly | | 24 of 32 |
+| Correlation cells differing by sign only | | 3 |
+| Correlation cells differing in value | | 5, all in one study |
+
+The 3 sign-only differences are deliberate: v4 flipped the sign of a
+reversed grading scale and of Emotional Stability in its own file, while
+this stage records the printed sign and sets `outcome_direction`, leaving
+the flip to the analysis. The 5 value differences are all A-01, where a
+quiz average was taken and v4 took the grade for the whole course;
+version 3's rule on which achievement measure to take settles it.
+
 The one pool disagreement left is A-26 (Wang 2023), which v4 flags as
 eligible but for which v4 records no correlation and no beta, so it
 contributes nothing to v4's pool either.
+
+`n_total` fell from 78% to 50% agreement because version 2 defines it as
+the number approached, while v4's rows hold the number who responded.
+Nothing pools on `n_total`, so the divergence is left as it is.
 
 **A data error found in v4's own file:** `beta_N` holds the string `r` in
 25 of 31 rows, where a coefficient belongs. `analysis/pool.py` reads it
