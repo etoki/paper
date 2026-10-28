@@ -54,6 +54,9 @@ except ImportError:
 HERE = Path(__file__).resolve().parent
 csv.field_size_limit(10 ** 7)
 TITLE_MIN = 20       # shorter titles match too much
+TITLE_SOLO = 30      # under this, a surname must appear as well: the
+                     # 22-character title "Educational Technology" (R03405)
+                     # matched Perera's dissertation, which belongs to R06443
 TITLE_SCORE = 0.90   # accept a title match only above this
 PAGES = 3
 
@@ -70,6 +73,20 @@ BY_HAND = {
     # journal (J. of e-Learning and Knowledge Society, Sept 2019) and the
     # author in the filename match De Santis et al.
     "DeSantis-PredictiveModelMOOCs.pdf": "R00356",
+    # The title is Portuguese and the PDF breaks it across a hyphen
+    # ("per - manência"), so neither spelling matches the record.
+    "1981-1802-eq-60-64-e28633.pdf": "R06899",
+    # The title is set with dotless Turkish i (Analysıs, Traıts), which
+    # normalisation drops rather than folding to "i".
+    "EJ1299693.pdf": "R00099",
+    # Conference paper; the first page is all capitals and the record's
+    # title continues past what the PDF prints.
+    "P05.pdf": "R02570",
+    # Extra space inside the first word ("T owards") from the type-setter.
+    "Towards_Actionable_Learning_Analytics_Us.pdf": "R00117",
+    # Ligature in "aﬀect"; the 2017 paper by the same authors (R00060) is
+    # a different study, already placed.
+    "weiser et al-participation in synchronous elearning, published, tihe 2018.pdf": "R08588",
 }
 
 
@@ -77,6 +94,20 @@ def norm(t):
     t = html.unescape(html.unescape(t or ""))
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+def surnames(authors):
+    """Rough surname list from a 'Surname, Given; Surname, Given' field."""
+    out = []
+    for part in re.split(r"[;&]| and ", authors or ""):
+        part = part.strip()
+        if not part:
+            continue
+        head = part.split(",")[0] if "," in part else part.split()[-1]
+        head = norm(head)
+        if len(head) >= 4:
+            out.append(head)
+    return out
 
 
 def year(r):
@@ -143,8 +174,10 @@ def identify(path, by_doi, cands):
             return hit["record_id"], "doi"
     head = norm(raw)[:1200]
     best, score = None, 0.0
-    for rid, nt in cands:
+    for rid, nt, names in cands:
         if len(nt) < TITLE_MIN:
+            continue
+        if len(nt) < TITLE_SOLO and not any(n in head for n in names):
             continue
         s = 1.0 if nt in head else SequenceMatcher(None, nt, head[:len(nt) + 60]).ratio()
         if s > score:
@@ -165,7 +198,8 @@ def main():
     with args.records.open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     by_doi = {(r["doi"] or "").strip().lower(): r for r in rows if (r["doi"] or "").strip()}
-    cands = [(r["record_id"], norm(r["title"])) for r in rows if norm(r["title"])]
+    cands = [(r["record_id"], norm(r["title"]), surnames(r.get("authors", "")))
+             for r in rows if norm(r["title"])]
     twin = twins(rows)
     keep = kept_ids(args.screening)
     pdf_dir = args.out / "pdf"

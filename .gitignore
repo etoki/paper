@@ -42,6 +42,11 @@ simulation/output/figures/
 metaanalysis/sr_update/raw/
 metaanalysis/sr_update/fulltext/pdf/*
 !metaanalysis/sr_update/fulltext/pdf/.gitkeep
+# PDFs and manuscripts waiting to be placed, dropped straight into
+# fulltext/ by hand. place_pdfs.py moves them into pdf/.
+metaanalysis/sr_update/fulltext/*.pdf
+metaanalysis/sr_update/fulltext/*.doc
+metaanalysis/sr_update/fulltext/*.docx
 metaanalysis/sr_update/.openalex_key
 # sr_update: records with abstracts (publishers' text) and exports stay local / OSF
 metaanalysis/sr_update/records_*.csv

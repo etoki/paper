@@ -95,3 +95,63 @@ The_Impact_of_Online_Learning_on_Student.pdf,,,,not identified
 adaptability-to-online-learning.pdf,,,,not identified
 peerj-cs-3564.pdf,,,,not identified
 "tderin,+14291+Sofyan+(33-45)+NCR.pdf",,,,not identified
+'proceeding-1-31-78.pdf,R00507,title,,
+01front.pdf,R02564,title,,
+1-s2.0-S1877042813015863-main.pdf,R08569,title,,
+1.pdf,R00964,title,,
+10159+Li+et+al.pdf,R00056,title,,
+1981-1802-eq-60-64-e28633.pdf,,,,not identified
+3.2.2.pdf,R00090,title,,
+38+FINAL.pdf,R00130,title,,
+4.pdf,R00035,title,,
+74065VOR.pdf,R00110,title,,
+8669114.pdf,R02831,title,,
+A Blended Education Program Based On  Critical Thinking And Its Effect On Personality  Type And Attribution Style Of The Students[#176346]-156111.pdf,R00041,title,,
+Burton_Ballantine_McIlveen_APS_2009_AV.pdf,R01287,title,,
+Burton_Nelson_HERDSA2006_PV.pdf,R00665,title,,
+Buseyne++Vol.+5+Issue+1+(2025)-Multi-Access.pdf,R00083,title,,
+EDINEB15 Final.pdf,R06267,title,,
+EJ1035656.pdf,R00073,title,,
+EJ1067388.pdf,R00092,title,,
+EJ1098825.pdf,R00065,title,,
+EJ1139727.pdf,R00105,title,,
+EJ1163190.pdf,R00060,doi,,already present; left in place
+EJ1241549.pdf,R00051,title,,
+EJ1299693.pdf,,,,not identified
+IJVLMS_Volume 3_Issue 2_Pages 10-16.pdf,R00582,title,,
+Identifying_Consistent_Variables_in_a_He.pdf,R04637,title,,
+Investigating the Efficacy of Algorithmic Student Modelling in Pr.pdf,R04827,title,,
+Is the classroom better_ An introspective look at e-learning and.pdf,R02906,title,,
+MBA_2023_Myronidou_Eleftheria.pdf,R08573,title,,
+P05.pdf,,,,not identified
+PIIS2405844023093210.pdf,R08583,title,,
+Personality Online Learning and COVID-19.pdf,R01207,title,,
+Pogorskiy000582351.pdf,R02217,title,,
+RV-Post-COVID+School+Education+and+Its+Impact+on+Emotional+Stability+and+Academic+Achievement+An+Empi.pdf,R01615,title,,
+Short paper for posterpresentation Joyce Neroni.pdf,R03464,title,,
+The_Impact_of_Personality_Characteristics_on_Online_Academic_Experience_and_Performance__Arian_Shiell.pdf,R05874,title,,
+The_Relationships_between_Learning_Approaches_Pers.pdf,R01189,title,,
+Towards_Actionable_Learning_Analytics_Us.pdf,,,,not identified
+"VOLUME+2+NO+1+JUN+2012,+09-32.pdf",R01721,title,,
+"admin,+Section+editor,+emmi_final.pdf",R02248,title,,
+auto_convert.pdf,R03436,title,,
+ce51_1_characteristics_cl.pdf,R00157,title,,
+etd9709_NPerera.pdf,R06443,"title (corrected by hand)",,"place_pdfs first matched R03405, whose title is the two words 'Educational Technology'; verify_pdfs flagged it as a mismatch. The file is Perera 2016 = R06443. TITLE_SOLO now makes a short title need a surname too."
+herbert94.pdf,R05894,title,,
+"mwermuth,+9OKOLG_1clean+galley.DOC+.pdf",R03586,title,,
+osu1281706037.pdf,R00101,title,,
+out.pdf,R03636,title,,
+qt9cn8r5h6_noSplash_fb6285592e1cca72dfa1ec4b2eb2a502.pdf,R00516,title,,
+risenga-2010-attributes-of-students-success-and-failure-in-typical-odl-institutions.pdf,R04841,title,,
+"weiser et al-participation in synchronous elearning, published, tihe 2018.pdf",,,,not identified
+1981-1802-eq-60-64-e28633.pdf,R06899,title (by hand),,
+EJ1163190.pdf,R00060,doi,,already present; left in place
+EJ1299693.pdf,R00099,title (by hand),,
+P05.pdf,R02570,title (by hand),,
+Towards_Actionable_Learning_Analytics_Us.pdf,R00117,title (by hand),,
+"weiser et al-participation in synchronous elearning, published, tihe 2018.pdf",R08588,title (by hand),,
+Maltsev2021-1.doc,R08643,"title (by hand, .doc)",,"author manuscript in .doc; converted to PDF with textutil + PyMuPDF. Table cells run together with no delimiters (e.g. Extroversion0,7*0,00,0), and the tables are a factor matrix and a regression on factors, not trait-level statistics."
+(twin of R00060.pdf),R08560,same paper (by hand),R00060,Scholar record with the title cut to '… medium naturalness and personality traits shape academic achievement…'; dedup did not catch it
+(twin of R06899.pdf),R08598,same paper (by hand),R06899,Scholar record carries the English translation of the Portuguese title; dedup did not catch it
+(twin of R00019.pdf),R00175,same paper (by hand),R00019,"same title and year; the twin's PDF came from the automatic fetch, so place_pdfs never ran its duplicate copy"
+(twin of R05899.pdf),R08568,same paper (by hand),R05899,"same title and year; the twin's PDF came from the automatic fetch, so place_pdfs never ran its duplicate copy"
