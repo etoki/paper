@@ -48,17 +48,26 @@ Do not stop at "the PDF is an image". Work down this ladder and say in
 `notes` which step produced the text.
 
 1. **Is there a text layer?** Extract with pypdf (`/usr/local/bin/python3`
-   has it). More than about 2,000 characters over the first three pages
-   means there is one.
+   has pypdf, pdfplumber and PyMuPDF; the Homebrew python3 has none of
+   them). More than about 2,000 characters over the first three pages
+   means there is one. When pypdf returns nothing, try PyMuPDF and
+   pdfplumber before concluding there is no text layer: they disagree on
+   some files.
 2. **There is a text layer:** extract it. Tables often lose their
    structure, so read the numbers in reading order and check them against
    the surrounding sentences.
-3. **No text layer:** OCR the pages that hold the method, the sample and
-   the correlation table. Say that the numbers came from OCR, because a
+3. **No text layer:** render those pages as images and read them.
+   `/usr/local/bin/python3` has **pypdf, pdfplumber and PyMuPDF**, so
+   `fitz.open(path)[n].get_pixmap(dpi=400).save(out)` renders a page
+   without any other tool; there is no need for poppler, tesseract or
+   `qlmanage`. Read the numbers off the rendered page. OCR the pages that
+   hold the method, the sample and the correlation table. Say that the numbers came from OCR, because a
    misread digit changes an effect size.
 4. **Check the signs before trusting a table.** Some text layers drop
-   every minus sign: one publisher's PDF renders it as `(cid:0)` and
-   another as a NUL byte, so `-0.13` reads as `0.13`. Before recording a
+   every minus sign. Four patterns have turned up so far: `(cid:0)`, a
+   NUL byte, the literal string `/C0`, and a font with no ToUnicode map,
+   where the whole text comes back as glyph numbers (`/g36/g81/g3…`) and
+   the minus is one more glyph among them. So `-0.13` reads as `0.13`. Before recording a
    correlation table, find one value the running text calls negative and
    check that your extracted copy of that cell is negative too. If it is
    not, re-read the table with a layout-aware extractor (`pdfplumber`)
@@ -125,9 +134,10 @@ here would be applied twice.
 |---|---|---|
 | A Pearson correlation between a trait and an outcome | `r_O_outcome` … `r_N_outcome` | `r` |
 | A Spearman correlation | the same `r_*` fields | `rho` |
-| Only a standardised regression coefficient | `beta_O` … `beta_N` | `beta` |
+| Only a **standardised** regression coefficient | `beta_O` … `beta_N` | `beta` |
+| Only an **unstandardised** coefficient (points of grade per point of trait, a logistic b, a Bayesian direct effect) | **leave `beta_*` empty**; put the coefficients, their SEs and the outcome's scale in `notes` | `unstandardised` |
 | Only group means and SDs | leave `r_*` and `beta_*` empty, put the means, SDs and group sizes in `notes` | `group_means` |
-| Only a path coefficient from a structural model | `beta_*`, and say in `notes` that it is a path coefficient and which other predictors are in the model | `beta` |
+| A **standardised** path coefficient from a structural model | `beta_*`, and say in `notes` that it is a path coefficient and which other predictors are in the model | `beta` |
 | Nothing usable | leave both empty | `none` |
 
 Rules:
@@ -166,6 +176,12 @@ Rules:
   largest subsample and name it in `notes`.
 - Round correlations to three decimals, as printed. Never invent a digit
   that the report does not give.
+- **`beta_*` holds standardised coefficients only.** A value outside
+  roughly -1 to 1 is a sign that the coefficient is unstandardised and
+  belongs in `notes` instead. The pooling script would otherwise feed it
+  to a conversion built for standardised betas. Manuscript v4's own file
+  shows how easily these columns go wrong: its `beta_N` holds the string
+  `r` in 25 of 31 rows.
 
 ## Fields
 
