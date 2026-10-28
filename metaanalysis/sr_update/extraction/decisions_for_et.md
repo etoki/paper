@@ -81,3 +81,31 @@ Four PDFs hold only part of the report, listed in `fulltext/incomplete.csv`:
 R02564 (front matter), R00707 (Springer landing page), R03636 (ProQuest preview),
 R07289 (working-paper cover). All four are proposed `unclear`.
 
+
+## 5. Added 2026-10-29 (49 more full texts, ft_037-043)
+
+- **Pool**: one more study, R08191 (Petska 2006, hybrid PSI introductory
+  psychology, NEO-FFI, course grade; C .145 and E .055 only). R06279 (a BA
+  thesis) was proposed pool = yes by its reader and set to no by Claude:
+  its setting is a one-off 6-minute video or text task, which is the same
+  reason R00060 and R01434 are out of the pool. The r values are in place.
+- **Outcome question (section 2)** now also covers R08245 (Fink 2015, MUSIC
+  motivation only), R08579 (Koay & Poon 2022, cyberslacking only) and
+  R08564 (transactional distance only), all proposed exclude E4 with the
+  values in `notes`.
+- **Wrong paper, third case**: the file placed as R08605 is Yuning Hao
+  Suresh et al. 2022 (Journal of Education 5(5)), not Suresh, Vishnu Priya
+  & Gayathri 2018. Same surname, similar title, different paper, and in no
+  record. Moved to `fulltext/wrong_paper/`; R08605 is unread.
+- **Same experiment, four records**: Blau, Weiser & Eshet-Alkalai's n = 76
+  experiment appears as R00060, R01434, R08560 (a duplicate record of
+  R00060) and Study 1 of R08588. None is in the pool, so nothing is
+  counted twice, but the map should show it once.
+- **Incomplete files**: eight more, now twelve in `fulltext/incomplete.csv`.
+  Two of the new ones look eligible and are worth fetching first: R06436
+  (Santo 2001, online writing course, NEO-FFI and final grade, correlation
+  tables on pp. 127-130) and R07354 (Lara 2013, Second Life game, BFI).
+- **A sixth way to lose minus signs**: R08579's and R08636's tables carry no
+  minus character at all in the text layer, and the rendered page shows
+  them. Both readers caught it by checking a value the text calls negative
+  (step 4 of the ladder), which is the step that exists for this.

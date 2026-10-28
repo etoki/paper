@@ -86,6 +86,30 @@ BY_HAND = {
     # INTED paper is in no record, so the file is in wrong_paper/ and
     # R02570 is back on the by-hand list. An extraction subagent found
     # this by reading the PDF, as with R01507.
+    # 2026-10-29 batch. Elsevier PDF whose title runs words together
+    # ("behaviour ofMOOC").
+    "1-s2.0-S2666920X22000716-main.pdf": "R08664",
+    # The first page is the introduction; the title is not printed.
+    "EDUAlOtaibi10841_2.pdf": "R06074",
+    # One-page poster; ligatures garble the title ("Conﬁgura5on").
+    "Personality Types and the Configuration of Online Learning Groups.pdf": "R06280",
+    # Spaced-out letters in the masthead ("V olume") push the title off.
+    "The_Impact_of_E_Learning_Technologies_on.pdf": "R08624",
+    # Persian body set in glyph names (/farsiyehfinal …); filename carries
+    # the first author's given name, and the references are Moodle and
+    # personality-type studies, which fits Momeni Rad et al.
+    "akbar856-A-10-136-4-5b1754f.pdf": "R05912",
+    # Image-only first pages, read from a rendering. Each holds the first
+    # page alone and is listed in incomplete.csv.
+    "ca62d2cc508f4945ed26ce8ff7080e78.pdf": "R08212",
+    "f5d06a96504cfa25648919c7da47320e.pdf": "R06209",
+    # ProQuest previews (PREVIEW watermark, 24 pages), title page read
+    # from a rendering. Also in incomplete.csv.
+    "out (3).pdf": "R08113",
+    "out.pdf": "R06436",
+    # place_pdfs took this for R05910 ("Personality traits and learning",
+    # 31 characters), a phrase in Köseoğlu's abstract; it is R08450.
+    "EJ1118920.pdf": "R08450",
     # Extra space inside the first word ("T owards") from the type-setter.
     "Towards_Actionable_Learning_Analytics_Us.pdf": "R00117",
     # Ligature in "aﬀect"; the 2017 paper by the same authors (R00060) is

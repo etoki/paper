@@ -157,3 +157,66 @@ Maltsev2021-1.doc,R08643,"title (by hand, .doc)",,"author manuscript in .doc; co
 (twin of R05899.pdf),R08568,same paper (by hand),R05899,"same title and year; the twin's PDF came from the automatic fetch, so place_pdfs never ran its duplicate copy"
 Academic_success_online_The_mediating_role_of_self.pdf,R00042,"title (longer title contains the first match)",,"first placed under R05708, whose whole title 'Personality and Academic Performance' is a phrase inside this paper's title. R00042's own title missed because the PDF prints 'self-e cacy'. Found by an extraction subagent; place_pdfs now prefers the longer title."
 EJ1163190.pdf,R00060,doi,,already present; left in place
+1-s2.0-S1877042814024185-main.pdf,R08572,title,,
+1-s2.0-S2405844022027979-mainext.pdf,R08577,title,,
+1-s2.0-S259029112400072X-main.pdf,R08618,title,,
+1-s2.0-S2666920X22000716-main.pdf,,,,not identified
+10639_2022_Article_11199.pdf,R06024,doi,,already present; left in place
+12. JURNAL SINTA 2.pdf,R08647,title,,
+Analysing_the_Key_Enablers_of_Students_R.pdf,R00046,title,R08597,same paper under another record_id
+CJE Vol.16 No.2-2014-Čuljak and Mlačić.pdf,R08368,title,,
+ED577943.pdf,R08471,title,,
+EDUAlOtaibi10841_2.pdf,,,,not identified
+EJ1118920.pdf,R05910,title,,already present; left in place
+EJ1163190.pdf,R00060,doi,,already present; left in place
+EJ1199228.pdf,R08670,title,,
+EJ1229454.pdf,R08633,title,,
+EJ835414.pdf,R08414,title,,
+Examination of the Mediating Role of Student Engagement on the Re.pdf,R08441,title,,
+Factors That Influence Academic Achievement and Attitudes in Web Based Education[#70105]-59813.pdf,R06073,title,,
+Factors_Influencing_Adult_Learners_Decision_to_Dr.pdf,R06084,title,,
+Fayard_Jennifer.pdf,R06340,title,,
+Fink_JR_D_2015.pdf,R08245,title,,
+Hearing_Students_Voices_Understanding_St.pdf,R06883,title,,
+JFST_Volume 4_Issue 1_Pages 602-672.pdf,R08649,title,,
+KoayandPoon2022Studentscyberslackingbehaviourine-learningenvironment.pdf,R08579,title,,
+PerrySusan.pdf,R08102,title,,
+Personality Types and the Configuration of Online Learning Groups.pdf,,,,not identified
+Psychometric_properties_of_the_BFI_K_A_c.pdf,R07799,title,,
+RogersCraig.pdf,R08105,title,,
+The big five inventory substance abuse history and academic suc.pdf,R08496,title,,
+The_Impact_of_E_Learning_Technologies_on.pdf,,,,not identified
+akbar856-A-10-136-4-5b1754f.pdf,,,,not identified
+article_217183.pdf,R08644,title,,
+article_8937.pdf,R07205,title,,
+ca62d2cc508f4945ed26ce8ff7080e78.pdf,,,,not identified
+f5d06a96504cfa25648919c7da47320e.pdf,,,,not identified
+f66ba5868a12534f88eec9c128fea9d1.pdf,R08480,title,,
+fulltext (1).pdf,R08440,title,,
+fulltext.pdf,R08191,title,,
+games_styles.pdf,R08382,title (longer title contains the first match),R08636,same paper under another record_id
+ijerph-20-05255.pdf,R08600,title,,
+"jeditor4,+Suresh+et+al.,+(2022).pdf",,"wrong paper",,"placed as R08605 (Suresh, Vishnu Priya & Gayathri 2018, Drug Invention Today) by title, but the file is Yuning Hao Suresh et al. 2022, Journal of Education 5(5), doi 10.53819/81018102t50122, a different paper with a similar title that is in no record. Moved to wrong_paper/; R08605 is unread and back on the list."
+main.pdf,R08625,title,,
+mariamurphy.pdf,R06279,title,,
+out (1).pdf,R07354,title,,
+out (2).pdf,R08106,title,,
+out (3).pdf,,,,not identified
+out (4).pdf,R08564,title,,
+out.pdf,,,,not identified
+sustainability-13-06734.pdf,R08668,title,,
+sustainability-15-02264-v2.pdf,R08593,title,,
+ucalgary_2022_maclean_kaylee.pdf,R08594,title,,
+1-s2.0-S2666920X22000716-main.pdf,R08664,title (by hand),,
+10639_2022_Article_11199.pdf,R06024,doi,,already present; left in place
+EDUAlOtaibi10841_2.pdf,R06074,title (by hand),,
+EJ1118920.pdf,R08450,title (by hand),,
+EJ1163190.pdf,R00060,doi,,already present; left in place
+Personality Types and the Configuration of Online Learning Groups.pdf,R06280,title (by hand),,
+The_Impact_of_E_Learning_Technologies_on.pdf,R08624,title (by hand),,
+akbar856-A-10-136-4-5b1754f.pdf,R05912,title (by hand),,
+ca62d2cc508f4945ed26ce8ff7080e78.pdf,R08212,title (by hand),,
+f5d06a96504cfa25648919c7da47320e.pdf,R06209,title (by hand),,
+out (3).pdf,R08113,title (by hand),,
+out.pdf,R06436,title (by hand),,
+FireShot Capture 074 - JOLT - Journal of Online Learning and Teaching - [jolt.merlot.org].png,R08578,"title (by hand, .png)",,full-page browser screenshot of the JOLT HTML article (1299 x 12191 px); sliced into 8 letter-shaped image pages with PyMuPDF. No text layer: read as images.
