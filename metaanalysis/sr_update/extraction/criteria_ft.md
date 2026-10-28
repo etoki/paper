@@ -9,7 +9,18 @@ Claude only **proposes**. The reviewer (ET) makes the final decision and
 confirms every value. 20% of the full texts are re-read after at least
 seven days, as registered.
 
-Version: 1 (2026-10-28). Any change gets a new version number and date.
+Version: 2 (2026-10-28). Any change gets a new version number and date.
+- v1 to v2, after the pilot on the 25 studies of manuscript v4:
+  - `pool` was not tied to the outcome. v4's pool is achievement only, so
+    every satisfaction or engagement study came out of the pilot with
+    `pool` = `yes` against v4's `no` (9 of 25). The rule is now explicit.
+  - the controlled vocabulary for `education_level`, `outcome_type` and
+    `design` was coarser than v4's, which produced disagreements that
+    were only wording (8, 6 and 3 of 25).
+  - nothing said what to do when the outcome scale runs the other way,
+    such as a German GPA where 1 is best. One study's signs came out
+    reversed. `outcome_direction` is new.
+  - `n_total` was ambiguous between approached, responded and analysed.
 
 ## What you are given
 
@@ -93,7 +104,11 @@ here would be applied twice.
 
 Rules:
 
-- **Sign:** record the sign as printed, for the pole the study measured.
+- **Sign:** record the sign as printed, for the pole the study measured,
+  and set `outcome_direction`. Where a higher outcome score means worse
+  performance, as in a German GPA, the printed sign is the opposite of
+  the association with achievement; **do not flip it**, set
+  `outcome_direction` to `lower_is_better` and the analysis flips it.
   Where the study measured **Emotional Stability** rather than
   Neuroticism, put the value in `r_N_outcome` with the sign **as
   printed** and write `emotional stability (not reversed)` in `notes`.
@@ -130,13 +145,13 @@ than guessing.
 | `year` | four digits, the publication year on the report |
 | `country` | where the students were, not where the authors work |
 | `journal`, `volume`, `issue`, `pages`, `doi` | as printed |
-| `n_total` | enrolled or approached |
-| `n_analyzed` | in the analysis the effect sizes come from |
+| `n_total` | **approached or invited**, before any response. When the report gives only responders, leave it empty and put the responder count in `notes` |
+| `n_analyzed` | in the analysis the effect sizes come from, after exclusions |
 | `age_mean`, `age_sd`, `age_range` | years |
 | `pct_female` | 0 to 100 |
-| `education_level` | `K-12`, `Undergraduate`, `Graduate`, `Adult`, `Mixed` |
+| `education_level` | `K-12`, `Undergraduate`, `Graduate`, `Adult`, `Mixed_UG_Grad`, `Mixed_secondary_postsecondary`. Use a `Mixed_*` value, never a bare `Mixed` |
 | `sampling_method` | `convenience`, `random`, `stratified`, `purposive`, `snowball`, `whole_course`, `whole_institution` |
-| `design` | `cross-sectional`, `longitudinal`, `experimental`, `quasi-experimental` |
+| `design` | `cross-sectional`, `longitudinal_2wave`, `longitudinal_3wave` (and so on by the number of waves), `experimental`, `quasi-experimental`. Say the number of waves; a bare `longitudinal` loses it |
 | `modality` | `fully_online`, `blended`, `MOOC`, `emergency_remote`, `mixed_delivery`, `not_stated` |
 | `modality_subtype` | `synchronous`, `asynchronous`, `mixed`, empty |
 | `duration` | weeks, or the term as printed |
@@ -145,7 +160,7 @@ than guessing.
 | `personality_instrument` | the inventory as named, for example `BFI-44`, `NEO-FFI`, `TIPI`, `IPIP-50`, `HEXACO-60` |
 | `personality_item_count` | number of items |
 | `alpha_O` … `alpha_N` | Cronbach's alpha per trait |
-| `outcome_type` | `GPA`, `course_grade`, `exam_score`, `test_score`, `learning_performance`, `performance_self_rated`, `satisfaction`, `engagement`, `lms_behavior`, `dropout`, `persistence` |
+| `outcome_type` | `GPA`, `course_grade`, `exam_score`, `test_score`, `learning_performance`, `performance_self_rated`, `achievement_self_report`, `satisfaction`, `perception`, `engagement`, `engagement_performance`, `navigational_behavior`, `lms_behavior`, `dropout`, `persistence`, `procrastination`. `perception` is for beliefs or attitudes about the course rather than satisfaction with it; `navigational_behavior` for click and page sequences |
 | `outcome_instrument` | how the outcome was measured |
 | `outcome_reliability` | alpha or equivalent, when the outcome is a scale |
 | `era` | `pre-COVID`, `COVID`, `post-COVID`, `mixed` |
@@ -158,7 +173,8 @@ than guessing.
 |---|---|
 | `ft_decision` | `include`, `include_with_caveat`, `exclude`, `unclear` |
 | `ft_reason` | `E1` to `E7` for `exclude`, empty otherwise |
-| `pool` | `yes` when the study can enter the quantitative pool, `no` otherwise |
+| `pool` | `yes` only when **all** of: the outcome is academic achievement (`primary_achievement` is `yes` or `partial`), a trait-outcome statistic is reported or convertible, and no caveat keeps it out. `no` otherwise. A study whose only eligible outcome is satisfaction, engagement, LMS behaviour, dropout or persistence is `include` with `pool` = `no`: it belongs to the evidence map, not the primary pool. |
+| `outcome_direction` | `higher_is_better` (a grade out of 100, a test score) or `lower_is_better` (a German or Dutch GPA where 1 is best, a rank). Required whenever an `r_*` or `beta_*` is recorded. |
 | `caveat` | one short sentence, required when `ft_decision` is `include_with_caveat` |
 | `notes` | everything a reader needs to check your numbers |
 | `pages_read` | which pages the numbers came from, for example `5-6, Table 3` |
@@ -184,6 +200,29 @@ as the input, with exactly these keys:
 `fields` holds the column names above with their values, and leaves out
 any column you could not fill. Use JSON numbers for numeric columns and
 strings for the rest.
+
+## What the pilot measured (2026-10-28)
+
+The 25 studies of manuscript v4 whose PDF is in hand were read under
+version 1 and compared with v4's own extraction.
+
+| | |
+|---|---|
+| Fields where both have a value | 218 of 257 agree (85%) |
+| Kept at full text | 21 of 25; the 4 excluded are the 4 v4 also kept out of its pool |
+| In the evidence map | 19 of 24 agree |
+| In the quantitative pool, version 1 | 15 of 24 agree |
+| In the quantitative pool, version 2's rule | 23 of 24 agree |
+| Reports needing OCR | 0 of 25 |
+
+The one pool disagreement left is A-26 (Wang 2023), which v4 flags as
+eligible but for which v4 records no correlation and no beta, so it
+contributes nothing to v4's pool either.
+
+**A data error found in v4's own file:** `beta_N` holds the string `r` in
+25 of 31 rows, where a coefficient belongs. `analysis/pool.py` reads it
+with `float()` inside a `try`, so the value is silently ignored and the
+published numbers are unaffected. The column is wrong all the same.
 
 ## Known inconsistency in v4's rows
 

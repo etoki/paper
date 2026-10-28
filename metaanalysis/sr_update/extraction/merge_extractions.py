@@ -150,6 +150,29 @@ COMPARE = (["n_total", "n_analyzed", "pct_female", "age_mean", "education_level"
             "n_for_correlations"] + CORR + BETA)
 
 
+
+# How v4's single `inclusion_status` column maps onto the two questions
+# this stage asks separately: is the study in the evidence map, and is it
+# in the quantitative pool. v4's pool rule lives in analysis/pool.py:
+# inclusion_status in (include, include_COI, include_with_caveat) and
+# primary_achievement in (yes, partial), minus POOL_EXCLUSIONS.
+V4_IN_MAP = {"include", "include_COI", "include_secondary",
+             "include_with_caveat", "exclude_from_primary"}
+V4_POOL_STATUS = {"include", "include_COI", "include_with_caveat"}
+V4_POOL_EXCLUSIONS = {"A-37"}
+
+
+def v4_decision(row, sid):
+    """(in_map, in_pool) as v4 recorded them, or (None, None) if unknown."""
+    inc = (row.get("inclusion_status") or "").strip()
+    if not inc or inc == "PDF_unavailable":
+        return None, None
+    in_map = inc in V4_IN_MAP
+    in_pool = (inc in V4_POOL_STATUS
+               and (row.get("primary_achievement") or "").strip() in ("yes", "partial")
+               and sid not in V4_POOL_EXCLUSIONS)
+    return in_map, in_pool
+
 def pilot():
     names = sorted(p.stem for p in (HERE / "batches").glob("ft_pilot_[0-9]*.jsonl"))
     if not names:
@@ -204,6 +227,27 @@ def pilot():
         print(f"  {sid} {rid} {d:20} {a:3} / {x:3} / {mi:3} / {ad:3}{flag}")
         for line in detail[:4]:
             print(f"        {line}")
+
+    print("\nDecision against v4 (in the map / in the pool):")
+    dm = Counter()
+    for rid, sid in sorted(known.items(), key=lambda x: x[1]):
+        o = by_id.get(rid)
+        if not o:
+            continue
+        theirs = v4.get(sid, {})
+        v_map, v_pool = v4_decision(theirs, sid)
+        if v_map is None:
+            dm["v4 unknown"] += 1
+            continue
+        m_map = o["ft_decision"] in ("include", "include_with_caveat")
+        m_pool = o.get("pool") == "yes"
+        dm["map agree" if m_map == v_map else "map differ"] += 1
+        dm["pool agree" if m_pool == v_pool else "pool differ"] += 1
+        if m_map != v_map or m_pool != v_pool:
+            print(f"  {sid} {rid}: v4 map={v_map} pool={v_pool} / "
+                  f"claude {o['ft_decision']} pool={o.get('pool')} "
+                  f"({theirs.get('inclusion_status','')})")
+    print("  ", dict(dm))
 
     print("\nPer field:")
     tot = Counter()
