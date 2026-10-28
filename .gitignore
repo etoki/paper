@@ -8,7 +8,8 @@
 !metaanalysis/paper_v2/*_anon.pdf
 
 # Claude Code local settings
-.claude/
+.claude/*
+!.claude/skills/
 
 # OS / editor
 .DS_Store
@@ -51,3 +52,4 @@ metaanalysis/sr_update/screening/batches/
 metaanalysis/sr_update/screening/screening_ta.csv
 metaanalysis/sr_update/screening/screening_ta_shortlist.csv
 metaanalysis/sr_update/records_dedup.csv.bak
+metaanalysis/sr_update/extraction/extraction_ft.csv
