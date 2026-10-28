@@ -95,6 +95,10 @@ def main():
     ap.add_argument("--pilot", action="store_true")
     ap.add_argument("--include-only", action="store_true",
                     help="only records proposed include, not maybe")
+    ap.add_argument("--redo", action="store_true",
+                    help="also batch records already extracted; by default "
+                         "a record that has a proposal in extractions/ is "
+                         "left out, so a run adds to the work already done")
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
     rec = records()
@@ -105,6 +109,17 @@ def main():
         return
 
     ids = [r for r, d in keep.items() if d == "include"] if args.include_only else list(keep)
+    if not args.redo:
+        done = set()
+        for q in (HERE / "extractions").glob("*.jsonl"):
+            for ln in q.open(encoding="utf-8"):
+                if ln.strip():
+                    done.add(json.loads(ln).get("record_id"))
+        before = len(ids)
+        ids = [r for r in ids if r not in done]
+        if before != len(ids):
+            print(f"{before - len(ids)} already extracted, left out "
+                  f"(pass --redo to read them again)")
     # include first, then maybe; within a group by record_id, so the
     # reports most likely to be included are read first.
     ids.sort(key=lambda r: (0 if keep[r] == "include" else 1, r))
