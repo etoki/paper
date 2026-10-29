@@ -71,7 +71,8 @@ Do not stop at "the PDF is an image". Work down this ladder and say in
    NUL byte, the literal string `/C0`, a font with no ToUnicode map,
    where the whole text comes back as glyph numbers (`/g36/g81/g3…`) and
    the minus is one more glyph among them, and a minus printed as the
-   digit 2 (`2.202` for -.202). Some tables also carry no minus at all
+   digit 2 (`2.202` for -.202), `¡` or `)` in place of the minus
+   (`)0.51` for -0.51). Some tables also carry no minus at all
    in the text layer while the rendered page shows it. So `-0.13` reads as `0.13`. Before recording a
    correlation table, find one value the running text calls negative and
    check that your extracted copy of that cell is negative too. If it is

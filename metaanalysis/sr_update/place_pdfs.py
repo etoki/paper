@@ -65,6 +65,20 @@ PAGES = 3
 # hand from the filename and the record's title, and kept here so the
 # run stays reproducible.
 BY_HAND = {
+    # 2026-10-29, third round. The PDF title or the first page names the
+    # paper but the text layer is empty, Korean, or the title differs.
+    "49332.pdf": "R06178",
+    # Lievens et al. 2002. The record's title uses a non-ASCII hyphen
+    # ("five‐factor"), so the title match fell on R07970, an encyclopedia
+    # entry titled "Five-Factor Model of Personality".
+    "lievens2002.pdf": "R06188",
+    "Personalmotivationalvolitionalandcontextualantecedentsofprocrastinationinhomework.pdf": "R06363",
+    "View of Factors Mediating the Link Between Engagement and Satisfaction Among Online English-Mediated Instruction Learners During COVID-19.pdf": "R06251",
+    "View of Student's Reflections on Their Learning and Note\u2011Taking Activities in a Blended Learning Course.pdf": "R07066",
+    "kim2004.pdf": "R06218",
+    "schniederjans2005.pdf": "R06217",
+    "nakayama2015.pdf": "R07091",
+    "nakayama2018.pdf": "R07073",
     # Browser-printed pages with no text layer; the PDF title or the
     # filename carries the record's title.
     "View of Characteristics promoted in order to develop student's critical thinking disposition in online discussions during a fully online course.pdf": "R01489",

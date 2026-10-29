@@ -214,3 +214,33 @@ Accepted later the same day (ET: "7本も採用"), so all 35 are ET's:
 and never passed through the sheet (7): R00019, R05720, R06854, R06897,
 R07273, R08635, and R08191 (placed by hand but not checked). Proposed
 excludes are not covered by this acceptance.
+
+## 9. Third round, 2026-10-29 (84 full texts, ft_052-062; R02564 re-read)
+
+New in the pool, all checked in the sheet and so accepted: R06217
+(Schniederjans & Kim 2005, fully web-based, n = 260), R07081 (Nakayama
+2019, fully online, n = 79), R06069 (Orvis 2011, a 55-minute e-learning
+module taken at home within a face-to-face course; borderline under B2,
+worth a look). 38 in the new pool, all ET's.
+
+Worth a look:
+- R06217 / R06218 (Schniederjans & Kim 2005 and Kim & Schniederjans 2004):
+  same authors, course and inventory; R06218 is out of the pool, so no
+  double counting.
+- R07081 / R07040 / R00073 (Nakayama): R07040 is very likely R07081's
+  first-term sample; both R07040 and R00073 are out of the pool.
+- R05991 (Rodrigues, Rose & Hewig 2022) is a PsyArXiv preprint, E7.
+  Eligible otherwise (r_C = -.228, n = 260); a published version would
+  enter the pool.
+- R02564, now complete (184 pp.): MBTI only, a lab session; E1.
+
+Files:
+- R07066: the file was Nakayama et al., EJEL 14(1) 2016, not the 2021
+  chapter. Moved to `fulltext/wrong_paper/`; R07066 is unread.
+- R06363: two pages of twenty; added to `fulltext/incomplete.csv`.
+- lievens2002.pdf was first placed as R07970 (an encyclopedia entry with a
+  short title) and moved to R06188.
+- Not in any record, moved to `fulltext/not_in_records/`: an encyclopedia
+  volume (nakayama2012 (1)), an IEEE magnetics paper (nakayama2019 (1)),
+  and a zip of five Clinical Simulation in Nursing 2025 articles.
+- Two more ways to lose the minus sign: `¡` (R07146) and `)` (R06823).
