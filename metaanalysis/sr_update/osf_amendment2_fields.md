@@ -62,7 +62,7 @@ B1. ADDED SECONDARY OUTCOME (exploratory, post hoc)
 - Attitude towards online learning: the learner's attitude towards, willingness for, or anxiety about online or distance learning, or towards digital learning technology, measured on a quantitative scale.
 It is extracted and analysed under the same rule as the registered secondary outcomes (analysed if k >= 10 per outcome x trait). It is reported as exploratory and post hoc. Other unregistered outcomes (motivation, burnout, autonomy and similar) are not added; studies whose only outcome is one of these remain excluded for want of an eligible outcome, and their coefficients are kept in the extraction log.
 
-=== EARLIER TEXT ===
+=== ORIGINAL TEXT (23 April 2026) ===
 ```
 
 ---
@@ -84,7 +84,7 @@ The review asks whether personality relates to achievement differently when the 
 B3. AMBIGUOUS ELIGIBILITY (replaces "ELIGIBILITY AMBIGUITY RESOLUTION")
 Authors are not contacted (Amendment 1). A report whose eligibility is ambiguous is decided by the reviewer under the definitions in B2, and the decision and its reason are logged. A report whose full text is incomplete is recorded as not assessable and listed separately.
 
-=== EARLIER TEXT ===
+=== ORIGINAL TEXT (23 April 2026) ===
 ```
 
 ---
@@ -95,5 +95,5 @@ Authors are not contacted (Amendment 1). A report whose eligibility is ambiguous
 === AMENDMENT 2 (29 October 2026) ===
 B4. Secondary analysis S1 below applies to the secondary outcome added in Amendment 2 (attitude towards online learning) without change: the same random-effects REML + HKSJ model if k >= 10 per trait; otherwise a narrative report. Results for this outcome are labelled exploratory. The earlier text follows below the line.
 
-=== EARLIER TEXT ===
+=== ORIGINAL TEXT (23 April 2026) ===
 ```
