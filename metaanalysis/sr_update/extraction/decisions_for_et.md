@@ -191,7 +191,14 @@ measured, and the only outcome an attitude or motivation:
   R01797, one sample), TPACK (R06127), knowledge sharing (R06295), stress
   (R07179).
 
-Only the attitude group is large enough to pool, as an exploratory
-secondary outcome. The outcome was not registered, so it has to be
-reported as a deviation, or added to OSF as an amendment before it is
-analysed (ET's step).
+The registration analyses a secondary outcome only if k >= 10 per
+outcome x trait and reports it narratively otherwise. Attitude is the one
+group worth adding; with seven studies now it would be reported
+narratively. The draft amendment is `../osf_amendment2_fields.md`
+(Amendment 2), which ET registers on OSF.
+
+The registration already allows (a): Measured variables says each study
+must report "at least one of the following traits". It also still says
+ambiguous eligibility is settled by contacting the author; Amendment 2
+replaces that, since Amendment 1 stopped author contact only for missing
+statistics.
