@@ -202,3 +202,15 @@ must report "at least one of the following traits". It also still says
 ambiguous eligibility is settled by contacting the author; Amendment 2
 replaces that, since Amendment 1 stopped author contact only for missing
 statistics.
+
+## 8. Records ET has accepted (2026-10-29)
+
+ET: a record checked in the hand-download sheet is ET's judgement, and a
+proposal to include it is accepted. 77 such proposals (include or
+include_with_caveat) were added to `et_decisions.csv`, with the five
+decisions of section 7: 82 in all. Of the 35 in the pool, 28 are now ET's.
+
+Still Claude's proposal only, because the PDF came from the automatic fetch
+and never passed through the sheet (7): R00019, R05720, R06854, R06897,
+R07273, R08635, and R08191 (placed by hand but not checked). Proposed
+excludes are not covered by this acceptance.
