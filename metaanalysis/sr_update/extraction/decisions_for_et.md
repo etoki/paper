@@ -210,7 +210,7 @@ proposal to include it is accepted. 77 such proposals (include or
 include_with_caveat) were added to `et_decisions.csv`, with the five
 decisions of section 7: 82 in all. Of the 35 in the pool, 28 are now ET's.
 
-Still Claude's proposal only, because the PDF came from the automatic fetch
+Accepted later the same day (ET: "7本も採用"), so all 35 are ET's:
 and never passed through the sheet (7): R00019, R05720, R06854, R06897,
 R07273, R08635, and R08191 (placed by hand but not checked). Proposed
 excludes are not covered by this acceptance.

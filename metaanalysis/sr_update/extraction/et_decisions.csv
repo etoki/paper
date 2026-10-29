@@ -1,9 +1,5 @@
 record_id,et_ft_decision,et_ft_reason,et_pool,et_note
-R01616,exclude,E1,no,"2026-10-29: the personality instrument is never named, so it cannot be shown to be validated."
-R02009,exclude,E2,,"2026-10-29: a campus course that uses an LMS is face-to-face teaching, not online learning."
-R05721,exclude,E2,,2026-10-29: a single lab session with desktop VR is not online learning.
-R03625,include_with_caveat,,no,"2026-10-29: student-chosen or hybrid delivery is in scope (evidence map). No achievement statistic, so not in the pool."
-R04747,exclude,E1,,2026-10-29: the Freiburg Personality Inventory is not a Big Five measure.
+R00019,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R00034,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00035,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00041,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -40,6 +36,8 @@ R01287,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; E
 R01434,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R01472,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R01489,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01616,exclude,E1,no,"2026-10-29: the personality instrument is never named, so it cannot be shown to be validated."
+R02009,exclude,E2,,"2026-10-29: a campus course that uses an LMS is face-to-face teaching, not online learning."
 R02051,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R02217,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R02248,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -48,8 +46,12 @@ R02288,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts t
 R02504,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R02906,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R03436,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R03625,include_with_caveat,,no,"2026-10-29: student-chosen or hybrid delivery is in scope (evidence map). No achievement statistic, so not in the pool."
 R03790,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R03949,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R04747,exclude,E1,,2026-10-29: the Freiburg Personality Inventory is not a Big Five measure.
+R05720,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R05721,exclude,E2,,2026-10-29: a single lab session with desktop VR is not online learning.
 R05735,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R05843,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R05858,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -66,10 +68,14 @@ R06438,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; E
 R06443,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06466,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06745,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06854,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R06897,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R07171,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R07273,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R07550,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R07711,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R07992,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08191,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R08227,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08248,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08249,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -80,4 +86,5 @@ R08573,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts t
 R08583,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08588,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08594,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08635,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R08643,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
