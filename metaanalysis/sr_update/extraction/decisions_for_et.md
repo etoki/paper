@@ -260,3 +260,21 @@ Worth a look: R07993 (Rivers 2022, fully online, IPIP; outcome is the
 rating of online-education affordances, proposed E4 as an attitude; if
 read as satisfaction it is map only). R07370 is a one-page repository
 cover; added to `fulltext/incomplete.csv`.
+
+## 11. Priority 1 and 2 round, 2026-10-30 (8 full texts, ft_068)
+
+All 8 proposed exclude; the pool is unchanged at 39 (all ET's).
+- E2 (no online instruction): R07186 Wu 2025 (Fall 2021 return to campus;
+  BFI-10 N as a control, engagement only), R07712 Tabak 2009 (no delivery
+  mode named), R07978 Azeem 2025 (GenAI use on campus degrees), R08456
+  Naqshbandi 2017 (Facebook use), R08486 Cao 2020 (campus English course;
+  published 2020, the record says 2019).
+- E1: R07851 Tang 2025 (no personality measure), R08550 Soto 2022 (the GPA
+  study measured BESSI skills only).
+- E4: R08041 Zheng 2018 (two-page data-set paper).
+
+Worth a look: R07186, if the Fall 2021 return term is read as hybrid it
+would be engagement only and map only.
+
+Not in any record, moved to `fulltext/not_in_records/`: Bakar et al. 2023
+(IJARBSS, Malaysia), which is not R07999 (Isha 2024, AIP).
