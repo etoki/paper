@@ -157,3 +157,41 @@ Files:
 - A seventh way to lose minus signs: R05821's text layer prints the minus
   as the digit 2 (`2.202` for -.202). It was an exclude, so no value is
   affected, but criteria_ft.md should list it.
+
+## 7. ET's answers (2026-10-29)
+
+The theme, in ET's words: online learning (recorded or distance) puts the
+learner outside the room, where the environment controls behaviour less
+than a timetabled class does. The review asks whether personality shows
+different effects there than in ordinary learning settings.
+
+| Question | Answer | Effect |
+|---|---|---|
+| R01616, instrument never named | exclude E1 | pool 36 -> 35 |
+| R02009, campus course with an LMS | face-to-face, exclude E2 | none |
+| R05721, desktop VR in a lab | exclude E2 | none |
+| R03625, chosen or hybrid delivery | in scope; no achievement statistic, so map only | none |
+| R04747, Freiburg Personality Inventory | not Big Five, exclude E1 | none |
+| (a) a single Big Five domain | eligible | the 11 records of section 1 stay; R00126 / R06243 (Baker 2019) should be read the same way |
+| (b) attitude / motivation outcomes | allowed if there are enough studies to say something | see below |
+
+The per-record answers are in `et_decisions.csv`, which
+`merge_extractions.py` reads, so they survive a rebuild of the sheet. The
+rules are in `criteria_ft.md` version 4.
+
+**(b) How many studies there are.** Online or distance setting, Big Five
+measured, and the only outcome an attitude or motivation:
+
+- Attitude to online learning or to digital technology (7): R05899
+  (Bhagat 2019), R06412 (Randler 2014), R05757 (Liang 2025), R06004 and
+  R06871 (Novikova), R06865 (Kashirsky 2024), R07432 (Austria 2020).
+- Motivation (3): R06467, R05881, R08245. R06806 is hybrid (A5).
+- One study each: burnout (R06276), need satisfaction (R07229), e-learning
+  autonomy (R08563), cyberslacking (R08579), test anxiety (R00076 and
+  R01797, one sample), TPACK (R06127), knowledge sharing (R06295), stress
+  (R07179).
+
+Only the attitude group is large enough to pool, as an exploratory
+secondary outcome. The outcome was not registered, so it has to be
+reported as a deviation, or added to OSF as an amendment before it is
+analysed (ET's step).

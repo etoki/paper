@@ -9,7 +9,10 @@ Claude only **proposes**. The reviewer (ET) makes the final decision and
 confirms every value. 20% of the full texts are re-read after at least
 seven days, as registered.
 
-Version: 3 (2026-10-28). Any change gets a new version number and date.
+Version: 4 (2026-10-29). Any change gets a new version number and date.
+
+Version 4 adds ET's rulings of 2026-10-29 (section "ET's rulings" below)
+and a fifth way the minus sign is lost.
 - v2 to v3, after the second pilot on the same 25 studies:
   - the order of outcomes said nothing about **which achievement measure**
     to take when a study reports more than one. One study's five
@@ -64,10 +67,12 @@ Do not stop at "the PDF is an image". Work down this ladder and say in
    hold the method, the sample and the correlation table. Say that the numbers came from OCR, because a
    misread digit changes an effect size.
 4. **Check the signs before trusting a table.** Some text layers drop
-   every minus sign. Four patterns have turned up so far: `(cid:0)`, a
-   NUL byte, the literal string `/C0`, and a font with no ToUnicode map,
+   every minus sign. Five patterns have turned up so far: `(cid:0)`, a
+   NUL byte, the literal string `/C0`, a font with no ToUnicode map,
    where the whole text comes back as glyph numbers (`/g36/g81/g3…`) and
-   the minus is one more glyph among them. So `-0.13` reads as `0.13`. Before recording a
+   the minus is one more glyph among them, and a minus printed as the
+   digit 2 (`2.202` for -.202). Some tables also carry no minus at all
+   in the text layer while the rendered page shows it. So `-0.13` reads as `0.13`. Before recording a
    correlation table, find one value the running text calls negative and
    check that your extracted copy of that cell is negative too. If it is
    not, re-read the table with a layout-aware extractor (`pdfplumber`)
@@ -104,6 +109,37 @@ sample sits in timetabled classes on a campus, is not a study of online
 learning. That is `exclude` with `E2`, and `notes` says which terms were
 searched for and found nowhere. Use `unclear` only when the file is
 incomplete, not when the report is complete and silent.
+
+### ET's rulings (2026-10-29)
+
+The review asks whether personality matters differently when the learner
+is not in the room: online, recorded or distance teaching puts weaker
+situational control on the learner than a timetabled class does. The
+rulings below follow from that question.
+
+- **A campus course that uses an LMS is face-to-face teaching.** Canvas,
+  Moodle or Blackboard alongside timetabled classes does not make a
+  course online. `exclude`, `E2`.
+- **A single laboratory session with an educational tool** (desktop VR,
+  a video watched in a lab) is not online learning. `exclude`, `E2`.
+- **Student-chosen or hybrid delivery is in scope** (attend in person or
+  watch the recording). It goes to the evidence map under A5; it enters
+  the pool only with an achievement statistic for the online students.
+- **The personality instrument must be named or sourced.** An unnamed
+  "personality questionnaire" cannot be shown to be validated: `exclude`,
+  `E1`.
+- **Inventories that are not Big Five or HEXACO** (Freiburg Personality
+  Inventory, MBTI, Keirsey) are `E1`, even where one of their scales
+  shares a name with a Big Five domain.
+- **A single Big Five domain is an eligible exposure** when it is measured
+  with a validated scale (a conscientiousness scale on its own, say).
+  Single constructs outside the Big Five (grit, proactive personality,
+  core self-evaluation) remain `E1`.
+- **Attitudes and motivation towards online learning** are not a
+  registered outcome. Keep proposing `exclude` `E4` for a report whose
+  only outcome is one of these, with every coefficient in `notes`, so
+  that the reports can be gathered as an exploratory secondary outcome if
+  there are enough of them. ET decides that, not the reader.
 
 ### Caveats that are registered decisions
 

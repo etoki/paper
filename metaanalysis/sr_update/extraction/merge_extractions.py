@@ -316,6 +316,24 @@ def full():
                          "title": r.get("title", ""), "year": r.get("year", ""),
                          "journal": r.get("journal", ""), "doi": r.get("doi", ""),
                          **{k: f.get(k, "") for k in COMPARE}})
+    # ET's decisions live in et_decisions.csv, which is committed. The
+    # sheet is rebuilt from scratch on every run, so a decision typed only
+    # into extraction_ft.csv would be wiped by the next batch.
+    et_path = HERE / "et_decisions.csv"
+    et = {}
+    if et_path.exists():
+        with et_path.open(encoding="utf-8-sig") as f:
+            et = {r["record_id"]: r for r in csv.DictReader(f)}
+    seen = {r["record_id"] for r in rows}
+    for rid in sorted(set(et) - seen):
+        problems.append(f"et_decisions.csv names {rid}, which no batch holds")
+    for r in rows:
+        d = et.get(r["record_id"])
+        if d:
+            r["et_ft_decision"] = d["et_ft_decision"]
+            r["et_ft_reason"] = d["et_ft_reason"]
+            r["et_note"] = d["et_note"]
+            r["et_pool"] = d.get("et_pool", "")
     for p in problems:
         print("PROBLEM", p)
     if problems:
@@ -323,7 +341,7 @@ def full():
     order = {"include": 0, "include_with_caveat": 1, "unclear": 2, "exclude": 3}
     rows.sort(key=lambda r: (order.get(r["claude_ft_decision"], 4), r["record_id"]))
     fields = (["record_id", "claude_ft_decision", "claude_ft_reason", "claude_pool",
-               "caveat", "et_ft_decision", "et_ft_reason", "et_note",
+               "caveat", "et_ft_decision", "et_ft_reason", "et_pool", "et_note",
                "title", "year", "journal", "doi"] + COMPARE
               + ["text_route", "pages_read", "notes", "batch"])
     with (HERE / "extraction_ft.csv").open("w", encoding="utf-8-sig", newline="") as f:
@@ -333,6 +351,14 @@ def full():
     print(f"{len(rows)} reports; decisions: "
           f"{dict(Counter(r['claude_ft_decision'] for r in rows))}")
     print(f"pool = yes: {sum(1 for r in rows if r['claude_pool'] == 'yes')}")
+    def pooled(r):
+        if r.get("et_ft_decision"):
+            if r["et_ft_decision"] == "exclude":
+                return False
+            return (r.get("et_pool") or r["claude_pool"]) == "yes"
+        return r["claude_pool"] == "yes"
+    print(f"ET has decided {sum(1 for r in rows if r['et_ft_decision'])}; "
+          f"pool = yes after those decisions: {sum(1 for r in rows if pooled(r))}")
 
 
 if __name__ == "__main__":
