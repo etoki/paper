@@ -283,6 +283,7 @@ R06158,ok,title,The influence of personality traits and basic psychological need
 R06178,ok,title,An Analysis of Factors Affecting Student Satisfaction in Online Liberal Arts Software Cour,10.32431/kace.2026.29.4.008
 R06179,ok,doi 10.1080/20590776.2026.2708689,How latent personality profiles shape student engagement with artificial intelligence from,10.1080/20590776.2026.2708689
 R06184,ok,doi 10.1016/s0378-7206(03)00028-4,Assessment of learner satisfaction with asynchronous electronic learning systems,10.1016/s0378-7206(03)00028-4
+R06188,ok,title,Medical students' personality characteristics and academic performance: a five‐factor mode,10.1046/j.1365-2923.2002.01328.x
 R06189,ok,doi 10.1016/j.paid.2005.02.013,The relationship between the big five personality traits and academic motivation,10.1016/j.paid.2005.02.013
 R06190,ok,doi 10.1016/j.chb.2012.12.019,"Collaboration factors, teamwork satisfaction, and student attitudes toward online collabor",10.1016/j.chb.2012.12.019
 R06196,ok,title,Does the big five predict learning approaches?,10.1016/s0191-8869(02)00125-3
@@ -383,7 +384,6 @@ R07010,ok,doi 10.1016/j.iheduc.2003.11.003,Improving online learning: Student pe
 R07024,ok,title,Motivation and Learner Characteristics Affecting Online Learning and Learning Application,10.2190/0lw0-ke8x-mdyh-x27f
 R07040,ok,doi 10.1109/trustcom.2012.102,Causal Analysis of Student's Characteristics of Note-Taking Activities and Learning Perfor,10.1109/trustcom.2012.102
 R07063,ok,doi 10.1186/s41239-017-0048-z,The possibility of predicting learning performance using features of note taking activitie,10.1186/s41239-017-0048-z
-R07066,no_text,0 chars extracted,Student’s Reflections on Their Learning and Note-Taking Activities in a Blended Learning C,10.1007/978-981-16-6104-4_7
 R07073,likely,"authors nakayama,mutsuura + year 2018",Contributions of Student’s Assessment of Reflections on the Prediction of Learning Perform,10.1109/ithet.2018.8424785
 R07076,ok,title,Using Study Times for Identifying Types of Learners in a Distance Training for Trainee Tea,10.17718/tojde.557728
 R07081,ok,doi 10.1109/iv.2019.00057,Reflections on Note-taking Instructions for Participants and their Effectiveness in a Full,10.1109/iv.2019.00057
@@ -402,37 +402,61 @@ R07211,ok,doi 10.1007/s10212-011-0099-9,Predicting academic success in higher ed
 R07229,ok,doi 10.3389/feduc.2021.681840,"Academic Self-Regulation, Chronotype and Personality in University Students During the Rem",10.3389/feduc.2021.681840
 R07273,ok,doi 10.3389/fpsyg.2026.1876039,Personality-related learning pathways in virtual simulation: a theory-informed mixed-metho,10.3389/fpsyg.2026.1876039
 R07289,ok,title,Unraveling the impact of the Big Five personality traits on academic performance: The mode,10.1016/j.lindif.2012.03.013
+R07303,ok,doi 10.1016/j.compedu.2020.103851,"The impact of learner-, instructor-, and course-level factors on online learning",10.1016/j.compedu.2020.103851
 R07354,ok,title,Personality Traits and Performance in Online Game-Based Learning: Collaborative versus Ind,
 R07357,ok,doi 10.4018/ijhcitp.2016070103,Big Five Personality in Online Learning and Games,10.4018/ijhcitp.2016070103
+R07370,ok,title,Automatic Personality Identification Using Students’ Online Learning Behavior,10.1109/tlt.2019.2924223
 R07389,ok,doi 10.1007/s10639-023-11833-2,Influence of Individual-technology-task-environment Fit on University Student Online Learn,10.1007/s10639-023-11833-2
 R07392,ok,doi 10.1016/j.heliyon.2024.e28104,Learners’ continuance intention in multimodal language learning education: An innovative m,10.1016/j.heliyon.2024.e28104
 R07431,ok,doi 10.1186/s12912-025-02697-7,"Relationship between academic performance, personality traits, and anxiety level among Egy",10.1186/s12912-025-02697-7
 R07432,ok,doi 10.1186/s40359-025-02451-3,"The relationship between students’ personality traits, attention state, and use of regulat",10.1186/s40359-025-02451-3
+R07512,ok,doi 10.1080/15623599.2022.2152949,Identifying determinants of student learning effects in intensive online environments: an ,10.1080/15623599.2022.2152949
+R07523,ok,doi 10.1007/s10639-024-12822-9,Investigating the impact of mobile blended learning on history students’ academic achievem,10.1007/s10639-024-12822-9
+R07533,ok,doi 10.1080/10447318.2024.2328914,"Learning From Online Instructional Videos Considering Video Presentation Modes, Technologi",10.1080/10447318.2024.2328914
+R07538,ok,doi 10.1007/s12144-023-05105-y,Psychological state of college students’ online english course learning under normalizatio,10.1007/s12144-023-05105-y
 R07550,ok,doi 10.1109/icalt64023.2025.00008,Exploring the Design of Learner Control in Pedagogical Conversational Agents and Its Effec,10.1109/icalt64023.2025.00008
+R07551,ok,doi 10.1177/21582440251356441,Impact of Self-Concept and Self-Efficacy on Foreign Language Learners in Online and Face-t,10.1177/21582440251356441
+R07555,ok,doi 10.31849/reila.v3i3.8288,Conscientiousness and English Language Performance amidst the COVID-19 Pandemic: Mediation,10.31849/reila.v3i3.8288
 R07562,ok,doi 10.1186/s43031-022-00062-1,Exploring the relationship between individual characteristics and argumentative discourse ,10.1186/s43031-022-00062-1
+R07594,ok,doi 10.47175/rielsj.v3i4.616,Factors Affecting Pupils’ Learning in the New Normal at Saint Michael College of Caraga,10.47175/rielsj.v3i4.616
+R07599,ok,title,Personality and Academic Performance in College,10.33915/etd.12016
+R07636,ok,doi 10.12677/ae.2023.13111400,The Impact of Different Social Media Usage Purposes and Social Presence on College Student,10.12677/ae.2023.13111400
 R07676,ok,doi 10.3389/feduc.2026.1765742,Personality traits and digital tool integration for quality education: a mixed-methods stu,10.3389/feduc.2026.1765742
+R07700,ok,doi 10.1016/j.compedu.2004.12.004,Comparing dropouts and persistence in e-learning courses,10.1016/j.compedu.2004.12.004
 R07709,ok,doi 10.1016/j.paid.2015.04.030,"Personality, academic majors and performance: Revealing complex patterns",10.1016/j.paid.2015.04.030
+R07710,ok,title,Relationship between student characteristics and academic achievement in distance educatio,10.17718/tojde.09839
 R07711,ok,title,Prediction of Learning and Satisfaction in Web-Based and Lecture Courses,10.2190/dxju-7hgj-1rvp-q5f2
 R07730,ok,doi 10.3389/fpsyg.2023.1266236,Impact of personality on cadet academic and military performance within mediating role of ,10.3389/fpsyg.2023.1266236
+R07786,ok,doi 10.1016/j.iheduc.2009.08.001,Toward deep learning for adult students in online courses,10.1016/j.iheduc.2009.08.001
+R07796,ok,doi 10.1016/j.lindif.2013.04.012,Approaches to studying across the adult life span: Evidence from distance education,10.1016/j.lindif.2013.04.012
 R07799,ok,title,Psychometric properties of the BFI-K: A cross-validation study,
+R07849,ok,doi 10.1007/s00181-023-02469-9,Covid-19 and education: a study with undergraduate students,10.1007/s00181-023-02469-9
+R07889,ok,doi 10.1016/j.compedu.2014.08.006,Understanding the MOOCs continuance: The role of openness and reputation,10.1016/j.compedu.2014.08.006
 R07959,ok,doi 10.3390/jintelligence6020027,Personality and Intelligence Interact in the Prediction of Academic Achievement,10.3390/jintelligence6020027
-R07970,ok,title,Five-Factor Model of Personality,10.1007/978-1-4419-1005-9_1226
 R07992,ok,doi 10.1080/10494820.2023.2197960,Using the instant semantic analysis and feedback system for mining effective behavioural p,10.1080/10494820.2023.2197960
+R07993,ok,doi 10.1155/2022/9719729,Stress Mediates the Relationship between Personality and the Affordance of Socially Distan,10.1155/2022/9719729
+R08029,ok,doi 10.3390/educsci11070361,"Learning, Student Digital Capabilities and Academic Performance over the COVID-19 Pandemic",10.3390/educsci11070361
 R08040,ok,doi 10.3846/bme.2015.297,"RELATIONSHIP MODEL OF PERSONALITY, COMMUNICATION, STUDENT ENGAGEMENT, AND LEARNING SATISFA",10.3846/bme.2015.297
 R08102,ok,title,Big Five Personality Traits and Work Drive as Predictors of Adolescent Academic Performanc,
 R08105,ok,title,An Investigation of the Big Five and Narrow Personality Traits in Relation to Academic Per,
 R08106,ok,title,Aggression and the Big Five Personality Factors of Grades and Attendance,
 R08112,ok,doi 10.1136/bmj.326.7386.429,"Pilot study of the roles of personality, references, and personal statements in relation t",10.1136/bmj.326.7386.429
 R08113,mismatch,"no doi, title, or author found in the first pages","The measurement of fear of success and its relationship to personality, perceived parentin",
+R08139,ok,doi 10.1111/j.1467-6494.2004.00309.x,Nonlinear Personality–Performance Relationships and the Spurious Moderating Effects of Tra,10.1111/j.1467-6494.2004.00309.x
 R08191,ok,title,USING PERSONALITY VARIABLES TO PREDICT ACADEMIC SUCCESS IN PERSONALIZED SYSTEM OF INSTRUCT,
 R08212,no_text,0 chars extracted,"Personality, academic attribution, and substance use as predictors of academic achievement",
+R08226,ok,doi 10.18355/xl.2018.11.02.11,Language acquisition through massive open online courses (MOOCs): opportunities and restri,10.18355/xl.2018.11.02.11
 R08227,ok,doi 10.1145/2930238.2930240,On the Impact of Personality in Massive Open Online Learning,10.1145/2930238.2930240
 R08228,ok,doi 10.1186/s40359-023-01366-1,Structural equation modeling of university students’ academic resilience academic well-bei,10.1186/s40359-023-01366-1
+R08230,ok,doi 10.1108/tlo-11-2022-0130,Psychological expedient of multimedia in blended learning and metamemory satisfaction,10.1108/tlo-11-2022-0130
 R08234,ok,title,Association between personality traits diversity in teams and their performance in a semi-,10.18260/1-2--38372
 R08237,ok,doi 10.1007/s10639-021-10456-9,Designing a gamified e-learning environment for teaching undergraduate ERP course based on,10.1007/s10639-021-10456-9
+R08238,ok,doi 10.1007/978-3-030-23990-9_12,Cognitive Emotions Recognition in e-Learning: Exploring the Role of Age Differences and Pe,10.1007/978-3-030-23990-9_12
+R08240,ok,doi 10.1177/1932202x11415003,College Student Effort Expenditure in Online Versus Face-to-Face Courses,10.1177/1932202x11415003
 R08245,ok,title,STRUCTURAL EQUATION MODELS EXAMINING THE RELATIONSHIPS BETWEEN THE BIG FIVE PERSONALITY FA,
 R08248,ok,doi 10.1177/15210251231155488,Contributing Factors for Success of Nontraditional Students at Online Doctoral Programs,10.1177/15210251231155488
 R08249,ok,doi 10.48084/etasr.17778,Personality Recognition in Learning Environments: A Multimodality Machine Learning Framewo,10.48084/etasr.17778
+R08252,ok,doi 10.1007/s10212-024-00829-2,Equal opportunities for non-traditional students? Dropout at a private German distance uni,10.1007/s10212-024-00829-2
 R08268,ok,doi 10.1080/0729436032000168513,Exploring first‐year academic achievement through structural equation modelling,10.1080/0729436032000168513
 R08296,ok,doi 10.3390/brainsci11091205,"Computer Programming E-Learners’ Personality Traits, Self-Reported Cognitive Abilities, an",10.3390/brainsci11091205
 R08311,ok,doi 10.1037/pspp0000089,True grit and genetics: Predicting academic achievement from personality.,10.1037/pspp0000089
@@ -457,6 +481,7 @@ R08485,ok,doi 10.3389/fpsyg.2019.03075,"Academic Achievement, Self-Concept, Pers
 R08489,ok,doi 10.1016/j.paid.2020.109917,"Personality, Behavioral strengths and difficulties and performance of adolescents with hig",10.1016/j.paid.2020.109917
 R08496,ok,title,"The big five inventory, substance abuse history, and academic success among students major",
 R08500,ok,doi 10.3389/fpsyg.2022.1033524,Narrowing down dimensions of e-learning readiness in continuing vocational education — per,10.3389/fpsyg.2022.1033524
+R08502,ok,doi 10.3390/educsci11120776,University Teacher Students’ Learning in Times of COVID-19,10.3390/educsci11120776
 R08558,ok,doi 10.3389/fpsyg.2021.627440,"Unraveling the Relationship Between Teacher-Assigned Grades, Student Personality, and Stan",10.3389/fpsyg.2021.627440
 R08560,ok,title,… medium naturalness and personality traits shape academic achievement and perceived learn,
 R08563,ok,doi 10.55982/openpraxis.14.4.155,Exploring the relationship between personality traits and e-learning autonomy of distance ,10.55982/openpraxis.14.4.155
@@ -468,14 +493,18 @@ R08573,ok,title,How personality affects academic success. The case of Hellenic O
 R08577,ok,title,Academic achievement: the effect of project-based online learning method and student engag,
 R08578,no_text,0 chars extracted,Technology acceptance and performance in online learning environments: Impact of self-regu,
 R08579,ok,title,Students' cyberslacking behaviour in e-learning environments: the role of the Big Five per,
+R08582,ok,doi 10.1080/095239800361482,The comparative suitability of three ICT distance learning methodologies for college level,10.1080/095239800361482
 R08583,ok,title,Factors contributing to dropping out of adults' programming e-learning,
 R08588,ok,title,"How do medium naturalness, teaching-learning interactions and Students' personality traits",
+R08589,ok,title,"Internet addiction, academic performance and personality traits: A correlational study amo",10.1504/ijlt.2017.086382
 R08592,ok,doi 10.1186/s12909-020-02312-0,Student perspective of classroom and distance learning during COVID-19 pandemic in the und,10.1186/s12909-020-02312-0
 R08593,ok,title,A model of e-learning through achievement motivation and academic achievement among univer,
 R08594,ok,title,"Endorsed, or just enforced? Personality and preferences for online learning during COVID-1",
 R08597,ok,title,Analysing the key enablers of students' readiness for online learning: An interpretive str,
 R08598,ok,title,Personality dominance on students' grades and permanence in a massive open online course (,
 R08600,ok,title,The switch to online learning during the COVID-19 pandemic: the interplay between personal,
+R08603,ok,doi 10.1080/01587919.2014.891427,"Satisfaction and success in online learning as a function of the needs for affiliation, au",10.1080/01587919.2014.891427
+R08611,ok,title,Relationships between learning styles and online learning,10.1111/j.1937-8327.2006.tb00378.x
 R08617,ok,doi 10.3389/fpsyg.2020.02076,Do individual differences in cognition and personality predict retrieval practice activiti,10.3389/fpsyg.2020.02076
 R08618,ok,title,"Student adaptation to distance learning: An analysis of the effectiveness, benefits and ri",
 R08624,likely,authors sandybayev + year 2020,The impact of e-learning technologies on student's motivation: Student centered interactio,
@@ -484,12 +513,15 @@ R08627,ok,doi 10.1186/s12909-024-05572-2,E-learning platforms in ideological and
 R08633,ok,title,Exploration of Anxiety Factors among Students of Distance Learning: A Case Study of Allama,
 R08635,ok,doi 10.2147/amep.s314644,Influence of personality traits and learning styles on undergraduate medical students' aca,10.2147/amep.s314644
 R08636,ok,title,"Video gameplay, personality and academic performance",
+R08638,ok,doi 10.1080/0158791930140108,Study practices and attitudes related to academic success in a distance learning programme,10.1080/0158791930140108
 R08643,ok,title,A model of personal factors promoting the success of online-course learning (on the exampl,
 R08644,ok,title,Students' perception about learning using MOOC,
 R08646,ok,doi 10.1007/s11162-022-09716-5,Conscientiousness as a predictor of the gender gap in academic achievement,10.1007/s11162-022-09716-5
 R08647,ok,title,Analysis of The Development of Non-Cognitive Assessment Instrument to Support Online Histo,
 R08649,ok,title,Examining the Relationship Between Self-Regulation and Academic Performance Among Undergra,
 R08650,ok,doi 10.3389/fpsyg.2023.1276266,"A structural equation model of online learning: investigating self-efficacy, informal digi",10.3389/fpsyg.2023.1276266
+R08653,ok,doi 10.1080/01587919.2019.1656153,"Learning analytics and open, flexible, and distance learning",10.1080/01587919.2019.1656153
+R08655,ok,doi 10.1007/s10639-023-11699-4,Management and leadership in online learning,10.1007/s10639-023-11699-4
 R08664,likely,authors x tao + year 2023,Towards an understanding of the engagement and emotional behaviour of MOOC students using ,
 R08667,ok,doi 10.3389/fpsyg.2023.1104633,Challenges and perceptions of e-learning for educational sustainability in the “new normal,10.3389/fpsyg.2023.1104633
 R08668,ok,title,Structural relationship of key factors for student satisfaction and achievement in asynchr,

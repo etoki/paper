@@ -244,3 +244,19 @@ Files:
   volume (nakayama2012 (1)), an IEEE magnetics paper (nakayama2019 (1)),
   and a zip of five Clinical Simulation in Nursing 2025 articles.
 - Two more ways to lose the minus sign: `¡` (R07146) and `)` (R06823).
+
+## 10. Priority-1 round, 2026-10-29 (33 full texts, ft_063-067)
+
+New in the pool, checked and so accepted: R07555 (Bourrouk 2021,
+emergency-remote English course, conscientiousness only, FFM 8 items,
+beta_C = .140 from a model with SRL, self-reported final mark). Its first
+term began face to face before the March 2020 switch; worth a look. 39 in
+the new pool, all ET's.
+
+Map only: R07599 (Alderson 2022 thesis, BFI-2 and cumulative GPA, a 2019
+cohort taught partly remote; mixed delivery, A5).
+
+Worth a look: R07993 (Rivers 2022, fully online, IPIP; outcome is the
+rating of online-education affordances, proposed E4 as an attitude; if
+read as satisfaction it is map only). R07370 is a one-page repository
+cover; added to `fulltext/incomplete.csv`.
