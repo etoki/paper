@@ -109,3 +109,51 @@ R07289 (working-paper cover). All four are proposed `unclear`.
   minus character at all in the text layer, and the rendered page shows
   them. Both readers caught it by checking a value the text calls negative
   (step 4 of the ladder), which is the step that exists for this.
+
+## 6. Added 2026-10-29, second round (62 more full texts, ft_044-051)
+
+66 PDFs placed; 62 read (the other four are proposed exclude at the
+title/abstract stage). Two new proposals for the pool, so 36 in all:
+
+- **R03790** (Ayalon 2023): Israeli grades 7-12 on Zoom during the 2021
+  closure, BFI-44 Hebrew, n = 251. The outcome is a single self-rated item
+  for 2020 achievement (1-3). The n is inferred from F(1, 247); Table 5
+  gives none. The N value, -.19, was confirmed on the rendered page because
+  the right-to-left layout splits the sign from the number.
+- **R01616** (Idrizi 2018): no whole-sample correlation, only four tables
+  of 35 students each (the same 70 students in two courses). Table 4 (course
+  1, group A) is recorded; the other three are in `notes`. The instrument
+  is never named, and the fifth trait is labelled only "Emotional", so the
+  sign of r_N needs your reading. Pooled only if you accept an unnamed
+  instrument.
+
+Borderline calls worth a look:
+
+- R02009 (Ong 2026): BFI, NUS first-years in on-campus courses that all
+  use Canvas. Proposed E2; if LMS-supported campus courses count, it is
+  include_with_caveat with pool = no (group means only).
+- R03625 (Bassili 2006): mixed sections; the outcome is the share of
+  lectures watched online. include_with_caveat, pool = no; E4 if that is
+  not an eligible behaviour.
+- R04747 (FPI, Freiburg inventory), R02742 and R03668 (Karahoca, the same
+  n = 116 sample in 2009 and 2013, an unnamed four-factor survey): E1.
+- R05757 (Liang 2025, BFI-2, online language course, n = 1015) and R05881
+  (Ku 2022): proposed E4 because the outcomes are strategies, motivation
+  and attitudes. These join section 2's outcome question; values in
+  `notes`.
+- R05721 (desktop VR in a lab): E2 unless desktop VR counts as online.
+- Many classics now downloaded (Komarraju 2011, Noftle 2007, Paunonen 2001,
+  Lounsbury 2003, Chamorro-Premuzic 2003, and others) are campus studies
+  that never name a delivery mode: E2 under criteria v3.
+
+Files:
+
+- R03617 is IGI Global's two-page preview, now in `fulltext/incomplete.csv`
+  (13 rows).
+- Six files matched no record and were moved to `fulltext/not_in_records/`:
+  Huang 2023 (peer feedback and burnout), Fernando 2024 (MJSSH), Tshering &
+  Wangchuk 2026, Lewohl 2023, Ratnapala (data mining), Weber (Kansas
+  transfer students).
+- A seventh way to lose minus signs: R05821's text layer prints the minus
+  as the digit 2 (`2.202` for -.202). It was an exclude, so no value is
+  affected, but criteria_ft.md should list it.

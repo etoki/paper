@@ -65,6 +65,14 @@ PAGES = 3
 # hand from the filename and the record's title, and kept here so the
 # run stays reproducible.
 BY_HAND = {
+    # Browser-printed pages with no text layer; the PDF title or the
+    # filename carries the record's title.
+    "View of Characteristics promoted in order to develop student's critical thinking disposition in online discussions during a fully online course.pdf": "R01489",
+    # PDF title is the Russian title of R04747 (Predictive value of
+    # psychometric testing ... medical education); no text layer.
+    "aaa.pdf": "R04747",
+    # The text layer is font garbage; the filename is the record's title.
+    "Opening_Doors_for_Learners_Barriers_and.pdf": "R03303",
     "The_Association_of_Formative_Feedback_with_Engagement_and_Student_Performance.pdf": "R03949",
     "downs2019.pdf": "R06021",
     # No text layer at all; the filename carries the full title.
@@ -250,7 +258,8 @@ def main():
     pdf_dir = args.out / "pdf"
     pdf_dir.mkdir(parents=True, exist_ok=True)
 
-    files = sorted(p for p in args.out.glob("*.pdf"))
+    files = sorted(p for p in args.out.iterdir()
+                   if p.is_file() and p.suffix.lower() == ".pdf")
     if not files:
         sys.exit(f"No PDFs directly in {args.out}. Nothing to place.")
 
