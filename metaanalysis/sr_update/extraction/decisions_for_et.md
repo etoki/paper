@@ -278,3 +278,31 @@ would be engagement only and map only.
 
 Not in any record, moved to `fulltext/not_in_records/`: Bakar et al. 2023
 (IJARBSS, Malaysia), which is not R07999 (Isha 2024, AIP).
+
+## 12. Mostly priority-3 round, 2026-10-31 (73 full texts, ft_069-078)
+
+All 73 proposed exclude (E2 66, E1 7); the pool
+is unchanged at 39 (all ET's). Almost all are face-to-face personality and
+achievement studies from 1932-2008 (school or campus), none mentioning any
+online delivery. Priority 3 had 73 read and 0 eligible, as before (now 0 of
+159 read in that tier).
+
+E1 calls that apply the 2026-10-29 rulings (non-Big Five inventories):
+R07660 (self-made EPTSLOQ), R07902 (Hogan HPI, three scales), R08104
+(Colgate Schedule), R08116 (ABLE), R08221 (JEPI), R08272 (PRF-derived
+factors), R08316 (EPQ and CPI). Each would also be E2. R07178 (Nursupiamin
+2025, OCR) is E2 with an unnamed 20-item instrument.
+
+Worth a look:
+- R08316 Steel 2001: an 11-week computerised self-paced PSI course, worked in
+  campus labs with proctored quizzes; E1 (EPQ) settles it either way.
+- R08091 Bartone 2002: NEO analog indicators built from background items,
+  military leader ratings; E2, and also E1/E4.
+
+File fixes: defruyt1996.pdf was placed as R07970 (encyclopedia entry, short
+title, like lievens2002) and moved to R08132. Six files with no DOI in the
+text layer were placed by hand (`place_pdfs.py`). Second copies of hirsh2008
+and lievens2002 went to `fulltext/already_placed/`. Several bibliographic
+years differ from the PDFs (print vs online); the PDF year is in the notes.
+Minus signs lost in R08095, R08100, R08124, R08147, R08149, R08172, R08272,
+R08316 (only notes values, none pooled).

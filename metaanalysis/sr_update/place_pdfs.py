@@ -79,6 +79,17 @@ BY_HAND = {
     "schniederjans2005.pdf": "R06217",
     "nakayama2015.pdf": "R07091",
     "nakayama2018.pdf": "R07073",
+    # 2026-10-31: no DOI in the text layer, and titles cut or misspelt in
+    # the record ("learning stratigies"); the Hough et al. scan has no text
+    "blickle1996.pdf": "R08286",
+    "ferguson2000.pdf": "R08143",
+    "flemming1932.pdf": "R08104",
+    "hougheatondunnettekampmccloy1990.pdf": "R08116",
+    "wolfe1995.pdf": "R08169",
+    # matched R07970 ("Five-Factor Model of Personality", an encyclopedia
+    # entry) by its short title, like lievens2002.pdf
+    "defruyt1996.pdf": "R08132",
+    "View of Characteristics of students in developing reflective thinking in basic algebra.pdf": "R07178",
     # Browser-printed pages with no text layer; the PDF title or the
     # filename carries the record's title.
     "View of Characteristics promoted in order to develop student's critical thinking disposition in online discussions during a fully online course.pdf": "R01489",
