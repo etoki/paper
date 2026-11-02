@@ -8,6 +8,7 @@
   - Amendment 2 の B2 は「Big Five / HEXACO でない目録は、尺度名が同じでも除外」としていた。今回の判断はこの文言と食い違うので、届け出る。
   - 根拠は、元の登録の「心理測定的な性質が公表されている、Big Five に揃った尺度」という文言。
   - 精神病傾向と虚偽尺度は使わない。アイゼンクの項目を借りただけの自作尺度は、これまでどおり除外。
+  - 感度分析として、アイゼンクの尺度の研究を除いた結果も外向性と神経症傾向で報告する。
 - **変えること（2）**：「実験室での1回だけの使用はオンライン学習ではない」を、場所を問わず「1回だけのセッション」に広げる。自宅で1回受ける e-learning 教材も対象外にする。
 - **はっきりさせること**：Amendment 2 の態度の定義にある「意欲」には、オンライン学習を採り入れる意思も含める。定義の当てはめであって、変更ではない。
 - **正直に書くこと**：668本の全文を読み、判定を終えたあとに決めた。統合はまだ走らせていない。
@@ -22,7 +23,7 @@
 
 **登録前に常盤さんが決めること**:
 - [ ] 日付。下の文面は 2026-11-02 にしてある。
-- [ ] 論文で感度分析として「アイゼンクの尺度を除いた結果」も出すか。下の文面には入れていない。入れるなら C1 に一文足す。
+- [x] アイゼンクの尺度を除いた感度分析を外向性と神経症傾向で報告する（2026-11-02 決定、C1 の最後の一文）。
 
 ---
 
@@ -49,7 +50,7 @@ Rules and per-record decisions: https://github.com/etoki/paper (metaanalysis/sr_
 This block changes two operational definitions of Amendment 2 (B2) and clarifies the attitude outcome of Amendment 2 (B1). Everything else is unchanged. The earlier text follows below the line.
 
 C1. EYSENCK EXTRAVERSION AND NEUROTICISM (changes B2, "Validated inventory")
-Eysenck's extraversion and neuroticism scales (EPI, EPQ, EPQ-R and the junior forms) are treated as Big-Five-aligned scales with published psychometric properties, as the original registration allows, and are eligible for extraversion and neuroticism. Psychoticism and the Lie scale are not used. Items merely attributed to Eysenck in an ad-hoc questionnaire remain excluded. Other inventories that are not Big Five or HEXACO (for example the Freiburg Personality Inventory, MBTI, Keirsey) remain excluded.
+Eysenck's extraversion and neuroticism scales (EPI, EPQ, EPQ-R and the junior forms) are treated as Big-Five-aligned scales with published psychometric properties, as the original registration allows, and are eligible for extraversion and neuroticism. Psychoticism and the Lie scale are not used. Items merely attributed to Eysenck in an ad-hoc questionnaire remain excluded. Other inventories that are not Big Five or HEXACO (for example the Freiburg Personality Inventory, MBTI, Keirsey) remain excluded. A sensitivity analysis that leaves out the studies measured with an Eysenck inventory is reported for extraversion and neuroticism.
 
 C2. SINGLE SESSIONS (extends B2, "single laboratory session")
 A single session with an educational tool is not an online learning environment wherever it is taken, in a laboratory or at home: for example one e-learning module completed once within a face-to-face course.
