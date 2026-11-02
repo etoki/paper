@@ -9,7 +9,11 @@ Claude only **proposes**. The reviewer (ET) makes the final decision and
 confirms every value. 20% of the full texts are re-read after at least
 seven days, as registered.
 
-Version: 4 (2026-10-29). Any change gets a new version number and date.
+Version: 5 (2026-11-02). Any change gets a new version number and date.
+
+Version 5 adds two rulings of 2026-11-02 to "ET's rulings": a single
+session is not online learning wherever it is taken, and Eysenck
+extraversion and neuroticism count as Big-Five-aligned scales.
 
 Version 4 adds ET's rulings of 2026-10-29 (section "ET's rulings" below)
 and a fifth way the minus sign is lost.
@@ -129,6 +133,14 @@ rulings below follow from that question.
 - **The personality instrument must be named or sourced.** An unnamed
   "personality questionnaire" cannot be shown to be validated: `exclude`,
   `E1`.
+- **A single session is not online learning wherever it is taken**
+  (2026-11-02): one e-learning module done once at home, like one lab
+  session, is `exclude`, `E2`.
+- **Eysenck extraversion and neuroticism are Big-Five-aligned scales**
+  (2026-11-02). EPI, EPQ, EPQ-R and the junior forms (JEPI, JEPQ) are
+  eligible for E and N; record extraversion as E and neuroticism as N,
+  higher score = more of the trait. Psychoticism and the Lie scale are
+  not used. Ad-hoc items merely attributed to Eysenck remain `E1`.
 - **Inventories that are not Big Five or HEXACO** (Freiburg Personality
   Inventory, MBTI, Keirsey) are `E1`, even where one of their scales
   shares a name with a Big Five domain.

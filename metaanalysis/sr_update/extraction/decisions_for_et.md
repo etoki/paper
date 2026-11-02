@@ -424,3 +424,29 @@ Open, ET's call: Eysenck (EPI/EPQ) extraversion or neuroticism is E1 as a
 non-Big-Five inventory. In online settings this affects R01721 (NOUN
 distance learning, EPI extraversion, r = .32 with achievement in the text),
 R03043 (group means only) and R00713 (no trait statistic).
+
+## 18. Eysenck extraversion and neuroticism (2026-11-02)
+
+ET: Eysenck E and N count as Big-Five-aligned scales. Written into
+`criteria_ft.md` version 5, with the single-session ruling of section 15.
+R01144 (JEPQR-S) was already in the pool, so this also makes the earlier
+decisions consistent.
+
+| Record | Before | Now |
+|---|---|---|
+| R01721 Ogidan 2012, NOUN distance learning, EPI E, GPA | E1 | include, pool yes (r_E = .32, n = 500, Table 1 read from the rendered page) |
+| R03043 Zoom vs Google Classroom, EPI E groups | E1 | include_with_caveat, map (group results only) |
+| R00713 blended, EPI E used to balance arms | E1 | include_with_caveat, map (no trait statistic) |
+| R08316 computerised PSI course in campus labs, EPQ | E1 | E2 |
+| R08221 1966 primary schools, JEPI | E1 | E2 |
+| R05912 Persian, R02623 Russian | E1 | E6 |
+
+R00022 and R06900 stay E1 (ad-hoc items, not an Eysenck inventory).
+Pool: 40 new.
+
+**Registration.** Amendment 2 (B2) says inventories that are not Big Five
+or HEXACO are excluded even when a scale shares a name with a Big Five
+domain. This ruling departs from that wording, so it has to be reported:
+either as a further amendment on OSF before the synthesis, or as a
+deviation in the paper. The original registration's wording ("Big-Five-
+aligned scale with published psychometric properties") is the basis.

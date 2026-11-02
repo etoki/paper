@@ -154,7 +154,7 @@ R01211,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts 
 R01368,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R01603,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R01615,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
-R01721,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01721,include,,yes,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. EPI extraversion, NOUN distance learning, GPA; Table 1 re-read from the rendered page: r = .32, N = 500."
 R01764,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R01849,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R01944,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -216,7 +216,7 @@ R05888,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts 
 R05890,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R05894,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R05903,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
-R05912,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05912,exclude,E6,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Body in Persian: E6."
 R05936,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R05937,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R05980,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -380,7 +380,7 @@ R08188,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts 
 R08190,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08206,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08214,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
-R08221,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08221,exclude,E2,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. 1966 primary-school testing, no online delivery: E2."
 R08224,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08226,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08230,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -397,7 +397,7 @@ R08275,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts 
 R08286,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08289,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08290,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
-R08316,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08316,exclude,E2,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Computer-administered self-paced PSI course worked in campus computer labs or in class, with supervised quizzes; campus instruction, so E2."
 R08324,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08329,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08340,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -573,7 +573,7 @@ R00047,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automa
 R00082,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00165,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00657,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
-R00713,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00713,include_with_caveat,,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Blended course; EPI used only to balance the two arms, no trait-outcome statistic (A8). Evidence map only."
 R00802,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R01054,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R01293,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
@@ -583,8 +583,8 @@ R01886,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automa
 R01905,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R01925,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R02107,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
-R02623,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
-R03043,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R02623,exclude,E6,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Body in Russian: E6."
+R03043,include_with_caveat,,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Online (Zoom vs Google Classroom), shortened EPI used to split extroverts from introverts; writing scores reported only as group results (ANOVA, t-tests), no correlation or standardised coefficient (A8). Evidence map only."
 R03193,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R03203,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R03379,exclude,E4,no,"2026-11-02: corrected under section 7 (a): a single conscientiousness scale (adapted from MacCann) is an eligible exposure, so not E1; the only outcome is perceived usefulness of ICT, so E4. First accepted as E1."
