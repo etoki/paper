@@ -483,3 +483,28 @@ excluded as E2.
 
 ET's decisions now: include 66, include_with_caveat 76, unclear 18,
 exclude 508 (E2 296, E1 170, E4 23, E5 8, E6 7, E7 4). Pool = yes: 40 new.
+
+## 20. Manuscript v4's 25 known studies (2026-11-02)
+
+Amendment 1 (A3) registers that the 37 reports assessed at full text for
+manuscript v4 keep their recorded decisions. The 25 of them that the new
+search found (ft_pilot batches) are now in `et_decisions.csv` with ET's v4
+decision carried over, so every report in the review sits in one table.
+A-15 (Elvers 2003) was not found by the new search; it keeps its v4 pool
+decision and is reported as identified through other methods (prior
+review). A-27, recorded `PDF_unavailable` in v4, was never assessed there;
+its PDF is now in hand and it is treated as new (include, map:
+engagement only).
+
+Consistency check: the same 25 were re-read under criteria_ft.md v5
+(ft_092-095). The v5 proposals reproduce the v4 pool exactly (8 of 8
+pooled, 17 of 17 not pooled). Differences are in map categories only:
+R06776 (A-13) and R05900 (A-20) would be E2 and E1 under v5; R05899
+(A-18) was proposed E4 but is an attitude study (Amendment 2, include,
+map); R05745 (A-05) include rather than overlap. v4 decisions stand.
+Readers' flags for ET, none changing a decision: R00007 (ET's own study,
+recorded-lecture app used at home by school pupils; COI sensitivity as
+registered), R00025 (composite platform score), R00067 (procrastination
+only, map), R06231 (b = 0.27 of unknown standardisation).
+
+Pool: 40 new + 8 v4 in this table + A-15 = 49.

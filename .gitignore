@@ -56,5 +56,6 @@ metaanalysis/sr_update/scholar/*.csv
 metaanalysis/sr_update/screening/batches/
 metaanalysis/sr_update/screening/screening_ta.csv
 metaanalysis/sr_update/screening/screening_ta_shortlist.csv
+metaanalysis/sr_update/screening/ta_exclude_sample400.csv
 metaanalysis/sr_update/records_dedup.csv.bak
 metaanalysis/sr_update/extraction/extraction_ft.csv
