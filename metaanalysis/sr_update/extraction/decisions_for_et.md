@@ -306,3 +306,18 @@ and lievens2002 went to `fulltext/already_placed/`. Several bibliographic
 years differ from the PDFs (print vs online); the PDF year is in the notes.
 Minus signs lost in R08095, R08100, R08124, R08147, R08149, R08172, R08272,
 R08316 (only notes values, none pooled).
+
+## 13. Priority-3 round, 2026-11-02 (50 full texts, ft_079-085)
+
+All 50 proposed exclude (E2 49, E1 1); the pool is unchanged at 39 (all
+ET's). All are face-to-face school or campus studies; "online" appears only
+as the way a questionnaire was given or in publisher lines. Priority 3 has
+now had 209 read and 0 eligible.
+
+E1: R08390 Edwards 2004 (Hogan HPI School Success scale only).
+
+Placed by hand: hair2003.pdf (R08398, non-ASCII hyphen in the title) and
+reddock2011.pdf (R08362, title broken in the text layer). R08374 and
+R08378 (same authors, Gymnasium grades 11-12, identical age statistics) may
+share a sample; both excluded. Minus signs lost in R08363 (digit 2), R08374
+and R08430 (`/C0`).

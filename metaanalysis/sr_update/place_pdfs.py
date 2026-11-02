@@ -89,6 +89,10 @@ BY_HAND = {
     # matched R07970 ("Five-Factor Model of Personality", an encyclopedia
     # entry) by its short title, like lievens2002.pdf
     "defruyt1996.pdf": "R08132",
+    # 2026-11-02: title broken in the text layer ("T ests") or by a
+    # non-ASCII hyphen ("Self‐Esteem")
+    "hair2003.pdf": "R08398",
+    "reddock2011.pdf": "R08362",
     "View of Characteristics of students in developing reflective thinking in basic algebra.pdf": "R07178",
     # Browser-printed pages with no text layer; the PDF title or the
     # filename carries the record's title.
