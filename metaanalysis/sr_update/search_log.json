@@ -249,11 +249,831 @@
       ],
       "export_file": "scholar/pop_export.csv",
       "export_modified": "2026-10-27"
+    },
+    "citations_round2": {
+      "name": "OpenAlex backward and forward citation searching, round 2 (seeds: studies newly included by this search)",
+      "date": "2026-11-02",
+      "seeds_file": "seeds_round2.csv",
+      "per_seed": [
+        {
+          "seed_id": "R00019",
+          "openalex_id": "W4309635346",
+          "backward": 125,
+          "forward": 17
+        },
+        {
+          "seed_id": "R00024",
+          "openalex_id": "W4286840058",
+          "backward": 50,
+          "forward": 11
+        },
+        {
+          "seed_id": "R00034",
+          "openalex_id": "W2901855545",
+          "backward": 37,
+          "forward": 48
+        },
+        {
+          "seed_id": "R00038",
+          "openalex_id": "W4387579628",
+          "backward": 100,
+          "forward": 11
+        },
+        {
+          "seed_id": "R00042",
+          "openalex_id": "W4409396734",
+          "backward": 60,
+          "forward": 5
+        },
+        {
+          "seed_id": "R00049",
+          "openalex_id": "W2107189556",
+          "backward": 52,
+          "forward": 80
+        },
+        {
+          "seed_id": "R00052",
+          "openalex_id": "W2908008270",
+          "backward": 28,
+          "forward": 8
+        },
+        {
+          "seed_id": "R00077",
+          "openalex_id": "W2657493197",
+          "backward": 66,
+          "forward": 0
+        },
+        {
+          "seed_id": "R00487",
+          "openalex_id": "W4297862353",
+          "backward": 0,
+          "forward": 0
+        },
+        {
+          "seed_id": "R00530",
+          "openalex_id": "W2789647853",
+          "backward": 55,
+          "forward": 2
+        },
+        {
+          "seed_id": "R00637",
+          "openalex_id": "W4388234105",
+          "backward": 112,
+          "forward": 7
+        },
+        {
+          "seed_id": "R00663",
+          "openalex_id": "W4386841133",
+          "backward": 28,
+          "forward": 0
+        },
+        {
+          "seed_id": "R01125",
+          "openalex_id": "W4400851611",
+          "backward": 43,
+          "forward": 5
+        },
+        {
+          "seed_id": "R01144",
+          "openalex_id": "W2055426091",
+          "backward": 20,
+          "forward": 91
+        },
+        {
+          "seed_id": "R01261",
+          "openalex_id": "W4412456241",
+          "backward": 18,
+          "forward": 0
+        },
+        {
+          "seed_id": "R01274",
+          "openalex_id": "W3211129215",
+          "backward": 126,
+          "forward": 1
+        },
+        {
+          "seed_id": "R01284",
+          "openalex_id": "W4381886737",
+          "backward": 61,
+          "forward": 0
+        },
+        {
+          "seed_id": "R02051",
+          "openalex_id": "W3149760067",
+          "backward": 49,
+          "forward": 16
+        },
+        {
+          "seed_id": "R02288",
+          "openalex_id": "W1785874920",
+          "backward": 23,
+          "forward": 6
+        },
+        {
+          "seed_id": "R03790",
+          "openalex_id": "W4391050763",
+          "backward": 42,
+          "forward": 0
+        },
+        {
+          "seed_id": "R05720",
+          "openalex_id": "W4206330062",
+          "backward": 129,
+          "forward": 33
+        },
+        {
+          "seed_id": "R05735",
+          "openalex_id": "W4405443299",
+          "backward": 74,
+          "forward": 5
+        },
+        {
+          "seed_id": "R05858",
+          "openalex_id": "W4409947564",
+          "backward": 42,
+          "forward": 1
+        },
+        {
+          "seed_id": "R05906",
+          "openalex_id": "W4397047605",
+          "backward": 118,
+          "forward": 9
+        },
+        {
+          "seed_id": "R05909",
+          "openalex_id": "W4312082062",
+          "backward": 48,
+          "forward": 5
+        },
+        {
+          "seed_id": "R06021",
+          "openalex_id": "W2986777120",
+          "backward": 22,
+          "forward": 6
+        },
+        {
+          "seed_id": "R06115",
+          "openalex_id": "W3125512143",
+          "backward": 36,
+          "forward": 20
+        },
+        {
+          "seed_id": "R06125",
+          "openalex_id": "W3196075429",
+          "backward": 63,
+          "forward": 14
+        },
+        {
+          "seed_id": "R06157",
+          "openalex_id": "W2999702738",
+          "backward": 19,
+          "forward": 1
+        },
+        {
+          "seed_id": "R06158",
+          "openalex_id": "W4309697737",
+          "backward": 60,
+          "forward": 1
+        },
+        {
+          "seed_id": "R06217",
+          "openalex_id": "W2054517126",
+          "backward": 52,
+          "forward": 58
+        },
+        {
+          "seed_id": "R06233",
+          "openalex_id": "W4386333391",
+          "backward": 115,
+          "forward": 41
+        },
+        {
+          "seed_id": "R06257",
+          "openalex_id": "W4290851086",
+          "backward": 74,
+          "forward": 6
+        },
+        {
+          "seed_id": "R06275",
+          "openalex_id": "W4206420405",
+          "backward": 46,
+          "forward": 1
+        },
+        {
+          "seed_id": "R06745",
+          "openalex_id": "W3094162402",
+          "backward": 59,
+          "forward": 416
+        },
+        {
+          "seed_id": "R06854",
+          "openalex_id": "W3133844546",
+          "backward": 70,
+          "forward": 51
+        },
+        {
+          "seed_id": "R06897",
+          "openalex_id": "W3151466069",
+          "backward": 16,
+          "forward": 0
+        },
+        {
+          "seed_id": "R07081",
+          "openalex_id": "W2971136041",
+          "backward": 14,
+          "forward": 2
+        },
+        {
+          "seed_id": "R07161",
+          "openalex_id": "W4409694805",
+          "backward": 56,
+          "forward": 5
+        },
+        {
+          "seed_id": "R07273",
+          "openalex_id": "W7202276850",
+          "backward": 20,
+          "forward": 0
+        },
+        {
+          "seed_id": "R07555",
+          "openalex_id": "W4285316620",
+          "backward": 65,
+          "forward": 3
+        },
+        {
+          "seed_id": "R08227",
+          "openalex_id": "W2469783852",
+          "backward": 38,
+          "forward": 40
+        },
+        {
+          "seed_id": "R08500",
+          "openalex_id": "W4307706851",
+          "backward": 124,
+          "forward": 14
+        },
+        {
+          "seed_id": "R08569",
+          "openalex_id": "W2080302331",
+          "backward": 9,
+          "forward": 24
+        },
+        {
+          "seed_id": "R08583",
+          "openalex_id": "W4388871832",
+          "backward": 73,
+          "forward": 14
+        },
+        {
+          "seed_id": "R08635",
+          "openalex_id": "W3179702510",
+          "backward": 30,
+          "forward": 49
+        },
+        {
+          "seed_id": "R00001",
+          "openalex_id": "W7172408619",
+          "backward": 51,
+          "forward": 0
+        },
+        {
+          "seed_id": "R00017",
+          "openalex_id": "W4323361266",
+          "backward": 57,
+          "forward": 30
+        },
+        {
+          "seed_id": "R00039",
+          "openalex_id": "W2998381728",
+          "backward": 58,
+          "forward": 18
+        },
+        {
+          "seed_id": "R00048",
+          "openalex_id": "W3160084754",
+          "backward": 55,
+          "forward": 22
+        },
+        {
+          "seed_id": "R00055",
+          "openalex_id": "W2164867256",
+          "backward": 58,
+          "forward": 41
+        },
+        {
+          "seed_id": "R00056",
+          "openalex_id": "W7154380205",
+          "backward": 0,
+          "forward": 1
+        },
+        {
+          "seed_id": "R00066",
+          "openalex_id": "W2977912811",
+          "backward": 18,
+          "forward": 5
+        },
+        {
+          "seed_id": "R00080",
+          "openalex_id": "W3120382030",
+          "backward": 70,
+          "forward": 48
+        },
+        {
+          "seed_id": "R00126",
+          "openalex_id": "W2905141162",
+          "backward": 23,
+          "forward": 26
+        },
+        {
+          "seed_id": "R00149",
+          "openalex_id": "W4393055121",
+          "backward": 118,
+          "forward": 9
+        },
+        {
+          "seed_id": "R00157",
+          "openalex_id": "W2082186327",
+          "backward": 104,
+          "forward": 137
+        },
+        {
+          "seed_id": "R00332",
+          "openalex_id": "W2808437845",
+          "backward": 60,
+          "forward": 20
+        },
+        {
+          "seed_id": "R00501",
+          "openalex_id": "W3190532618",
+          "backward": 0,
+          "forward": 0
+        },
+        {
+          "seed_id": "R00513",
+          "openalex_id": "W2886113145",
+          "backward": 28,
+          "forward": 9
+        },
+        {
+          "seed_id": "R00579",
+          "openalex_id": "W3094404261",
+          "backward": 1,
+          "forward": 1
+        },
+        {
+          "seed_id": "R00594",
+          "openalex_id": "W4408299424",
+          "backward": 0,
+          "forward": 0
+        },
+        {
+          "seed_id": "R00781",
+          "openalex_id": "W4390538896",
+          "backward": 15,
+          "forward": 0
+        },
+        {
+          "seed_id": "R00975",
+          "openalex_id": "W2517314926",
+          "backward": 17,
+          "forward": 11
+        },
+        {
+          "seed_id": "R01078",
+          "openalex_id": "W2490441391",
+          "backward": 28,
+          "forward": 6
+        },
+        {
+          "seed_id": "R01302",
+          "openalex_id": "W4396737695",
+          "backward": 77,
+          "forward": 16
+        },
+        {
+          "seed_id": "R01316",
+          "openalex_id": "W3010858844",
+          "backward": 19,
+          "forward": 16
+        },
+        {
+          "seed_id": "R01472",
+          "openalex_id": "W2805290217",
+          "backward": 57,
+          "forward": 39
+        },
+        {
+          "seed_id": "R01489",
+          "openalex_id": "W4387819890",
+          "backward": 8,
+          "forward": 3
+        },
+        {
+          "seed_id": "R02253",
+          "openalex_id": "W3010762470",
+          "backward": 59,
+          "forward": 44
+        },
+        {
+          "seed_id": "R02504",
+          "openalex_id": "W3114799508",
+          "backward": 0,
+          "forward": 0
+        },
+        {
+          "seed_id": "R03625",
+          "openalex_id": "W1945432342",
+          "backward": 40,
+          "forward": 31
+        },
+        {
+          "seed_id": "R05997",
+          "openalex_id": "W4387633045",
+          "backward": 16,
+          "forward": 0
+        },
+        {
+          "seed_id": "R06039",
+          "openalex_id": "W4402243811",
+          "backward": 60,
+          "forward": 0
+        },
+        {
+          "seed_id": "R06063",
+          "openalex_id": "W2055434913",
+          "backward": 64,
+          "forward": 143
+        },
+        {
+          "seed_id": "R06070",
+          "openalex_id": "W2054244347",
+          "backward": 44,
+          "forward": 56
+        },
+        {
+          "seed_id": "R06132",
+          "openalex_id": "W4205659700",
+          "backward": 73,
+          "forward": 7
+        },
+        {
+          "seed_id": "R06143",
+          "openalex_id": "W4399322060",
+          "backward": 72,
+          "forward": 2
+        },
+        {
+          "seed_id": "R06152",
+          "openalex_id": "W4386227879",
+          "backward": 24,
+          "forward": 1
+        },
+        {
+          "seed_id": "R06218",
+          "openalex_id": "W2063264917",
+          "backward": 13,
+          "forward": 57
+        },
+        {
+          "seed_id": "R06409",
+          "openalex_id": "W304054058",
+          "backward": 38,
+          "forward": 30
+        },
+        {
+          "seed_id": "R06430",
+          "openalex_id": "W2594882575",
+          "backward": 19,
+          "forward": 43
+        },
+        {
+          "seed_id": "R06438",
+          "openalex_id": "W2954448147",
+          "backward": 67,
+          "forward": 13
+        },
+        {
+          "seed_id": "R06466",
+          "openalex_id": "W7130697643",
+          "backward": 70,
+          "forward": 0
+        },
+        {
+          "seed_id": "R06507",
+          "openalex_id": "W3104617966",
+          "backward": 32,
+          "forward": 21
+        },
+        {
+          "seed_id": "R06806",
+          "openalex_id": "W7163550258",
+          "backward": 25,
+          "forward": 0
+        },
+        {
+          "seed_id": "R07040",
+          "openalex_id": "W2066727494",
+          "backward": 13,
+          "forward": 14
+        },
+        {
+          "seed_id": "R07063",
+          "openalex_id": "W2585559453",
+          "backward": 37,
+          "forward": 20
+        },
+        {
+          "seed_id": "R07171",
+          "openalex_id": "W4388634967",
+          "backward": 28,
+          "forward": 1
+        },
+        {
+          "seed_id": "R07185",
+          "openalex_id": "W4404833221",
+          "backward": 26,
+          "forward": 0
+        },
+        {
+          "seed_id": "R07550",
+          "openalex_id": "W4415285292",
+          "backward": 29,
+          "forward": 1
+        },
+        {
+          "seed_id": "R07599",
+          "openalex_id": "W4376648210",
+          "backward": 63,
+          "forward": 1
+        },
+        {
+          "seed_id": "R07711",
+          "openalex_id": "W2134157848",
+          "backward": 24,
+          "forward": 54
+        },
+        {
+          "seed_id": "R07992",
+          "openalex_id": "W4365450910",
+          "backward": 48,
+          "forward": 4
+        },
+        {
+          "seed_id": "R08228",
+          "openalex_id": "W4387810777",
+          "backward": 70,
+          "forward": 38
+        },
+        {
+          "seed_id": "R08234",
+          "openalex_id": "W4391640372",
+          "backward": 16,
+          "forward": 1
+        },
+        {
+          "seed_id": "R08237",
+          "openalex_id": "W3130794062",
+          "backward": 53,
+          "forward": 60
+        },
+        {
+          "seed_id": "R08248",
+          "openalex_id": "W4321458811",
+          "backward": 35,
+          "forward": 8
+        },
+        {
+          "seed_id": "R08249",
+          "openalex_id": "W7163739077",
+          "backward": 25,
+          "forward": 0
+        },
+        {
+          "seed_id": "R00713",
+          "openalex_id": "W4393356198",
+          "backward": 39,
+          "forward": 1
+        },
+        {
+          "seed_id": "R00852",
+          "openalex_id": "W4415483033",
+          "backward": 59,
+          "forward": 1
+        },
+        {
+          "seed_id": "R03043",
+          "openalex_id": "W4386587163",
+          "backward": 30,
+          "forward": 3
+        },
+        {
+          "seed_id": "R05757",
+          "openalex_id": "W4406304579",
+          "backward": 80,
+          "forward": 1
+        },
+        {
+          "seed_id": "R05936",
+          "openalex_id": "W2531757891",
+          "backward": 33,
+          "forward": 78
+        },
+        {
+          "seed_id": "R06004",
+          "openalex_id": "W4415522575",
+          "backward": 49,
+          "forward": 0
+        },
+        {
+          "seed_id": "R06412",
+          "openalex_id": "W1600801848",
+          "backward": 60,
+          "forward": 18
+        },
+        {
+          "seed_id": "R06865",
+          "openalex_id": "W4402394030",
+          "backward": 26,
+          "forward": 5
+        },
+        {
+          "seed_id": "R06871",
+          "openalex_id": "W4320016847",
+          "backward": 43,
+          "forward": 9
+        },
+        {
+          "seed_id": "R06979",
+          "openalex_id": "W4361212636",
+          "backward": 48,
+          "forward": 9
+        },
+        {
+          "seed_id": "R07432",
+          "openalex_id": "W4407504220",
+          "backward": 55,
+          "forward": 10
+        },
+        {
+          "seed_id": "R07993",
+          "openalex_id": "W4210283440",
+          "backward": 107,
+          "forward": 8
+        },
+        {
+          "seed_id": "R08600",
+          "openalex_id": "W4361008255",
+          "backward": 77,
+          "forward": 10
+        },
+        {
+          "seed_id": "R00065",
+          "openalex_id": "W2584942346|W7145298424",
+          "backward": 12,
+          "forward": 103
+        },
+        {
+          "seed_id": "R00105",
+          "openalex_id": "W2747342395",
+          "backward": 5,
+          "forward": 33
+        },
+        {
+          "seed_id": "R00665",
+          "openalex_id": "W1516282893",
+          "backward": 24,
+          "forward": 20
+        },
+        {
+          "seed_id": "R01721",
+          "openalex_id": "W7143584162",
+          "backward": 0,
+          "forward": 0
+        },
+        {
+          "seed_id": "R05874",
+          "openalex_id": "W3156055086",
+          "backward": 5,
+          "forward": 0
+        },
+        {
+          "seed_id": "R06267",
+          "openalex_id": "W2109250672",
+          "backward": 40,
+          "forward": 4
+        },
+        {
+          "seed_id": "R08191",
+          "openalex_id": "W2119301450",
+          "backward": 110,
+          "forward": 9
+        },
+        {
+          "seed_id": "R08643",
+          "openalex_id": "W3186705509",
+          "backward": 0,
+          "forward": 0
+        },
+        {
+          "seed_id": "R00041",
+          "openalex_id": "W2265748641",
+          "backward": 14,
+          "forward": 3
+        },
+        {
+          "seed_id": "R00051",
+          "openalex_id": "W3025589953",
+          "backward": 0,
+          "forward": 3
+        },
+        {
+          "seed_id": "R00090",
+          "openalex_id": "W2115877837",
+          "backward": 36,
+          "forward": 44
+        },
+        {
+          "seed_id": "R00101",
+          "openalex_id": "W46042488",
+          "backward": 0,
+          "forward": 3
+        },
+        {
+          "seed_id": "R00516",
+          "openalex_id": "W2921730592",
+          "backward": 0,
+          "forward": 0
+        },
+        {
+          "seed_id": "R01189",
+          "openalex_id": "W48652021",
+          "backward": 20,
+          "forward": 1
+        },
+        {
+          "seed_id": "R01287",
+          "openalex_id": "W1519868214",
+          "backward": 15,
+          "forward": 0
+        },
+        {
+          "seed_id": "R02217",
+          "openalex_id": "W3122204390",
+          "backward": 0,
+          "forward": 1
+        },
+        {
+          "seed_id": "R02248",
+          "openalex_id": "W2785734751|W7144853244",
+          "backward": 0,
+          "forward": 0
+        },
+        {
+          "seed_id": "R02906",
+          "openalex_id": "W848898635",
+          "backward": 32,
+          "forward": 0
+        },
+        {
+          "seed_id": "R03436",
+          "openalex_id": "W26495088",
+          "backward": 26,
+          "forward": 0
+        },
+        {
+          "seed_id": "R06279",
+          "openalex_id": "W2120169678",
+          "backward": 17,
+          "forward": 0
+        },
+        {
+          "seed_id": "R06443",
+          "openalex_id": "W2560223249",
+          "backward": 0,
+          "forward": 1
+        },
+        {
+          "seed_id": "R08568",
+          "openalex_id": "W2900088649",
+          "backward": 61,
+          "forward": 80
+        }
+      ],
+      "records_retrieved": 8488,
+      "already_in_records_dedup": 1771,
+      "duplicates_within_round": 481,
+      "new_records": 6236,
+      "seeds_to_search_by_hand": [
+        "R08573"
+      ]
     }
   },
   "prisma": {
     "records_identified": 9831,
     "duplicates_removed": 1161,
-    "records_screened": 8670
+    "records_screened": 8670,
+    "records_identified_round2": 8488,
+    "records_screened_round2": 6236
   }
 }

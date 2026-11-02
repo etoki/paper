@@ -1,7 +1,7 @@
 record_id,et_ft_decision,et_ft_reason,et_pool,et_note
 R00019,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R00034,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R00035,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00035,include,,yes,"2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision. Same paper as manuscript v4 study A-02 (Alkis 2018; no DOI, so missed by the known-study list): v4 'include', in the v4 pool, consistent (2026-11-02)."
 R00041,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00042,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00049,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -11,7 +11,7 @@ R00055,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; E
 R00056,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00065,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00066,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R00073,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00073,include_with_caveat,,no,"2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision. Same paper as manuscript v4 study A-21 (Nakayama 2014; no DOI): v4 'exclude_from_primary' = map, consistent (2026-11-02)."
 R00090,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00101,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00105,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -98,7 +98,7 @@ R08569,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts t
 R08573,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08583,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08588,exclude,E2,no,"2026-11-02, consistency check: Study 1 is the Blau lab experiment, Study 2 measured no personality; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
-R08594,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08594,include_with_caveat,,no,"2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision. Same paper as manuscript v4 study A-19 (MacLean 2022 thesis; no DOI): v4 'exclude_from_primary' = map, consistent (2026-11-02)."
 R08635,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R08643,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00038,include,,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
