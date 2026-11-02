@@ -93,6 +93,8 @@ BY_HAND = {
     # non-ASCII hyphen ("Self‐Esteem")
     "hair2003.pdf": "R08398",
     "reddock2011.pdf": "R08362",
+    # 2026-11-02: "&" in the PDF title where the record has "and"
+    "2397.pdf": "R08478",
     "View of Characteristics of students in developing reflective thinking in basic algebra.pdf": "R07178",
     # Browser-printed pages with no text layer; the PDF title or the
     # filename carries the record's title.

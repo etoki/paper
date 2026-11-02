@@ -321,3 +321,35 @@ reddock2011.pdf (R08362, title broken in the text layer). R08374 and
 R08378 (same authors, Gymnasium grades 11-12, identical age statistics) may
 share a sample; both excluded. Minus signs lost in R08363 (digit 2), R08374
 and R08430 (`/C0`).
+
+## 14. Last round, 2026-11-02 (42 full texts, ft_086-091)
+
+All 42 proposed exclude (all E2); the pool is unchanged at 39 (all ET's).
+All are school or campus studies; "online" appears only as the way a
+questionnaire was given, in publisher lines or in references. With this
+round every record on the hand-download list is either read, unavailable
+or a duplicate: priority 3 has had 251 read and 0 eligible.
+
+Duplicate missed by dedup: R08439 is R08368 (Čuljak & Mlačić 2014; R08439's
+title carries the Croatian subtitle). The PDF was copied to R08439 as with
+earlier twins; both read, both E2.
+
+Placed by hand: 2397.pdf (R08478, "&" for "and" in the title). Maltsev2021-1.doc
+was dropped again; it is R08643, already read (ft_015), so the PDF was
+rebuilt from the same .doc with no change. A_Personality-Aware_Agentic_AI
+(Andalusia et al., a systematic review) matches no record and went to
+not_in_records/.
+
+Points for ET to check (none changes a decision):
+- R08451: method says 235 students, the gender split and abstract give 253;
+  253 recorded.
+- R08487: personality is a set of items from a national well-being survey
+  (A 2, C 3, ES 3 items) checked against the BFI in an appendix; E1 is also
+  arguable, E2 comes first.
+- R08433: "Neuroticism" correlates .709 with core self-evaluation, so it is
+  probably scored as emotional stability.
+- Text-layer damage: minus as `/C0` (R08431, R08433), "=" as "00" (R08524)
+  and "¼" (R08557).
+
+Given up after the author tried every route (Check = 1, no PDF):
+R08462, R08495, R08497, R08523, R08555, added to fulltext/unavailable.csv.
