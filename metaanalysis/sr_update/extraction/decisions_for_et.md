@@ -364,3 +364,20 @@ R08462, R08495, R08497, R08523, R08555, added to fulltext/unavailable.csv.
 Amendment 2 (B2) names only "a single laboratory session"; the R06069
 ruling reads it as covering a single session wherever it is taken. Recorded
 in `et_decisions.csv`.
+
+ET (2026-11-02): every record with Check = 1 in the hand-download sheet has
+been checked. Where no complete copy was obtained, ET confirmed only that it
+cannot be obtained; the report itself was not reviewed. Recorded in
+`et_decisions.csv`: 414 proposals accepted (exclude 409, include 1,
+include_with_caveat 4) and 15 `unclear` records whose PDF is incomplete or
+another paper, as not assessable (B3). 531 of 668 are now ET's; the pool is
+38.
+
+Not covered (not in the hand-download sheet, fetched automatically): 137
+proposals (exclude 100, include 11, include_with_caveat 23, unclear 3), all
+pool = no.
+
+Left as accepted but in conflict with section 7 (a): R06243 (Baker 2019) is
+E1 as a single-trait measure, while R00126, the same study, is
+include_with_caveat. Neither has an achievement outcome, so the pool is
+unaffected.
