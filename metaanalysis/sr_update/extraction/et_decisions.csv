@@ -60,7 +60,7 @@ R05906,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts th
 R06021,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06026,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06063,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R06069,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06069,exclude,E2,no,"2026-11-02: ET: a single online session is not online learning (B2, as for one lab session); a 55-minute e-learning module taken once at home within a face-to-face course is excluded. Earlier (2026-10-29) accepted as include."
 R06070,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06132,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06143,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -84,7 +84,7 @@ R07081,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts t
 R07171,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R07273,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R07550,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R07555,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R07555,include,,yes,"2026-11-02: ET keeps it: emergency remote teaching is in scope although the term began face to face before the March 2020 switch. First accepted 2026-10-29."
 R07599,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R07711,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R07992,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.

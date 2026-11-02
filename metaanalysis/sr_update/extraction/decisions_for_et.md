@@ -353,3 +353,14 @@ Points for ET to check (none changes a decision):
 
 Given up after the author tried every route (Check = 1, no PDF):
 R08462, R08495, R08497, R08523, R08555, added to fulltext/unavailable.csv.
+
+## 15. ET's answers (2026-11-02)
+
+| Question | Answer | Effect |
+|---|---|---|
+| R06069 Orvis 2011, one 55-minute e-learning module at home within a face-to-face course | a single online session is not online learning; exclude E2 | pool 39 -> 38 |
+| R07555 Bourrouk 2021, emergency remote term that began face to face | in scope, kept | none |
+
+Amendment 2 (B2) names only "a single laboratory session"; the R06069
+ruling reads it as covering a single session wherever it is taken. Recorded
+in `et_decisions.csv`.
