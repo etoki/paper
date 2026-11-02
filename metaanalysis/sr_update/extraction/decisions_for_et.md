@@ -508,3 +508,39 @@ registered), R00025 (composite platform score), R00067 (procrastination
 only, map), R06231 (b = 0.27 of unknown standardisation).
 
 Pool: 40 new + 8 v4 in this table + A-15 = 49.
+
+## 21. Citation round 2, first full texts (2026-11-02, ft_096-097)
+
+The 8 records proposed include at title/abstract in round 2 (ET: Check=1
+in the r2_candidates tab) plus R08696, a maybe whose PDF ET downloaded
+with them. 9 PDFs placed by place_pdfs.py (R14021 from the author's
+.docx via textutil + PyMuPDF). All read from the text layer.
+
+Proposals: include 2 (R14643 pool yes; R13239 pool no, satisfaction
+only), include_with_caveat 3 (R12619 A5, R14642 A5, R14021 A8: the
+reported beta, SE, CI and R2 contradict each other), exclude 4 (E2:
+R10253, R10321, R12686, R08696).
+
+For ET:
+- R10253 / R10321 (Altanopoulou, wiki tasks): proposed E2 because the
+  wiki assignment is a two-week part of a campus course. The journal is
+  International Journal of Distance Education Technologies and the
+  discussion calls it an online learning environment. If ET overturns,
+  R10253 is the main report (four studies, N = 368 pooled r in notes)
+  and R10321 is the same 85 students as its study 2 (overlap caveat).
+- R12619 (Raemy 2025): lecture given face to face and also as a
+  recording; treated as student-chosen delivery (A5). E2 if read as a
+  campus course with an LMS.
+- R13239 (Yanez 2023): flipped classroom treated as blended, as for
+  R05720 and R06430; the authors say the face-to-face class was not
+  replaced.
+- R14643 (Burton 2010): modality fully_online as for R00665, from
+  "distance education mode" only. Same author, university, course and
+  IPIP-50 as R00665 (2006, n = 97) and R01189 (2008, n = 177); R14642
+  (no year in the PDF, n = 198 mixed) too. Overlap between these
+  samples cannot be ruled out from the PDFs; the reader could not check
+  it. ET to decide whether R14643 and R00665 both stay in the pool.
+- R14642: abstract says neuroticism predicts GPA negatively, table gives
+  ES-GPA r = .06 n.s.; pool no anyway (mixed sample).
+
+Pool if accepted as proposed: 49 + 1 (R14643) = 50.
