@@ -403,3 +403,24 @@ check per proposal type. ET accepted the recommendations:
 ET's decisions now cover all 668 reports: include 63, include_with_caveat
 80, unclear 18, exclude 507 (E2 286, E1 179, E4 25, E5 8, E6 5, E7 4).
 Pool = yes: 38 new.
+
+## 17. Single-domain records read before the 2026-10-29 ruling (2026-11-02)
+
+ET asked whether any E1 used a five-factor instrument under another name.
+Three records had been excluded as single-trait measures, under the rule
+in force before section 7 (a), and then accepted as proposed. Corrected:
+- R00852 (Daud 2025): IPIP-based conscientiousness, fully online master's
+  programme, GPA, r = .157, n = 505. `include`, pool = yes. Pool 38 -> 39.
+- R08600: N scale only of a five-factor inventory, emergency remote; no
+  statistic for achievement. `include_with_caveat`, pool = no.
+- R03379: conscientiousness scale after MacCann; outcome is perceived
+  usefulness of ICT. Stays excluded, reason E4 instead of E1.
+
+Left as they are (E1, and each also fails E2, so the pool is unaffected):
+Hogan HPI (R07902, R08390), PRF scales summed into Costa & McCrae factors
+(R08272), BFI-2 not linked to an eligible outcome (R08550).
+
+Open, ET's call: Eysenck (EPI/EPQ) extraversion or neuroticism is E1 as a
+non-Big-Five inventory. In online settings this affects R01721 (NOUN
+distance learning, EPI extraversion, r = .32 with achievement in the text),
+R03043 (group means only) and R00713 (no trait statistic).
