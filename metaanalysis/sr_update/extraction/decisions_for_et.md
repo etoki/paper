@@ -450,3 +450,36 @@ domain. This ruling departs from that wording, so it has to be reported:
 either as a further amendment on OSF before the synthesis, or as a
 deviation in the paper. The original registration's wording ("Big-Five-
 aligned scale with published psychometric properties") is the basis.
+
+## 19. Consistency check against the rulings (2026-11-02)
+
+Every decision was checked against the 2026-10-29 rulings, Amendment 2 and
+criteria_ft.md v5, since many reports were read before them. Changed (ET
+accepted the recommendations):
+
+| Record | Before | Now | Why |
+|---|---|---|---|
+| R05936, R06979 | E4 | include, map | intention to adopt online learning = willingness (Amendment 2, B1) |
+| R07993 | E4 | include, map | rating of online-education affordances = attitude |
+| R06026 Patitsa 2021 | include, map | E1 | instrument neither named nor sourced (as R06037, same sample) |
+| R00060, R01434, R08560, R08588 (Blau) | map | E2 | single lab session of videoconferenced teaching |
+| R01075 | map | E2 | one lecture video watched in a lab |
+| R03949 | include, map | E2 | campus module that uses Blackboard |
+| R01116 | map | E2 | lecture-based campus courses; e-learning only alongside |
+| R06428 | map | E2 | campus courses with iMoodle, never called online |
+
+R07550 (virtual TA within one course, delivery not stated) stays in the map.
+
+Attitude studies are now ten: R05899, R05757, R06004, R06865, R06871,
+R07432, R06412, R05936, R06979, R07993. No trait reaches k = 10 (R07432
+gives no trait statistic; R05936 reports N and O only), so attitude is
+reported narratively, as registered.
+
+Checked and unchanged: all 40 pool records name or source a Big Five,
+HEXACO or Eysenck instrument and are online, blended, emergency remote or
+MOOC; R02051 (mixed cohorts) reports an online-only value; no overlap pair
+has both records in the pool; no hybrid or student-chosen course was
+excluded as E2.
+
+ET's decisions now: include 66, include_with_caveat 76, unclear 18,
+exclude 508 (E2 296, E1 170, E4 23, E5 8, E6 7, E7 4). Pool = yes: 40 new.

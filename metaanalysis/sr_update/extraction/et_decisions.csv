@@ -25,7 +25,7 @@ R00530,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts t
 R00663,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00665,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R00975,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R01075,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01075,exclude,E2,no,"2026-11-02, consistency check: one lecture video watched in a lab session; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
 R01078,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R01125,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R01144,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -33,7 +33,7 @@ R01189,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; E
 R01274,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R01284,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R01287,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R01434,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01434,exclude,E2,no,"2026-11-02, consistency check: Blau videoconferencing lab experiment; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
 R01472,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R01489,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R01616,exclude,E1,no,"2026-10-29: the personality instrument is never named, so it cannot be shown to be validated."
@@ -48,7 +48,7 @@ R02906,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; E
 R03436,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R03625,include_with_caveat,,no,"2026-10-29: student-chosen or hybrid delivery is in scope (evidence map). No achievement statistic, so not in the pool."
 R03790,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R03949,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R03949,exclude,E2,no,"2026-11-02, consistency check: a taught 10-week campus module that uses Blackboard is face-to-face teaching (ET ruling 2026-10-29): E2."
 R04747,exclude,E1,no,2026-10-29: the Freiburg Personality Inventory is not a Big Five measure.
 R05720,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R05721,exclude,E2,no,2026-10-29: a single lab session with desktop VR is not online learning.
@@ -58,7 +58,7 @@ R05858,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts th
 R05874,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R05906,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06021,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R06026,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06026,exclude,E1,no,"2026-11-02, consistency check: personality instrument neither named nor sourced (ET ruling 2026-10-29), as for R06037, the same sample."
 R06063,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06069,exclude,E2,no,"2026-11-02: ET: a single online session is not online learning (B2, as for one lab session); a 55-minute e-learning module taken once at home within a face-to-face course is excluded. Earlier (2026-10-29) accepted as include."
 R06070,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -71,7 +71,7 @@ R06257,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts t
 R06267,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06275,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06409,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R06428,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06428,exclude,E2,no,"2026-11-02, consistency check: campus courses taken with the iMoodle platform, never described as online (campus + LMS ruling): E2. ET accepted the recommendation."
 R06430,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06438,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R06443,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -92,12 +92,12 @@ R08191,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch)
 R08227,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08248,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08249,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R08560,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08560,exclude,E2,no,"2026-11-02, consistency check: Blau videoconferencing lab experiment (duplicate of R00060); a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
 R08568,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08569,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08573,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08583,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
-R08588,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08588,exclude,E2,no,"2026-11-02, consistency check: Study 1 is the Blau lab experiment, Study 2 measured no personality; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
 R08594,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
 R08635,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
 R08643,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -217,7 +217,7 @@ R05890,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts 
 R05894,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R05903,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R05912,exclude,E6,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Body in Persian: E6."
-R05936,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05936,include,,no,"2026-11-02, consistency check: intention to adopt online learning; attitude towards (or willingness for) online learning is the secondary outcome added in Amendment 2 (B1), so not E4: evidence map, attitude, reported narratively."
 R05937,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R05980,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R05991,exclude,E7,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -285,7 +285,7 @@ R06887,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts 
 R06922,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R06937,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R06970,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
-R06979,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06979,include,,no,"2026-11-02, consistency check: intention to adopt e-learning after the pandemic; attitude towards (or willingness for) online learning is the secondary outcome added in Amendment 2 (B1), so not E4: evidence map, attitude, reported narratively."
 R07010,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R07024,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R07073,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -327,7 +327,7 @@ R07889,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts 
 R07900,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R07902,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R07978,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
-R07993,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07993,include,,no,"2026-11-02, consistency check: rating of online-education affordances; attitude towards (or willingness for) online learning is the secondary outcome added in Amendment 2 (B1), so not E4: evidence map, attitude, reported narratively."
 R08004,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08015,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
 R08029,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
@@ -544,14 +544,14 @@ R08500,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automati
 R00001,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00017,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00048,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
-R00060,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00060,exclude,E2,no,"2026-11-02, consistency check: Blau videoconferencing lab experiment; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
 R00080,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00149,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00501,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00579,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00594,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R00781,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
-R01116,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01116,exclude,E2,no,"2026-11-02, consistency check: the students' own courses are lecture-based campus teaching; e-learning is only what they use alongside (campus + LMS ruling): E2. ET accepted the recommendation."
 R01302,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R01316,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
 R05997,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
