@@ -381,3 +381,25 @@ Left as accepted but in conflict with section 7 (a): R06243 (Baker 2019) is
 E1 as a single-trait measure, while R00126, the same study, is
 include_with_caveat. Neither has an achievement outcome, so the pool is
 unaffected.
+
+## 16. The rest (2026-11-02): every proposal is now ET's
+
+The 137 reports fetched automatically (never on the hand-download sheet)
+were listed for ET in the sheet's `auto_fetched_check` tab, with what to
+check per proposal type. ET accepted the recommendations:
+- the proposals as they stand, except
+- five attitude studies proposed E4 (R06004, R06865, R06871, R07432,
+  R06412) and, among the sheet records, R05757: attitude towards online
+  learning or digital technology is the secondary outcome added in
+  Amendment 2 (B1), so they are `include`, pool = no (evidence map,
+  attitude, reported narratively), like R05899. That makes the seven
+  attitude studies of section 7.
+- R06243 (Baker 2019): `include_with_caveat`, pool = no, under section 7
+  (a); R00126 is the retained record of the same study.
+- R05761 stays E1 (instrument never named); R06467 stays E4 (motivation
+  only, not added by Amendment 2).
+- the three `unclear` (R00707, R01507, R07289) are not assessable (B3).
+
+ET's decisions now cover all 668 reports: include 63, include_with_caveat
+80, unclear 18, exclude 507 (E2 286, E1 179, E4 25, E5 8, E6 5, E7 4).
+Pool = yes: 38 new.
