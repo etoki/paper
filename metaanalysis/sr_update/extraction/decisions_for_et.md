@@ -543,4 +543,4 @@ For ET:
 - R14642: abstract says neuroticism predicts GPA negatively, table gives
   ES-GPA r = .06 n.s.; pool no anyway (mixed sample).
 
-Pool if accepted as proposed: 49 + 1 (R14643) = 50.
+ET accepted all 9 as proposed (2026-11-02). Pool: 49 in this table (40 new + R14643 + 8 v4) + A-15 = 50. R14643 enters the JBI list.
