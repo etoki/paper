@@ -284,7 +284,15 @@ def rebuild_lists(args, rows):
         log = list(csv.DictReader(f))
     pdf_dir = args.out / "pdf"
     twin = twin_notes(rows, set(kept))
-    by_hand, dropped, now_have = [], 0, 0
+    # Records the author tried and could not obtain. They stay out of the
+    # list so they are not attempted again; the decision for them is made
+    # from the abstract, and they are reported as not retrieved.
+    unavailable = set()
+    unav_path = args.out / "unavailable.csv"
+    if unav_path.exists():
+        with unav_path.open(encoding="utf-8") as f:
+            unavailable = {r["record_id"] for r in csv.DictReader(f)}
+    by_hand, dropped, now_have, not_available = [], 0, 0, 0
     for e in log:
         rid = e["record_id"]
         if e["status"] != "by_hand":
@@ -295,6 +303,9 @@ def rebuild_lists(args, rows):
         dest = pdf_dir / f"{rid}.pdf"
         if dest.exists() and dest.read_bytes()[:5] == b"%PDF-":
             now_have += 1
+            continue
+        if rid in unavailable:
+            not_available += 1
             continue
         row = rec.get(rid, {})
         doi = (row.get("doi") or "").strip()
@@ -313,6 +324,8 @@ def rebuild_lists(args, rows):
           f"{args.out / 'to_download_by_hand.csv'}")
     if now_have:
         print(f"{now_have} records left the list: the PDF is now in {pdf_dir.name}/")
+    if not_available:
+        print(f"{not_available} records left the list: listed in unavailable.csv")
     if dropped:
         print(f"{dropped} records left the list: no longer kept at title/abstract")
 
@@ -397,7 +410,17 @@ def main():
         log.append(entry)
         print(f"[{n}/{len(todo)}] {rid}: {entry['status']} {entry['route']}")
 
-    write_csv(args.out / "fetch_log.csv", log,
+    # Merge into the existing log instead of replacing it, so a run over
+    # a few --ids does not erase the record of the full run.
+    log_path = args.out / "fetch_log.csv"
+    merged = {}
+    if log_path.exists():
+        with log_path.open(encoding="utf-8") as f:
+            for e in csv.DictReader(f):
+                merged[e["record_id"]] = e
+    for e in log:
+        merged[e["record_id"]] = e
+    write_csv(log_path, sorted(merged.values(), key=lambda e: e["record_id"]),
               ["record_id", "doi", "title", "status", "route", "url", "note"])
     write_by_hand(args.out, by_hand)
     got = sum(e["status"] in ("downloaded", "already_present") for e in log)

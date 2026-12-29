@@ -1,0 +1,703 @@
+record_id,et_ft_decision,et_ft_reason,et_pool,et_note
+R00019,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R00034,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00035,include,,yes,"2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision. Same paper as manuscript v4 study A-02 (Alkis 2018; no DOI, so missed by the known-study list): v4 'include', in the v4 pool, consistent (2026-11-02)."
+R00041,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00042,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00049,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00051,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00052,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00055,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00056,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00065,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00066,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00073,include_with_caveat,,no,"2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision. Same paper as manuscript v4 study A-21 (Nakayama 2014; no DOI): v4 'exclude_from_primary' = map, consistent (2026-11-02)."
+R00090,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00101,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00105,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00157,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00175,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00332,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00487,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00513,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00516,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00530,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00663,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00665,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00975,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01075,exclude,E2,no,"2026-11-02, consistency check: one lecture video watched in a lab session; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
+R01078,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01125,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01144,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01189,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01274,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01284,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01287,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01434,exclude,E2,no,"2026-11-02, consistency check: Blau videoconferencing lab experiment; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
+R01472,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01489,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R01616,exclude,E1,no,"2026-10-29: the personality instrument is never named, so it cannot be shown to be validated."
+R02009,exclude,E2,no,"2026-10-29: a campus course that uses an LMS is face-to-face teaching, not online learning."
+R02051,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R02217,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R02248,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R02253,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R02288,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R02504,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R02906,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R03436,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R03625,include_with_caveat,,no,"2026-10-29: student-chosen or hybrid delivery is in scope (evidence map). No achievement statistic, so not in the pool."
+R03790,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R03949,exclude,E2,no,"2026-11-02, consistency check: a taught 10-week campus module that uses Blackboard is face-to-face teaching (ET ruling 2026-10-29): E2."
+R04747,exclude,E1,no,2026-10-29: the Freiburg Personality Inventory is not a Big Five measure.
+R05720,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R05721,exclude,E2,no,2026-10-29: a single lab session with desktop VR is not online learning.
+R05735,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R05843,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R05858,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R05874,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R05906,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06021,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06026,exclude,E1,no,"2026-11-02, consistency check: personality instrument neither named nor sourced (ET ruling 2026-10-29), as for R06037, the same sample."
+R06063,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06069,exclude,E2,no,"2026-11-02: ET: a single online session is not online learning (B2, as for one lab session); a 55-minute e-learning module taken once at home within a face-to-face course is excluded. Earlier (2026-10-29) accepted as include."
+R06070,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06132,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06143,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06217,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06218,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06233,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06257,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06267,include,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06275,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06409,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06428,exclude,E2,no,"2026-11-02, consistency check: campus courses taken with the iMoodle platform, never described as online (campus + LMS ruling): E2. ET accepted the recommendation."
+R06430,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06438,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06443,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06466,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06745,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R06854,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R06897,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R07040,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R07081,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R07171,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R07273,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R07550,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R07555,include,,yes,2026-11-02: ET keeps it: emergency remote teaching is in scope although the term began face to face before the March 2020 switch. First accepted 2026-10-29.
+R07599,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R07711,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R07992,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08191,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R08227,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08248,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08249,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08560,exclude,E2,no,"2026-11-02, consistency check: Blau videoconferencing lab experiment (duplicate of R00060); a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
+R08568,include_with_caveat,,no,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08569,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08573,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08583,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R08588,exclude,E2,no,"2026-11-02, consistency check: Study 1 is the Blau lab experiment, Study 2 measured no personality; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
+R08594,include_with_caveat,,no,"2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision. Same paper as manuscript v4 study A-19 (MacLean 2022 thesis; no DOI): v4 'exclude_from_primary' = map, consistent (2026-11-02)."
+R08635,include,,yes,2026-10-29: not in the hand-download sheet (automatic fetch) or not checked; ET accepts the proposed decision.
+R08643,include,,yes,2026-10-29: checked in the hand-download sheet; ET accepts the proposed decision.
+R00038,include,,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00039,include_with_caveat,,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00122,include_with_caveat,,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00126,include_with_caveat,,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06279,include_with_caveat,,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02570,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R03617,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R03636,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R05708,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R06209,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R06363,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R06436,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R07066,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R07354,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R07370,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R08106,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R08113,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R08212,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R08480,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R08605,unclear,,no,"2026-11-02: checked in the hand-download sheet; the PDF in hand is incomplete or is another paper, and ET confirmed that a complete copy cannot be obtained. Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R00083,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00086,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00092,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00099,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00110,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00117,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00130,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00256,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00262,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00356,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00507,exclude,E7,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00567,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00582,exclude,E6,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00585,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00666,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00685,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00691,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00695,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00731,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00758,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00824,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00852,include,,yes,"2026-11-02: corrected under section 7 (a), a single Big Five domain is eligible: IPIP-based conscientiousness scale, fully online master's programme, GPA, r = .157, n = 505. Read before that ruling and first accepted as E1."
+R00934,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00941,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00963,exclude,E6,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00964,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01098,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01132,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01207,exclude,E7,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01211,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01368,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01603,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01615,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01721,include,,yes,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. EPI extraversion, NOUN distance learning, GPA; Table 1 re-read from the rendered page: r = .32, N = 500."
+R01764,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01849,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01944,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R01967,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02008,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02117,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02242,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02309,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02564,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02617,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02618,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02666,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02742,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02831,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R02972,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R03303,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R03464,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R03538,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R03586,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R03668,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R03753,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R03820,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R03877,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04165,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04318,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04378,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04556,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04572,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04637,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04827,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04841,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R04960,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05261,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05392,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05667,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05673,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05675,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05677,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05679,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05684,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05685,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05691,exclude,E5,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05692,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05696,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05737,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05757,include,,no,"2026-11-02: attitude towards online learning or digital technology is the secondary outcome added in Amendment 2 (B1), so not E4: evidence map, attitude outcome. Corrected the same day from the accepted E4 proposal."
+R05794,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05795,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05798,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05807,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05812,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05813,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05815,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05821,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05822,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05863,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05881,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05888,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05890,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05894,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05903,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05912,exclude,E6,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Body in Persian: E6."
+R05936,include,,no,"2026-11-02, consistency check: intention to adopt online learning; attitude towards (or willingness for) online learning is the secondary outcome added in Amendment 2 (B1), so not E4: evidence map, attitude, reported narratively."
+R05937,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05980,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R05991,exclude,E7,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06037,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06055,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06061,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06073,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06074,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06084,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06095,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06101,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06107,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06119,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06178,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06179,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06184,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06188,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06189,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06190,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06196,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06206,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06207,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06212,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06213,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06222,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06235,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06243,include_with_caveat,,no,"2026-11-02: a single Big Five domain is eligible (section 7 (a)), so not E1; same study as R00126, which is retained. No achievement outcome, evidence map only. Corrected the same day from the accepted E1 proposal."
+R06250,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06251,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06259,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06262,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06264,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06280,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06282,exclude,E5,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06340,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06397,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06404,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06413,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06424,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06441,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06447,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06487,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06501,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06508,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06571,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06707,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06709,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06729,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06751,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06762,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06780,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06797,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06816,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06823,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06826,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06828,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06830,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06833,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06834,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06835,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06841,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06878,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06883,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06887,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06922,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06937,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06970,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R06979,include,,no,"2026-11-02, consistency check: intention to adopt e-learning after the pandemic; attitude towards (or willingness for) online learning is the secondary outcome added in Amendment 2 (B1), so not E4: evidence map, attitude, reported narratively."
+R07010,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07024,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07073,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07091,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07127,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07146,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07151,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07158,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07178,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07186,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07205,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07256,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07264,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07265,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07267,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07268,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07271,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07303,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07309,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07357,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07486,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07512,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07523,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07533,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07538,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07551,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07594,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07636,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07660,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07700,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07710,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07712,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07786,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07796,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07799,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07849,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07851,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07889,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07900,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07902,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07978,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R07993,include,,no,"2026-11-02, consistency check: rating of online-education affordances; attitude towards (or willingness for) online learning is the secondary outcome added in Amendment 2 (B1), so not E4: evidence map, attitude, reported narratively."
+R08004,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08015,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08029,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08041,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08080,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08083,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08084,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08086,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08087,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08089,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08090,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08091,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08095,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08096,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08100,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08101,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08102,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08104,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08105,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08116,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08123,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08124,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08127,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08132,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08135,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08139,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08140,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08141,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08142,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08143,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08145,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08146,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08147,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08148,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08149,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08150,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08153,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08168,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08169,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08171,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08172,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08173,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08174,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08175,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08180,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08182,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08186,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08187,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08188,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08190,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08206,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08214,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08221,exclude,E2,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. 1966 primary-school testing, no online delivery: E2."
+R08224,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08226,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08230,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08238,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08240,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08245,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08252,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08263,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08269,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08270,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08271,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08272,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08275,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08286,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08289,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08290,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08316,exclude,E2,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Computer-administered self-paced PSI course worked in campus computer labs or in class, with supervised quizzes; campus instruction, so E2."
+R08324,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08329,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08340,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08356,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08357,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08359,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08360,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08361,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08362,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08363,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08364,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08365,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08366,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08368,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08369,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08374,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08375,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08378,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08379,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08380,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08381,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08382,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08383,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08385,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08386,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08387,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08388,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08389,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08390,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08391,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08396,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08398,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08400,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08401,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08402,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08403,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08404,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08405,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08408,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08409,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08410,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08411,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08412,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08413,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08414,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08415,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08418,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08419,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08420,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08421,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08422,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08425,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08426,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08427,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08429,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08430,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08431,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08432,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08433,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08435,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08437,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08438,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08439,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08440,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08441,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08446,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08447,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08448,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08450,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08451,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08454,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08455,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08456,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08458,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08459,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08461,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08463,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08467,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08468,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08469,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08470,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08471,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08474,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08477,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08478,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08486,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08487,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08488,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08490,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08492,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08493,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08494,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08496,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08502,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08522,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08524,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08525,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08531,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08539,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08542,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08544,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08545,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08546,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08548,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08550,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08557,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08564,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08572,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08577,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08578,exclude,E5,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08579,exclude,E4,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08582,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08589,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08593,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08597,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08598,exclude,E6,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08600,include_with_caveat,,no,"2026-11-02: corrected under section 7 (a): only the N scale of a five-factor Personality Inventory is scored, emergency remote teaching; achievement is collected but no statistic links it to N (A8), so evidence map only. First accepted as E1."
+R08603,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08611,exclude,E5,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08618,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08624,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08625,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08633,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08636,exclude,E2,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08638,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08644,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08649,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08653,exclude,E5,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08655,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08664,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08668,exclude,E1,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R08670,exclude,E5,no,2026-11-02: checked in the hand-download sheet; ET accepts the proposed decision.
+R00024,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00077,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00637,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01261,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R05909,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06115,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06125,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06157,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06158,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07161,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08500,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00001,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00017,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00048,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00060,exclude,E2,no,"2026-11-02, consistency check: Blau videoconferencing lab experiment; a single laboratory session (ET ruling 2026-10-29; criteria_ft.md v5) is not online learning: E2. Earlier kept in the map as mixed delivery."
+R00080,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00149,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00501,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00579,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00594,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00781,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01116,exclude,E2,no,"2026-11-02, consistency check: the students' own courses are lecture-based campus teaching; e-learning is only what they use alongside (campus + LMS ruling): E2. ET accepted the recommendation."
+R01302,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01316,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R05997,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06039,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06152,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06507,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06806,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07063,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07185,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08228,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08234,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08237,include_with_caveat,,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00707,unclear,,no,"2026-11-02: reviewed in the auto_fetched_check tab; the PDF is not the report (landing page, another paper or a cover only). Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R01507,unclear,,no,"2026-11-02: reviewed in the auto_fetched_check tab; the PDF is not the report (landing page, another paper or a cover only). Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R07289,unclear,,no,"2026-11-02: reviewed in the auto_fetched_check tab; the PDF is not the report (landing page, another paper or a cover only). Not assessable (Amendment 2, B3); the report itself was not reviewed."
+R00013,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00022,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00047,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00082,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00165,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00657,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00713,include_with_caveat,,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Blended course; EPI used only to balance the two arms, no trait-outcome statistic (A8). Evidence map only."
+R00802,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01054,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01293,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01306,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01798,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01886,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01905,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01925,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R02107,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R02623,exclude,E6,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Body in Russian: E6."
+R03043,include_with_caveat,,no,"2026-11-02: Eysenck E and N ruled Big-Five-aligned (criteria_ft.md v5), so not E1. Online (Zoom vs Google Classroom), shortened EPI used to split extroverts from introverts; writing scores reported only as group results (ANOVA, t-tests), no correlation or standardised coefficient (A8). Evidence map only."
+R03193,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R03203,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R03379,exclude,E4,no,"2026-11-02: corrected under section 7 (a): a single conscientiousness scale (adapted from MacCann) is an eligible exposure, so not E1; the only outcome is perceived usefulness of ICT, so E4. First accepted as E1."
+R03558,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R03572,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R04047,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R04485,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R04881,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R05761,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R05814,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06129,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06240,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06256,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06291,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06886,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06900,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06943,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07076,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07176,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07389,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07392,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08592,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08617,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08627,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08650,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08667,exclude,E1,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00016,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00023,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00028,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R05853,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R05866,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R05905,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06033,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06378,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06522,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06529,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07211,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07431,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07562,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07676,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07709,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07730,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07959,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08040,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08112,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08268,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08311,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08406,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08443,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08457,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08460,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08464,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08465,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08473,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08475,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08481,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08485,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08489,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08558,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08646,exclude,E2,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00076,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01797,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R02167,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R02644,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06004,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab. The only outcome is attitude towards online learning or digital learning technology, the secondary outcome added in Amendment 2 (B1), so not E4 as proposed: evidence map, attitude outcome, reported narratively."
+R06127,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06276,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06295,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06412,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab. The only outcome is attitude towards online learning or digital learning technology, the secondary outcome added in Amendment 2 (B1), so not E4 as proposed: evidence map, attitude outcome, reported narratively."
+R06467,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R06865,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab. The only outcome is attitude towards online learning or digital learning technology, the secondary outcome added in Amendment 2 (B1), so not E4 as proposed: evidence map, attitude outcome, reported narratively."
+R06871,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab. The only outcome is attitude towards online learning or digital learning technology, the secondary outcome added in Amendment 2 (B1), so not E4 as proposed: evidence map, attitude outcome, reported narratively."
+R07179,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07229,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R07432,include,,no,"2026-11-02: reviewed in the auto_fetched_check tab. The only outcome is attitude towards online learning or digital learning technology, the secondary outcome added in Amendment 2 (B1), so not E4 as proposed: evidence map, attitude outcome, reported narratively."
+R08296,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R08563,exclude,E4,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R01602,exclude,E5,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R05910,exclude,E5,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00555,exclude,E6,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00825,exclude,E6,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R02734,exclude,E7,no,"2026-11-02: reviewed in the auto_fetched_check tab (automatic fetch, not in the hand-download sheet); ET accepts the proposed decision."
+R00545,include,,yes,"2026-11-02: manuscript v4 study A-01, v4 status 'include'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/yes (same)."
+R06906,include,,no,"2026-11-02: manuscript v4 study A-03, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/no (same)."
+R06231,include,,no,"2026-11-02: manuscript v4 study A-04, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include_with_caveat/no (differs in the map category only; the v4 decision stands)."
+R05745,include_with_caveat,,no,"2026-11-02: manuscript v4 study A-05, v4 status 'exclude_overlap'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/no (differs in the map category only; the v4 decision stands)."
+R06123,include,,no,"2026-11-02: manuscript v4 study A-06, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/no (same)."
+R05689,include,,no,"2026-11-02: manuscript v4 study A-07, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/no (same)."
+R05690,include,,no,"2026-11-02: manuscript v4 study A-08, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/no (same)."
+R00067,include,,no,"2026-11-02: manuscript v4 study A-11, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/no (same)."
+R06024,include,,no,"2026-11-02: manuscript v4 study A-12, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/no (same)."
+R06776,include,,no,"2026-11-02: manuscript v4 study A-13, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal exclude/no E2 (differs in the map category only; the v4 decision stands)."
+R06354,exclude,E2,no,"2026-11-02: manuscript v4 study A-16, v4 status 'exclude'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal exclude/no E2 (same)."
+R06232,include,,no,"2026-11-02: manuscript v4 study A-17, v4 status 'include_secondary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/no (same)."
+R05899,include,,no,"2026-11-02: manuscript v4 study A-18, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal exclude/no E4 (differs in the map category only; the v4 decision stands)."
+R05900,include,,no,"2026-11-02: manuscript v4 study A-20, v4 status 'exclude_from_primary'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal exclude/no E1 (differs in the map category only; the v4 decision stands)."
+R05949,include,,yes,"2026-11-02: manuscript v4 study A-22, v4 status 'include_with_caveat'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/yes (same)."
+R05973,include,,yes,"2026-11-02: manuscript v4 study A-23, v4 status 'include'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/yes (same)."
+R06861,include_with_caveat,,no,"2026-11-02: manuscript v4 study A-24, v4 status 'exclude' because no r or beta could be extracted (A8 in the current vocabulary: evidence map, pool = no). Amendment 1 (A3): v4 decisions carry over. Re-read under v5: proposal include_with_caveat/no (same in substance)."
+R00007,include,,yes,"2026-11-02: manuscript v4 study A-25, v4 status 'include_COI'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/yes (same)."
+R00015,include_with_caveat,,no,"2026-11-02: manuscript v4 study A-26, v4 status 'include_with_caveat' with no r or beta, so outside the v4 pool. Amendment 1 (A3): v4 decisions carry over. Re-read under criteria_ft.md v5 as a consistency check: proposal include_with_caveat/no (same)."
+R01957,include,,no,"2026-11-02: manuscript v4 study A-27 recorded 'PDF_unavailable', so it was never assessed at full text for v4; treated as new to this search and ET accepts the v5 proposal."
+R00025,include,,yes,"2026-11-02: manuscript v4 study A-28, v4 status 'include'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/yes (same)."
+R00036,include,,yes,"2026-11-02: manuscript v4 study A-29, v4 status 'include'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/yes (same)."
+R05724,include,,yes,"2026-11-02: manuscript v4 study A-30, v4 status 'include_with_caveat'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/yes (same)."
+R06852,include,,yes,"2026-11-02: manuscript v4 study A-31, v4 status 'include'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include/yes (same)."
+R06027,include_with_caveat,,no,"2026-11-02: manuscript v4 study A-37, v4 status 'include_with_caveat'. Amendment 1 (A3): the 37 reports assessed at full text for v4 keep their recorded decisions, so this is ET's v4 decision carried over. Re-read under criteria_ft.md v5 as a consistency check: proposal include_with_caveat/no (same)."
+R10253,exclude,E2,no,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).
+R10321,exclude,E2,no,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).
+R12619,include_with_caveat,,no,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).
+R12686,exclude,E2,no,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).
+R13239,include,,no,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).
+R14021,include_with_caveat,,no,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).
+R14642,include_with_caveat,,no,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).
+R14643,include,,yes,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).
+R08696,exclude,E2,no,2026-11-02: citation round 2 full text; ET accepts the proposed decision (decisions_for_et.md §21).

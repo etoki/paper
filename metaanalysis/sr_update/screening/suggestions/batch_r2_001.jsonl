@@ -1,0 +1,200 @@
+{"record_id": "R08850", "suggestion": "maybe", "reason": "", "note": "Distance vs face-to-face accounting course; personality type (inventory unclear, possibly MBTI); performance"}
+{"record_id": "R08852", "suggestion": "maybe", "reason": "", "note": "LMOOC learners; openness among personal characteristics; IS success outcomes; measure unclear"}
+{"record_id": "R08879", "suggestion": "maybe", "reason": "", "note": "Personality-aware e-learning recommendation platform; unclear whether trait-outcome data reported"}
+{"record_id": "R08913", "suggestion": "exclude", "reason": "E4", "note": "Big Five in undergraduates; outcomes academic confidence and emotions, not achievement"}
+{"record_id": "R09073", "suggestion": "maybe", "reason": "", "note": "Distance learning; extraversion/introversion and achievement; inventory unclear"}
+{"record_id": "R09203", "suggestion": "exclude", "reason": "E1", "note": "Conceptual MOOC paper; no personality measure"}
+{"record_id": "R09206", "suggestion": "exclude", "reason": "E1", "note": "Connectivism and MOOC experience; no personality measure"}
+{"record_id": "R09224", "suggestion": "exclude", "reason": "E1", "note": "Report on MOOCs and open education; no personality"}
+{"record_id": "R09263", "suggestion": "exclude", "reason": "E2", "note": "World of Warcraft players; not about learning"}
+{"record_id": "R09303", "suggestion": "exclude", "reason": "E2", "note": "Online gamers' engagement and loyalty; not about learning"}
+{"record_id": "R09326", "suggestion": "exclude", "reason": "E1", "note": "Open pedagogy survey experiment; no personality measure"}
+{"record_id": "R09337", "suggestion": "exclude", "reason": "E1", "note": "Case study of MOOC engagement strategies; no personality"}
+{"record_id": "R09339", "suggestion": "exclude", "reason": "E4", "note": "Openness and creativity in undergraduates; no eligible outcome"}
+{"record_id": "R09365", "suggestion": "exclude", "reason": "E3", "note": "Community sample health study; not students"}
+{"record_id": "R09435", "suggestion": "maybe", "reason": "", "note": "Blended classroom students; personality traits and community-of-inquiry presences"}
+{"record_id": "R09443", "suggestion": "exclude", "reason": "E1", "note": "Student personas from Bloom's taxonomy; not a Big Five measure"}
+{"record_id": "R09458", "suggestion": "maybe", "reason": "", "note": "University students; personality and student development; setting and measure unclear"}
+{"record_id": "R09477", "suggestion": "exclude", "reason": "E5", "note": "Interpretative phenomenological study; qualitative"}
+{"record_id": "R09499", "suggestion": "maybe", "reason": "", "note": "Conscientiousness inferred from e-learning system footprints; LMS behaviour"}
+{"record_id": "R09696", "suggestion": "exclude", "reason": "E5", "note": "Systematic review of conscientiousness interventions"}
+{"record_id": "R09697", "suggestion": "exclude", "reason": "E4", "note": "HyFlex students; BFI; outcome academic integrity, not eligible"}
+{"record_id": "R09727", "suggestion": "maybe", "reason": "", "note": "No abstract; personality and student experience in online vs traditional classrooms"}
+{"record_id": "R09762", "suggestion": "maybe", "reason": "", "note": "Children; Five-Factor traits, Facebook use and teacher-rated school performance; setting unclear"}
+{"record_id": "R09858", "suggestion": "maybe", "reason": "", "note": "University students; personality traits and academic achievement post-pandemic; setting unclear"}
+{"record_id": "R09865", "suggestion": "exclude", "reason": "E3", "note": "Health workers; qualitative"}
+{"record_id": "R09880", "suggestion": "exclude", "reason": "E7", "note": "Research Square preprint"}
+{"record_id": "R09911", "suggestion": "exclude", "reason": "E2", "note": "Participation in online social platforms; not about learning"}
+{"record_id": "R09912", "suggestion": "exclude", "reason": "E3", "note": "Infertility patients in Facebook groups"}
+{"record_id": "R09914", "suggestion": "exclude", "reason": "E2", "note": "Facebook group engagement; not about learning"}
+{"record_id": "R09915", "suggestion": "exclude", "reason": "E2", "note": "Facebook community leaders; not about learning"}
+{"record_id": "R09950", "suggestion": "exclude", "reason": "E2", "note": "Online brand community consumer engagement; not about learning"}
+{"record_id": "R09957", "suggestion": "exclude", "reason": "E2", "note": "Yik Yak users; not about learning"}
+{"record_id": "R09964", "suggestion": "exclude", "reason": "E3", "note": "Online cancer community users; qualitative"}
+{"record_id": "R09976", "suggestion": "exclude", "reason": "E2", "note": "Consumer brand engagement on Facebook; not about learning"}
+{"record_id": "R10010", "suggestion": "exclude", "reason": "E2", "note": "Online customer engagement; not about learning"}
+{"record_id": "R10027", "suggestion": "exclude", "reason": "E2", "note": "User-generated content on social media; not about learning"}
+{"record_id": "R10028", "suggestion": "exclude", "reason": "E2", "note": "Facebook self-disclosure; not about learning"}
+{"record_id": "R10036", "suggestion": "maybe", "reason": "", "note": "COVID e-learning students; personality and actual e-learning usage; trait measure unclear"}
+{"record_id": "R10079", "suggestion": "exclude", "reason": "E1", "note": "Blended learning quality and gender; no personality measure"}
+{"record_id": "R10085", "suggestion": "maybe", "reason": "", "note": "Japanese students; personality traits incl. extraversion; subjective learning and satisfaction by class format"}
+{"record_id": "R10101", "suggestion": "maybe", "reason": "", "note": "COVID virtual learning; extraversion/introversion and acceptance; outcome eligibility unclear"}
+{"record_id": "R10153", "suggestion": "exclude", "reason": "E2", "note": "Facebook behaviour; not about learning"}
+{"record_id": "R10175", "suggestion": "exclude", "reason": "E2", "note": "Microblog users personality prediction; not about learning"}
+{"record_id": "R10235", "suggestion": "exclude", "reason": "E3", "note": "Employees of a financial services firm"}
+{"record_id": "R10254", "suggestion": "exclude", "reason": "E2", "note": "Adults' physical activity; not about learning"}
+{"record_id": "R10330", "suggestion": "maybe", "reason": "", "note": "University students; personality traits and perceptions of distance education during COVID"}
+{"record_id": "R10473", "suggestion": "exclude", "reason": "E1", "note": "Online public opinion and political education; no personality"}
+{"record_id": "R10488", "suggestion": "exclude", "reason": "E2", "note": "Cross-cultural geography of personality; not about learning"}
+{"record_id": "R10513", "suggestion": "exclude", "reason": "E2", "note": "Online political engagement; not about learning"}
+{"record_id": "R10532", "suggestion": "exclude", "reason": "E4", "note": "Amateur vocal students; Eysenck traits and practice behaviour; no eligible outcome"}
+{"record_id": "R10537", "suggestion": "exclude", "reason": "E2", "note": "Online news commenting; not about learning"}
+{"record_id": "R10638", "suggestion": "exclude", "reason": "E1", "note": "Dependency, self-criticism etc.; no Big Five measure"}
+{"record_id": "R10706", "suggestion": "exclude", "reason": "E4", "note": "Openness and autonomy with student well-being during COVID; outcome not eligible"}
+{"record_id": "R10776", "suggestion": "exclude", "reason": "E1", "note": "Distance education organisation in primary school; no personality measure"}
+{"record_id": "R10847", "suggestion": "exclude", "reason": "E1", "note": "Habits of mind in online learning; no personality measure"}
+{"record_id": "R10947", "suggestion": "exclude", "reason": "E1", "note": "Psychological status in online learning; no personality measure"}
+{"record_id": "R11035", "suggestion": "exclude", "reason": "E5", "note": "Meta-analysis on online shopping"}
+{"record_id": "R11048", "suggestion": "exclude", "reason": "E1", "note": "Satisfaction with online learning; no personality measure"}
+{"record_id": "R11125", "suggestion": "exclude", "reason": "E2", "note": "HEXACO-60 development; not about learning"}
+{"record_id": "R11144", "suggestion": "exclude", "reason": "E1", "note": "Student burnout to work burnout; no personality measure"}
+{"record_id": "R11241", "suggestion": "exclude", "reason": "E2", "note": "Facebook Likes predicting attributes; not about learning"}
+{"record_id": "R11248", "suggestion": "exclude", "reason": "E2", "note": "Dark Triad from Twitter; not about learning"}
+{"record_id": "R11250", "suggestion": "exclude", "reason": "E1", "note": "Concept of openness in MOOCs; no personality"}
+{"record_id": "R11258", "suggestion": "maybe", "reason": "", "note": "No abstract; personality and learning styles in online courses"}
+{"record_id": "R11263", "suggestion": "maybe", "reason": "", "note": "Individual differences predicting engagement and success in online learning"}
+{"record_id": "R11264", "suggestion": "exclude", "reason": "E2", "note": "Instagram personality prediction; not about learning"}
+{"record_id": "R11267", "suggestion": "maybe", "reason": "", "note": "No abstract; personality traits and intention to continue using MOOCs"}
+{"record_id": "R11269", "suggestion": "exclude", "reason": "E2", "note": "Instagram pictures and personality; not about learning"}
+{"record_id": "R11272", "suggestion": "maybe", "reason": "", "note": "Personality inferred from communication behaviour in web-based learning systems"}
+{"record_id": "R11275", "suggestion": "maybe", "reason": "", "note": "MOOC students in Spain; C, A, E and intention to continue using MOOCs"}
+{"record_id": "R11277", "suggestion": "maybe", "reason": "", "note": "Adult MOOC users; personality traits and intention to continue using MOOCs"}
+{"record_id": "R11285", "suggestion": "exclude", "reason": "E1", "note": "Practice testing in a MOOC; no personality measure"}
+{"record_id": "R11416", "suggestion": "maybe", "reason": "", "note": "16PF profile of high-achieving students; Big-Five alignment and setting unclear"}
+{"record_id": "R11417", "suggestion": "maybe", "reason": "", "note": "16PF profile of high-achieving students; Big-Five alignment and setting unclear"}
+{"record_id": "R11524", "suggestion": "maybe", "reason": "", "note": "E-learning students; Big Five and cyberslacking during online classes"}
+{"record_id": "R11529", "suggestion": "exclude", "reason": "E1", "note": "Medical students' stress in online learning; no personality measure"}
+{"record_id": "R11554", "suggestion": "maybe", "reason": "", "note": "University students; BFI-10 and academic performance; setting not stated"}
+{"record_id": "R11560", "suggestion": "exclude", "reason": "E2", "note": "Hands-on clinical skills course with standardized patients; face to face"}
+{"record_id": "R11582", "suggestion": "exclude", "reason": "E5", "note": "Meta-analysis of teachers' burnout"}
+{"record_id": "R11709", "suggestion": "exclude", "reason": "E2", "note": "Computer-mediated first impressions; not about learning"}
+{"record_id": "R11826", "suggestion": "exclude", "reason": "E3", "note": "Employees' online learning platforms and work engagement"}
+{"record_id": "R11827", "suggestion": "maybe", "reason": "", "note": "Undergraduates in online tutorial; personality characteristics and performance; inventory unclear"}
+{"record_id": "R11832", "suggestion": "maybe", "reason": "", "note": "Online tutorial; personality and learning performance; inventory unclear"}
+{"record_id": "R12187", "suggestion": "exclude", "reason": "E1", "note": "MBTI personality type"}
+{"record_id": "R12252", "suggestion": "exclude", "reason": "E3", "note": "Teleworking employees"}
+{"record_id": "R12309", "suggestion": "exclude", "reason": "E1", "note": "MBTI personality type"}
+{"record_id": "R12443", "suggestion": "maybe", "reason": "", "note": "Online course RCT; extraversion-based groups; satisfaction and performance"}
+{"record_id": "R12464", "suggestion": "exclude", "reason": "E4", "note": "No abstract; personality and preference for virtual team work; no learning outcome"}
+{"record_id": "R12465", "suggestion": "maybe", "reason": "", "note": "Undergraduate teamwork; personality and team performance; setting unclear"}
+{"record_id": "R12473", "suggestion": "exclude", "reason": "E2", "note": "Household energy focus groups; not about learning"}
+{"record_id": "R12555", "suggestion": "maybe", "reason": "", "note": "Gamified learning; introvert/extrovert learners and engagement"}
+{"record_id": "R12560", "suggestion": "maybe", "reason": "", "note": "Gamified vocabulary apps; personality constructs and actual use"}
+{"record_id": "R12619", "suggestion": "include", "reason": "", "note": "Psychology students; conscientiousness self-report and online formative assessment behaviour; exam grades"}
+{"record_id": "R12630", "suggestion": "exclude", "reason": "E1", "note": "Critical discussion of MOOCs; no personality"}
+{"record_id": "R12846", "suggestion": "exclude", "reason": "E5", "note": "Literature review on classroom participation"}
+{"record_id": "R12861", "suggestion": "exclude", "reason": "E1", "note": "Political discussion and gender; no personality"}
+{"record_id": "R12872", "suggestion": "maybe", "reason": "", "note": "Online VR classes; Eysenck introversion/extraversion; writing performance"}
+{"record_id": "R12887", "suggestion": "exclude", "reason": "E2", "note": "Consumer virtual communities; not about learning"}
+{"record_id": "R12896", "suggestion": "exclude", "reason": "E4", "note": "Personality and L2 self-efficacy; outcome not eligible"}
+{"record_id": "R12924", "suggestion": "exclude", "reason": "E1", "note": "MBTI personality type"}
+{"record_id": "R12935", "suggestion": "maybe", "reason": "", "note": "Online reading comprehension; TIPI; affect and learning styles; outcome unclear"}
+{"record_id": "R12937", "suggestion": "exclude", "reason": "E4", "note": "Sociability predicting personality in classroom vs e-learning; no eligible outcome"}
+{"record_id": "R13004", "suggestion": "exclude", "reason": "E4", "note": "Big Five and self-perceived employability; outcome not eligible"}
+{"record_id": "R13005", "suggestion": "exclude", "reason": "E2", "note": "Sports tourists; not about learning"}
+{"record_id": "R13098", "suggestion": "exclude", "reason": "E1", "note": "Schizotypal traits and MMORPG use"}
+{"record_id": "R13116", "suggestion": "maybe", "reason": "", "note": "Gamified learning; personality traits and learning, engagement and behaviour"}
+{"record_id": "R13143", "suggestion": "exclude", "reason": "E2", "note": "MOBA game toxicity; not about learning"}
+{"record_id": "R13148", "suggestion": "maybe", "reason": "", "note": "Learner grouping by personality clustering in web-based learning; unclear empirical data"}
+{"record_id": "R13151", "suggestion": "maybe", "reason": "", "note": "No abstract; personality and learner behaviour in web-based learning"}
+{"record_id": "R13180", "suggestion": "exclude", "reason": "E1", "note": "Shyness only; Facebook use"}
+{"record_id": "R13198", "suggestion": "maybe", "reason": "", "note": "Personality-tailored recommendations in smart learning system; outcome unclear"}
+{"record_id": "R13206", "suggestion": "exclude", "reason": "E4", "note": "Personality mining from microblog; no learning outcome"}
+{"record_id": "R13239", "suggestion": "include", "reason": "", "note": "Flipped vs traditional classrooms; personality traits; satisfaction and achievement"}
+{"record_id": "R13249", "suggestion": "exclude", "reason": "E4", "note": "Conscientiousness and openness predicting UDL readiness; outcome not eligible"}
+{"record_id": "R13267", "suggestion": "exclude", "reason": "E5", "note": "Meta-analysis of personality development"}
+{"record_id": "R13283", "suggestion": "exclude", "reason": "E2", "note": "Networking behaviours; not about learning"}
+{"record_id": "R13313", "suggestion": "maybe", "reason": "", "note": "Online learning behaviours and eye movement by personality trait"}
+{"record_id": "R13319", "suggestion": "maybe", "reason": "", "note": "Online classes; Big Five and communication apprehension/participation"}
+{"record_id": "R13462", "suggestion": "maybe", "reason": "", "note": "University students during COVID; personality and learning behaviour; outcome unclear"}
+{"record_id": "R13463", "suggestion": "exclude", "reason": "E3", "note": "Remote workers"}
+{"record_id": "R13667", "suggestion": "exclude", "reason": "E1", "note": "Academic resilience and study resources; no personality measure"}
+{"record_id": "R13760", "suggestion": "exclude", "reason": "E1", "note": "Gamification in history education; no personality"}
+{"record_id": "R13873", "suggestion": "maybe", "reason": "", "note": "Forced remote learning; personality traits and attitudes toward remote learning"}
+{"record_id": "R13884", "suggestion": "maybe", "reason": "", "note": "Blended vs traditional writing; extroverted/introverted learners; measure unclear"}
+{"record_id": "R13890", "suggestion": "maybe", "reason": "", "note": "Blended learning speaking class; introvert/extrovert students; measure unclear"}
+{"record_id": "R14040", "suggestion": "exclude", "reason": "E2", "note": "Online shopping; not about learning"}
+{"record_id": "R14052", "suggestion": "exclude", "reason": "E2", "note": "Metaverse socializing; not about learning"}
+{"record_id": "R14082", "suggestion": "exclude", "reason": "E1", "note": "Locus of control only"}
+{"record_id": "R14089", "suggestion": "exclude", "reason": "E3", "note": "Employees' turnover intentions"}
+{"record_id": "R14090", "suggestion": "maybe", "reason": "", "note": "Online learning adoption; neuroticism as moderator; outcome eligibility unclear"}
+{"record_id": "R14099", "suggestion": "exclude", "reason": "E3", "note": "Employees' turnover intentions"}
+{"record_id": "R14135", "suggestion": "exclude", "reason": "E1", "note": "E-learning attitudes scale; no personality"}
+{"record_id": "R14194", "suggestion": "exclude", "reason": "E4", "note": "Internet addiction; outcome not eligible"}
+{"record_id": "R14205", "suggestion": "exclude", "reason": "E3", "note": "Employees in remote work"}
+{"record_id": "R14250", "suggestion": "exclude", "reason": "E1", "note": "Self-organisation in lifelong learning; no personality measure"}
+{"record_id": "R14255", "suggestion": "exclude", "reason": "E3", "note": "University teachers"}
+{"record_id": "R14292", "suggestion": "exclude", "reason": "E3", "note": "Managers; knowledge hiding"}
+{"record_id": "R14339", "suggestion": "exclude", "reason": "E2", "note": "Social media immersion; not about learning"}
+{"record_id": "R14369", "suggestion": "exclude", "reason": "E3", "note": "Gaming disorder patients"}
+{"record_id": "R14414", "suggestion": "exclude", "reason": "E4", "note": "Interest in stress app; no eligible outcome"}
+{"record_id": "R14431", "suggestion": "exclude", "reason": "E3", "note": "Unemployed adults"}
+{"record_id": "R14498", "suggestion": "exclude", "reason": "E4", "note": "Neuroticism and mental health; no eligible outcome"}
+{"record_id": "R14527", "suggestion": "exclude", "reason": "E1", "note": "Synchronous hybrid learning satisfaction; no personality measure"}
+{"record_id": "R14614", "suggestion": "exclude", "reason": "E1", "note": "Student leaders in online communities; no personality measure"}
+{"record_id": "R14631", "suggestion": "exclude", "reason": "E2", "note": "IPIP inventory implementation online; not about learning"}
+{"record_id": "R14639", "suggestion": "maybe", "reason": "", "note": "First-year university students; personality and GPA; setting unclear"}
+{"record_id": "R14642", "suggestion": "include", "reason": "", "note": "First-year students incl. off-campus; personality and academic success"}
+{"record_id": "R14643", "suggestion": "include", "reason": "", "note": "Distance and on-campus engineering students; personality and academic success"}
+{"record_id": "R14646", "suggestion": "maybe", "reason": "", "note": "Malaysian e-learners; Big Five and e-learning adoption"}
+{"record_id": "R14710", "suggestion": "exclude", "reason": "E5", "note": "Review of personality assessment trends"}
+{"record_id": "R14815", "suggestion": "exclude", "reason": "E3", "note": "Teacher's personality in online courses; not student traits"}
+{"record_id": "R14818", "suggestion": "exclude", "reason": "E2", "note": "MySpace use; not about learning"}
+{"record_id": "R14822", "suggestion": "maybe", "reason": "", "note": "Online CQA platform; socio-psychological traits and academic performance; measure unclear"}
+{"record_id": "R14824", "suggestion": "exclude", "reason": "E1", "note": "Lecturers' personality perceived by students; no student trait measure"}
+{"record_id": "R14831", "suggestion": "exclude", "reason": "E2", "note": "Online community contributions; not about learning"}
+{"record_id": "R14833", "suggestion": "exclude", "reason": "E3", "note": "Online health community patients"}
+{"record_id": "R14838", "suggestion": "exclude", "reason": "E1", "note": "Blended learning interaction and satisfaction; no personality"}
+{"record_id": "R08673", "suggestion": "exclude", "reason": "E1", "note": "SEM methods book"}
+{"record_id": "R08688", "suggestion": "exclude", "reason": "E1", "note": "Satisfaction and self-regulation in e-learning; no personality"}
+{"record_id": "R08689", "suggestion": "exclude", "reason": "E1", "note": "Case study of classroom community; no personality"}
+{"record_id": "R08693", "suggestion": "exclude", "reason": "E5", "note": "Review of conscientiousness development"}
+{"record_id": "R08696", "suggestion": "maybe", "reason": "", "note": "No abstract; students' personality traits and engagement; setting unclear"}
+{"record_id": "R08701", "suggestion": "exclude", "reason": "E5", "note": "Review of conscientiousness from economic perspective"}
+{"record_id": "R08712", "suggestion": "exclude", "reason": "E1", "note": "Statistics textbook"}
+{"record_id": "R08714", "suggestion": "exclude", "reason": "E1", "note": "Grit only"}
+{"record_id": "R08720", "suggestion": "exclude", "reason": "E1", "note": "Blended learning overview; no personality"}
+{"record_id": "R08727", "suggestion": "exclude", "reason": "E1", "note": "Education as complex system; no personality"}
+{"record_id": "R08728", "suggestion": "exclude", "reason": "E1", "note": "Self-efficacy and sense of community; no personality"}
+{"record_id": "R08729", "suggestion": "maybe", "reason": "", "note": "No abstract; self-regulated learning profiles and correlates for online students; correlates unclear"}
+{"record_id": "R08730", "suggestion": "exclude", "reason": "E1", "note": "Self-regulation strategies article; no personality"}
+{"record_id": "R08731", "suggestion": "exclude", "reason": "E1", "note": "TAM and SDT in language learning; no personality"}
+{"record_id": "R08734", "suggestion": "exclude", "reason": "E5", "note": "Book chapter on behavioral genetics"}
+{"record_id": "R08739", "suggestion": "exclude", "reason": "E1", "note": "Self-regulation in MOOC; no personality"}
+{"record_id": "R08740", "suggestion": "exclude", "reason": "E4", "note": "NEO-FFI and information competency; outcome not eligible"}
+{"record_id": "R08741", "suggestion": "exclude", "reason": "E1", "note": "Self-regulation strategies only; no personality measure"}
+{"record_id": "R08742", "suggestion": "exclude", "reason": "E1", "note": "Self-regulation and feedback preference; no personality"}
+{"record_id": "R08747", "suggestion": "exclude", "reason": "E1", "note": "Online learning for student-athletes; no personality"}
+{"record_id": "R08756", "suggestion": "exclude", "reason": "E1", "note": "COVID anxiety; no personality"}
+{"record_id": "R08758", "suggestion": "exclude", "reason": "E1", "note": "Pearson digital platforms; no personality"}
+{"record_id": "R08760", "suggestion": "exclude", "reason": "E1", "note": "Online learning challenges; no personality"}
+{"record_id": "R08762", "suggestion": "exclude", "reason": "E1", "note": "Online sense of community; no personality"}
+{"record_id": "R08763", "suggestion": "exclude", "reason": "E1", "note": "Workplace online learning; no personality"}
+{"record_id": "R08769", "suggestion": "exclude", "reason": "E5", "note": "Encyclopedia entry"}
+{"record_id": "R08774", "suggestion": "exclude", "reason": "E5", "note": "Systematic review"}
+{"record_id": "R08775", "suggestion": "exclude", "reason": "E1", "note": "Learning emotion and knowledge management; no personality"}
+{"record_id": "R08777", "suggestion": "exclude", "reason": "E1", "note": "Developmental regulation and motivation; no personality"}
+{"record_id": "R08779", "suggestion": "exclude", "reason": "E5", "note": "Focus group study; qualitative"}
+{"record_id": "R08780", "suggestion": "exclude", "reason": "E1", "note": "Attendance mode and achievement; no personality"}
+{"record_id": "R08781", "suggestion": "exclude", "reason": "E1", "note": "Online pathology teaching; no personality"}
+{"record_id": "R08782", "suggestion": "exclude", "reason": "E3", "note": "Academic librarians"}
+{"record_id": "R08790", "suggestion": "exclude", "reason": "E5", "note": "Meta-analysis of interaction treatments"}
+{"record_id": "R08792", "suggestion": "exclude", "reason": "E1", "note": "Reliability estimation methods"}
+{"record_id": "R08793", "suggestion": "exclude", "reason": "E1", "note": "Self-efficacy and interaction predicting satisfaction; no personality"}
+{"record_id": "R08796", "suggestion": "maybe", "reason": "", "note": "Web-based course satisfaction controlling for student characteristics; characteristics unclear"}
+{"record_id": "R08797", "suggestion": "exclude", "reason": "E1", "note": "RMSEA methods comment"}
+{"record_id": "R08800", "suggestion": "exclude", "reason": "E1", "note": "Interaction and satisfaction; no personality"}
+{"record_id": "R08801", "suggestion": "exclude", "reason": "E5", "note": "Book on distance education theory"}
+{"record_id": "R08803", "suggestion": "exclude", "reason": "E1", "note": "Online learning satisfaction and achievement; no personality"}
+{"record_id": "R08805", "suggestion": "exclude", "reason": "E5", "note": "Focus groups with online learners; qualitative"}
+{"record_id": "R08806", "suggestion": "exclude", "reason": "E1", "note": "Locus of learning and affective strategies; no Big Five"}

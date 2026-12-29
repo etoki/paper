@@ -98,6 +98,10 @@ def main():
     ap.add_argument("--rescreen", action="store_true",
                     help="only the records whose abstract was recovered later "
                          "by fetch_abstracts.py, for a second pass")
+    ap.add_argument("--round", type=int,
+                    help="only the records found by citation-searching round N "
+                         "(run_citations_round2.py); batches are named "
+                         "batch_rN_NNN.jsonl so earlier batches keep their names")
     args = ap.parse_args()
     with (SR / "records_dedup.csv").open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
@@ -129,10 +133,14 @@ def main():
         print(f"rescreen: {len(recs)} records with a recovered abstract")
         return
 
+    prefix = "batch_"
+    if args.round:
+        rows = [r for r in rows if r["sources"] == f"citations_round{args.round}"]
+        prefix = f"batch_r{args.round}_"
     ordered = sorted(rows, key=lambda r: (tier(r), r["record_id"]))
     n = 0
     for i in range(0, len(ordered), BATCH_SIZE):
-        write_jsonl(OUT / f"batch_{i // BATCH_SIZE + 1:03d}.jsonl", ordered[i:i + BATCH_SIZE])
+        write_jsonl(OUT / f"{prefix}{i // BATCH_SIZE + 1:03d}.jsonl", ordered[i:i + BATCH_SIZE])
         n += 1
     counts = [sum(tier(r) == t for r in rows) for t in range(3)]
     print(f"{len(rows)} records in {n} batches of up to {BATCH_SIZE}; "

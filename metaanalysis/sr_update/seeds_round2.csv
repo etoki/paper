@@ -1,0 +1,136 @@
+seed_id,role,doi,openalex_id,label,note
+R00019,included_round2,10.1007/s11218-022-09739-x,,Eckley 2023,pool=yes
+R00024,included_round2,10.3389/fpsyg.2022.875929,,Torrado 2022,pool=no
+R00034,included_round2,10.5944/openpraxis.10.3.870,,Siddiquei 2018,pool=yes
+R00038,included_round2,10.1007/s10639-023-12222-5,,Wu 2024,pool=no
+R00042,included_round2,10.70725/903808ejoont,,Code 2021,pool=yes
+R00049,included_round2,10.1016/j.system.2012.10.013,,Arispe 2012,pool=yes
+R00052,included_round2,10.53841/bpsptr.2018.24.2.24,,Dry 2018,pool=yes
+R00077,included_round2,10.12794/metadc955013,,Sheffield 2016,pool=no
+R00487,included_round2,10.3102/1586892,,Liu 2020,pool=yes
+R00530,included_round2,10.4018/ijopcd.2018040102,,Le 2018,pool=yes
+R00637,included_round2,10.1007/s10758-023-09694-2,,Alves 2024,pool=no
+R00663,included_round2,10.4108/eai.26-5-2023.2337234,,Zhou 2023,pool=yes
+R01125,included_round2,10.23923/j.rips.2024.02.075,,Gonzalez-Brignardello 2024,pool=yes
+R01144,included_round2,10.1016/j.lindif.2015.01.018,,Vasileva-Stojanovska 2015,pool=yes
+R01261,included_round2,10.55927/eajmr.v4i6.203,,Feng 2025,pool=no
+R01274,included_round2,10.7939/r3-shf6-nq23,,Marin 2021,pool=yes
+R01284,included_round2,10.1063/5.0115807,,Syed Abdul Mutalib 2023,pool=yes
+R02051,included_round2,10.1016/j.lindif.2021.101994,,Theobald 2021,pool=yes
+R02288,included_round2,10.17485/ijst/2015/v8is1/60760,,Kim 2015,pool=yes
+R03790,included_round2,10.5121/ijite.2023.12402,,Ayalon 2023,pool=yes
+R05720,included_round2,10.1007/s12144-022-02702-1,,Yildiz Durak 2022,pool=yes
+R05735,included_round2,10.1080/09523987.2024.2441140,,Gazit 2025,pool=no
+R05858,included_round2,10.1016/j.ijer.2025.102611,,Brunton 2025,pool=no
+R05906,included_round2,10.1080/10494820.2024.2354418,,Yang 2025,pool=no
+R05909,included_round2,10.1080/87567555.2022.2156450,,Tovmasyan 2023,pool=no
+R06021,included_round2,10.23919/picmet.2019.8893652,,Downs 2019,pool=no
+R06115,included_round2,10.16920/jeet/2021/v34i0/157180,,Kukreja 2021,pool=no
+R06125,included_round2,10.14742/ajet.6073,,Shonfeld 2021,pool=no
+R06157,included_round2,10.32015/jibm/2019-11-3-5,,Divjak 2019,pool=no
+R06158,included_round2,10.14742/apubs.2022.28,,Xu 2022,pool=no
+R06217,included_round2,10.1111/j.1540-4609.2005.00067.x,,Schniederjans 2005,pool=yes
+R06233,included_round2,10.1016/j.chbr.2023.100326,,Li 2023,pool=yes
+R06257,included_round2,10.1080/10963758.2022.2109479,,Tavitiyaman 2022,pool=yes
+R06275,included_round2,10.1080/10528008.2021.2023577,,Park 2022,pool=yes
+R06745,included_round2,10.1037/stl0000198,,Besser 2020,pool=yes
+R06854,included_round2,10.1016/j.jhlste.2021.100304,,Tavitiyaman 2021,pool=yes
+R06897,included_round2,10.17718/tojde.906866,,Kartal 2021,pool=yes
+R07081,included_round2,10.1109/iv.2019.00057,,Nakayama 2019,pool=yes
+R07161,included_round2,10.1186/s12909-024-06479-8,,Rho 2025,pool=no
+R07273,included_round2,10.3389/fpsyg.2026.1876039,,Zhao 2026,pool=yes
+R07555,included_round2,10.31849/reila.v3i3.8288,,Bourrouk 2021,pool=yes
+R08227,included_round2,10.1145/2930238.2930240,,Chen 2016,pool=yes
+R08500,included_round2,10.3389/fpsyg.2022.1033524,,Loock 2022,pool=no
+R08569,included_round2,10.1016/j.sbspro.2013.06.519,,Tabe Bordbar 2013,pool=yes
+R08583,included_round2,10.1016/j.heliyon.2023.e22113,,Dirzyte 2023,pool=yes
+R08635,included_round2,10.2147/amep.s314644,,Abouzeid 2021,pool=yes
+R00001,included_round2,10.12688/f1000research.183549.2,,Lai 2026,pool=no
+R00017,included_round2,10.1007/s11042-023-14908-x,,Idrizi 2023,pool=no
+R00039,included_round2,10.1080/08923647.2019.1705116,,Chesser 2020,pool=no
+R00048,included_round2,10.19173/irrodl.v22i2.5243,,Idrizi 2021,pool=no
+R00055,included_round2,10.1007/s12528-012-9059-x,,Varela 2012,pool=no
+R00056,included_round2,10.32674/n2zbza81,,Li 2026,pool=no
+R00066,included_round2,10.1080/08923647.2019.1660123,,Fritz 2019,pool=no
+R00080,included_round2,10.1007/s10639-020-10424-9,,Jost 2021,pool=no
+R00126,included_round2,10.1080/08923647.2019.1555301,,Baker 2019,pool=no
+R00149,included_round2,10.1007/s10758-023-09714-1,,Schwerter 2024,pool=no
+R00157,included_round2,10.1016/j.compedu.2007.04.003,,Solimeno 2008,pool=no
+R00332,included_round2,10.1016/j.lindif.2018.06.003,,Torres 2018,pool=no
+R00501,included_round2,10.82465/1109,,Johansen 2021,pool=no
+R00513,included_round2,10.1007/978-3-319-98572-5_38,,Rahmani Hanzaki 2018,pool=no
+R00579,included_round2,10.15826/b978-5-7996-3073-7.9,,Klimenskikh 2020,pool=no
+R00594,included_round2,10.30587/jetlal.v9i1.9030,,Fitriana 2025,pool=no
+R00781,included_round2,10.55214/26410230.v5i1.418,,Bayyurt 2023,pool=no
+R00975,included_round2,10.1007/978-3-319-45153-4_32,,Konert 2016,pool=no
+R01078,included_round2,10.1016/j.sbspro.2016.07.057,,Kucukozer-Cavdar 2016,pool=no
+R01302,included_round2,10.1007/s10489-024-05483-1,,Rico-Juan 2024,pool=no
+R01316,included_round2,10.25046/aj050234,,Kang 2020,pool=no
+R01472,included_round2,10.1016/j.lindif.2018.05.019,,Theobald 2018,pool=no
+R01489,included_round2,10.34190/ecel.22.1.1777,,Nakayama 2023,pool=no
+R02253,included_round2,10.1145/3375462.3375534,,Matcha 2020,pool=no
+R02504,included_round2,10.7488/era/611,,Matcha 2020,pool=no
+R03625,included_round2,10.1111/j.1365-2729.2006.00192.x,,Bassili 2006,pool=no
+R05997,included_round2,10.54581/njic3828,,Baker 2023,pool=no
+R06039,included_round2,10.1007/s44217-024-00219-2,,Zheng 2024,pool=no
+R06063,included_round2,10.1016/j.lindif.2005.07.003,,Caspi 2006,pool=no
+R06070,included_round2,10.1016/j.sbspro.2013.10.442,,Shih 2013,pool=no
+R06132,included_round2,10.1080/1528008x.2021.2024779,,Guan 2022,pool=no
+R06143,included_round2,10.1057/s41599-024-03172-5,,Thongthip 2024,pool=no
+R06152,included_round2,10.36315/2023v2end103,,Baruth 2023,pool=no
+R06218,included_round2,10.1145/971617.971622,,Kim 2004,pool=no
+R06409,included_round2,10.1016/j.chb.2015.04.043,,Ghorbani 2015,pool=no
+R06430,included_round2,10.1080/14703297.2017.1286998,,Kim 2017,pool=no
+R06438,included_round2,10.1080/01587919.2019.1632170,,Wu 2019,pool=no
+R06466,included_round2,10.4018/ijopcd.402197,,Mitra 2026,pool=no
+R06507,included_round2,10.18178/ijiet.2020.10.10.1452,,Zhang 2020,pool=no
+R06806,included_round2,10.1186/s12909-026-09570-4,,Alshareef 2026,pool=no
+R07040,included_round2,10.1109/trustcom.2012.102,,Nakayama 2012,pool=no
+R07063,included_round2,10.1186/s41239-017-0048-z,,Nakayama 2017,pool=no
+R07171,included_round2,10.3390/educsci13111125,,Myers 2023,pool=no
+R07185,included_round2,10.3946/kjme.2024.311,,Hwang 2024,pool=no
+R07550,included_round2,10.1109/icalt64023.2025.00008,,Peng 2025,pool=no
+R07599,included_round2,10.33915/etd.12016,,Alderson 2023,pool=no
+R07711,included_round2,10.2190/dxju-7hgj-1rvp-q5f2,,Maki 2003,pool=no
+R07992,included_round2,10.1080/10494820.2023.2197960,,Chen 2024,pool=no
+R08228,included_round2,10.1186/s40359-023-01366-1,,Sun 2023,pool=no
+R08234,included_round2,10.18260/1-2--38372,,Agarwal 2021,pool=no
+R08237,included_round2,10.1007/s10639-021-10456-9,,Ariya 2021,pool=no
+R08248,included_round2,10.1177/15210251231155488,,Kebritchi 2023,pool=no
+R08249,included_round2,10.48084/etasr.17778,,Dai 2026,pool=no
+R00713,included_round2,10.21070/jees.v9i1.1789,,Husain 2024,pool=no
+R00852,included_round2,10.1080/23311908.2025.2520665,,Daud 2025,pool=yes
+R03043,included_round2,10.15294/eej.v12i3.57801,,Maghdalena 2022,pool=no
+R05757,included_round2,10.1002/berj.4118,,Liang 2025,pool=no
+R05936,included_round2,10.1108/itse-06-2016-0017,,Watjatrakul 2016,pool=no
+R06004,included_round2,10.22363/2313-1683-2024-21-4-1036-1063,,Novikova 2024,pool=no
+R06412,included_round2,10.19173/irrodl.v15i6.1928,,Randler 2014,pool=no
+R06865,included_round2,10.17759/pse.2024290404,,Kashirsky 2024,pool=no
+R06871,included_round2,10.22363/2313-1683-2022-19-4-689-716,,Novikova 2022,pool=no
+R06979,included_round2,10.3390/su15075867,,Peng 2023,pool=no
+R07432,included_round2,10.1186/s40359-025-02451-3,,Emara 2025,pool=no
+R07993,included_round2,10.1155/2022/9719729,,Rivers 2022,pool=no
+R08600,included_round2,10.3390/ijerph20075255,,Alesi 2023,pool=no
+R00065,included_round2,,W2584942346|W7145298424,Nakayama 2007,no DOI; found in OpenAlex by exact title on 2026-11-02
+R00105,included_round2,,W2747342395,Logan 2017,no DOI; found in OpenAlex by exact title on 2026-11-02
+R00665,included_round2,,W1516282893,Burton 2006,no DOI; found in OpenAlex by exact title on 2026-11-02
+R01721,included_round2,,W7143584162,Ogidan 2012,no DOI; found in OpenAlex by exact title on 2026-11-02
+R05874,included_round2,,W3156055086,Shiell 2021,no DOI; found in OpenAlex by exact title on 2026-11-02
+R06267,included_round2,,W2109250672,Mittelmeier 2015,no DOI; found in OpenAlex by exact title on 2026-11-02
+R08191,included_round2,,W2119301450,Petska 2006,no DOI; found in OpenAlex by exact title on 2026-11-02
+R08573,included_round2,,,Myronidou 2023,no DOI; not found in OpenAlex by title; search by hand
+R08643,included_round2,,W3186705509,Maltsev 2021,no DOI; found in OpenAlex by exact title on 2026-11-02
+R00041,included_round2,,W2265748641,Mosalanejad 2010,no DOI; found in OpenAlex by exact title on 2026-11-02
+R00051,included_round2,,W3025589953,Walsh 2020,no DOI; found in OpenAlex by exact title on 2026-11-02
+R00090,included_round2,,W2115877837,Chen 2004,no DOI; found in OpenAlex by exact title on 2026-11-02
+R00101,included_round2,,W46042488,Mosser 2010,no DOI; found in OpenAlex by exact title on 2026-11-02
+R00516,included_round2,,W2921730592,Cung 2018,no DOI; found in OpenAlex by exact title on 2026-11-02
+R01189,included_round2,,W48652021,Burton 2008,no DOI; found in OpenAlex by exact title on 2026-11-02
+R01287,included_round2,,W1519868214,Burton 2009,no DOI; found in OpenAlex by exact title on 2026-11-02
+R02217,included_round2,,W3122204390,Pogorskiy 2020,no DOI; found in OpenAlex by exact title on 2026-11-02
+R02248,included_round2,,W2785734751|W7144853244,Nakayama 2017,no DOI; found in OpenAlex by exact title on 2026-11-02
+R02906,included_round2,,W848898635,Schrader 2015,no DOI; found in OpenAlex by exact title on 2026-11-02
+R03436,included_round2,,W26495088,Paquin 2012,no DOI; found in OpenAlex by exact title on 2026-11-02
+R06279,included_round2,,W2120169678,Murphy 2015,no DOI; found in OpenAlex by exact title on 2026-11-02
+R06443,included_round2,,W2560223249,Perera 2016,no DOI; found in OpenAlex by exact title on 2026-11-02
+R08568,included_round2,,W2900088649,Bhagat 2019,no DOI; found in OpenAlex by exact title on 2026-11-02

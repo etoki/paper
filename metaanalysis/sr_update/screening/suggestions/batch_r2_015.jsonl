@@ -1,0 +1,200 @@
+{"record_id": "R13994", "suggestion": "exclude", "reason": "E1", "note": "Conceptual paper on student modeling; no personality measure"}
+{"record_id": "R13995", "suggestion": "exclude", "reason": "E1", "note": "Intercultural competence in online exchange; no personality measure"}
+{"record_id": "R13998", "suggestion": "maybe", "reason": "", "note": "No abstract; motivation and personality in language aptitude; setting and outcome unclear"}
+{"record_id": "R14001", "suggestion": "exclude", "reason": "E1", "note": "Conceptual article on digital education; no personality measure"}
+{"record_id": "R14002", "suggestion": "exclude", "reason": "E1", "note": "Intrinsic motivation and satisfaction online; no personality measure"}
+{"record_id": "R14003", "suggestion": "exclude", "reason": "E5", "note": "Systematic literature review"}
+{"record_id": "R14004", "suggestion": "exclude", "reason": "E1", "note": "Descriptive article on adaptive learning platforms; no personality"}
+{"record_id": "R14005", "suggestion": "exclude", "reason": "E1", "note": "Conceptual Community of Inquiry article; no personality"}
+{"record_id": "R14006", "suggestion": "exclude", "reason": "E1", "note": "Conceptual framework on engagement and nudging; no personality"}
+{"record_id": "R14008", "suggestion": "exclude", "reason": "E1", "note": "Adaptability only (single construct); no Big Five measure"}
+{"record_id": "R14011", "suggestion": "exclude", "reason": "E1", "note": "Distance learning and performance; no personality measure (retracted)"}
+{"record_id": "R14013", "suggestion": "exclude", "reason": "E4", "note": "Neuroticism and psychological distress in nursing students; no learning outcome"}
+{"record_id": "R14014", "suggestion": "exclude", "reason": "E3", "note": "Jobseekers, not students"}
+{"record_id": "R14015", "suggestion": "maybe", "reason": "", "note": "No abstract; online learner readiness and engagement; personality not ruled out"}
+{"record_id": "R14016", "suggestion": "exclude", "reason": "E3", "note": "Hospitality service employees' conscientiousness"}
+{"record_id": "R14017", "suggestion": "exclude", "reason": "E1", "note": "LSTM model of online learner behaviour; no personality"}
+{"record_id": "R14018", "suggestion": "exclude", "reason": "E1", "note": "Course recommendation by emotional factors; no personality"}
+{"record_id": "R14020", "suggestion": "exclude", "reason": "E1", "note": "Extraversion with Hippocratic temperament typology; not a Big Five inventory; motivation outcome"}
+{"record_id": "R14021", "suggestion": "include", "reason": "", "note": "University students during COVID-19; agreeableness and openness; academic performance"}
+{"record_id": "R14023", "suggestion": "maybe", "reason": "", "note": "EFL students; Big Five; self-assessed proficiency only as predictor; setting not stated"}
+{"record_id": "R14029", "suggestion": "exclude", "reason": "E3", "note": "Bank employees' citizenship behaviour"}
+{"record_id": "R14042", "suggestion": "exclude", "reason": "E3", "note": "Full-time employees' e-learning; no personality"}
+{"record_id": "R14043", "suggestion": "exclude", "reason": "E3", "note": "US adults' social media use"}
+{"record_id": "R14044", "suggestion": "exclude", "reason": "E2", "note": "Online auction adoption; not about learning"}
+{"record_id": "R14046", "suggestion": "exclude", "reason": "E2", "note": "Big Five and internet usage categories; not about learning"}
+{"record_id": "R14047", "suggestion": "exclude", "reason": "E5", "note": "Theoretical model of immersive learning"}
+{"record_id": "R14048", "suggestion": "exclude", "reason": "E2", "note": "Solar PV adoption; not about learning"}
+{"record_id": "R14050", "suggestion": "exclude", "reason": "E2", "note": "Tourists' generative AI adoption; not about learning"}
+{"record_id": "R14053", "suggestion": "exclude", "reason": "E5", "note": "Qualitative case study of distance learning constraints"}
+{"record_id": "R14054", "suggestion": "exclude", "reason": "E1", "note": "MOOC continuance and quality elements; no personality"}
+{"record_id": "R14055", "suggestion": "exclude", "reason": "E2", "note": "Green banking adoption; not about learning"}
+{"record_id": "R14056", "suggestion": "exclude", "reason": "E1", "note": "Service quality and blended learning satisfaction; no personality"}
+{"record_id": "R14057", "suggestion": "exclude", "reason": "E2", "note": "Health food brand loyalty; not about learning"}
+{"record_id": "R14058", "suggestion": "exclude", "reason": "E2", "note": "Destination brand attachment; not about learning"}
+{"record_id": "R14059", "suggestion": "exclude", "reason": "E1", "note": "Technology integration during COVID-19; no personality"}
+{"record_id": "R14062", "suggestion": "exclude", "reason": "E2", "note": "Corporate green CSR; not about learning"}
+{"record_id": "R14063", "suggestion": "exclude", "reason": "E4", "note": "No abstract; neuroticism, openness and FoMO; no learning outcome"}
+{"record_id": "R14064", "suggestion": "exclude", "reason": "E2", "note": "FinTech adoption among women; not about learning"}
+{"record_id": "R14067", "suggestion": "exclude", "reason": "E1", "note": "Digital literacy during COVID-19; no personality"}
+{"record_id": "R14069", "suggestion": "exclude", "reason": "E2", "note": "Metaverse marketplace consumers; not about learning"}
+{"record_id": "R14070", "suggestion": "exclude", "reason": "E1", "note": "MOOC satisfaction with TTF and SDT; no personality"}
+{"record_id": "R14071", "suggestion": "exclude", "reason": "E1", "note": "School educational innovation practices; no personality"}
+{"record_id": "R14074", "suggestion": "exclude", "reason": "E1", "note": "QR code and video learning; no personality"}
+{"record_id": "R14076", "suggestion": "exclude", "reason": "E1", "note": "Perceived value and online engagement; no personality"}
+{"record_id": "R14077", "suggestion": "exclude", "reason": "E2", "note": "Open government data adoption; not about learning"}
+{"record_id": "R14078", "suggestion": "exclude", "reason": "E2", "note": "Happiness during the pandemic; not about learning"}
+{"record_id": "R14079", "suggestion": "exclude", "reason": "E1", "note": "Service quality and WOM in blended learning; no personality"}
+{"record_id": "R14081", "suggestion": "exclude", "reason": "E5", "note": "Narrative review"}
+{"record_id": "R14083", "suggestion": "exclude", "reason": "E6", "note": "Abstract in Indonesian only"}
+{"record_id": "R14086", "suggestion": "maybe", "reason": "", "note": "Online learning during COVID-19; unspecified individual factor predicts knowledge acquisition and effectiveness"}
+{"record_id": "R14087", "suggestion": "exclude", "reason": "E6", "note": "Title and abstract in Indonesian"}
+{"record_id": "R14088", "suggestion": "exclude", "reason": "E1", "note": "Explorative study of teachers' roles in distance learning; no personality"}
+{"record_id": "R14091", "suggestion": "exclude", "reason": "E6", "note": "Title and abstract in Indonesian"}
+{"record_id": "R14092", "suggestion": "exclude", "reason": "E5", "note": "Descriptive qualitative study of perceptions and motivation"}
+{"record_id": "R14093", "suggestion": "exclude", "reason": "E3", "note": "Lecturers' emotional intelligence and Big Five"}
+{"record_id": "R14094", "suggestion": "exclude", "reason": "E1", "note": "Perceived value of online lectures; no personality"}
+{"record_id": "R14095", "suggestion": "exclude", "reason": "E6", "note": "Title and abstract in Indonesian"}
+{"record_id": "R14096", "suggestion": "exclude", "reason": "E6", "note": "Title and abstract in Indonesian; qualitative case study"}
+{"record_id": "R14097", "suggestion": "exclude", "reason": "E1", "note": "Descriptive impact of COVID-19 on online learning; no personality"}
+{"record_id": "R14098", "suggestion": "exclude", "reason": "E5", "note": "Library research chapter"}
+{"record_id": "R14100", "suggestion": "exclude", "reason": "E6", "note": "Title and abstract in Indonesian"}
+{"record_id": "R14103", "suggestion": "exclude", "reason": "E2", "note": "AR app development for a theme park; not about learning"}
+{"record_id": "R14105", "suggestion": "exclude", "reason": "E3", "note": "Employees' virtual training"}
+{"record_id": "R14106", "suggestion": "exclude", "reason": "E2", "note": "No abstract; open data policy with personality model; not about learning"}
+{"record_id": "R14107", "suggestion": "exclude", "reason": "E3", "note": "Chinese adults' eHealth literacy"}
+{"record_id": "R14108", "suggestion": "exclude", "reason": "E1", "note": "Psychological distance from AI and satisfaction; no personality"}
+{"record_id": "R14109", "suggestion": "exclude", "reason": "E3", "note": "Immigrants' social integration"}
+{"record_id": "R14112", "suggestion": "exclude", "reason": "E2", "note": "Media and technology usage scale; not about learning"}
+{"record_id": "R14114", "suggestion": "exclude", "reason": "E5", "note": "Methods tutorial on reliability"}
+{"record_id": "R14116", "suggestion": "exclude", "reason": "E1", "note": "Technology acceptance of distance learning; no personality"}
+{"record_id": "R14119", "suggestion": "exclude", "reason": "E1", "note": "Online learning readiness and gaming attitudes; no personality"}
+{"record_id": "R14120", "suggestion": "exclude", "reason": "E3", "note": "Higher education teachers' ICT attitudes"}
+{"record_id": "R14122", "suggestion": "exclude", "reason": "E5", "note": "Bibliometric analysis"}
+{"record_id": "R14123", "suggestion": "exclude", "reason": "E1", "note": "Remote learning attitude scale validation; no personality"}
+{"record_id": "R14124", "suggestion": "exclude", "reason": "E1", "note": "Teacher influence on motivation in mobile learning; no personality"}
+{"record_id": "R14125", "suggestion": "exclude", "reason": "E5", "note": "Bibliometric analysis"}
+{"record_id": "R14127", "suggestion": "exclude", "reason": "E1", "note": "Teacher support, burnout, self-efficacy and engagement; no personality"}
+{"record_id": "R14128", "suggestion": "exclude", "reason": "E1", "note": "Attitudes towards e-learning; no personality"}
+{"record_id": "R14130", "suggestion": "exclude", "reason": "E1", "note": "Attitudes towards technology in distance students; no personality"}
+{"record_id": "R14132", "suggestion": "exclude", "reason": "E1", "note": "Shift to distance learning in Russia; no personality"}
+{"record_id": "R14134", "suggestion": "exclude", "reason": "E1", "note": "Digital competence index validation; no personality"}
+{"record_id": "R14139", "suggestion": "exclude", "reason": "E1", "note": "Russian students' views on distance learning; no personality"}
+{"record_id": "R14140", "suggestion": "exclude", "reason": "E1", "note": "ICT attitudes scale validation; no personality"}
+{"record_id": "R14145", "suggestion": "exclude", "reason": "E5", "note": "Review of circadian typology"}
+{"record_id": "R14147", "suggestion": "exclude", "reason": "E5", "note": "Literature review of virtual schools"}
+{"record_id": "R14148", "suggestion": "exclude", "reason": "E5", "note": "Qualitative case study of a small online course"}
+{"record_id": "R14149", "suggestion": "exclude", "reason": "E5", "note": "Literature review of K-12 distance education"}
+{"record_id": "R14152", "suggestion": "exclude", "reason": "E1", "note": "Learners' experiences starting an online course; no personality"}
+{"record_id": "R14153", "suggestion": "exclude", "reason": "E5", "note": "Review of distance education research"}
+{"record_id": "R14156", "suggestion": "exclude", "reason": "E5", "note": "Delphi study of research areas"}
+{"record_id": "R14158", "suggestion": "exclude", "reason": "E1", "note": "Resiliency and persistence in distance education; no Big Five"}
+{"record_id": "R14159", "suggestion": "exclude", "reason": "E5", "note": "Meta-analysis"}
+{"record_id": "R14161", "suggestion": "exclude", "reason": "E1", "note": "Morningness scale validation; no Big Five"}
+{"record_id": "R14162", "suggestion": "exclude", "reason": "E1", "note": "Motives for choosing online courses; no personality"}
+{"record_id": "R14163", "suggestion": "exclude", "reason": "E5", "note": "Commentary on distance education in high schools"}
+{"record_id": "R14164", "suggestion": "exclude", "reason": "E5", "note": "Methodological critique of distance education research"}
+{"record_id": "R14165", "suggestion": "maybe", "reason": "", "note": "No abstract; anxiety in distance language learning; trait measures and outcome unclear"}
+{"record_id": "R14169", "suggestion": "maybe", "reason": "", "note": "No abstract; achievement in virtual schooling; predictors unclear"}
+{"record_id": "R14172", "suggestion": "exclude", "reason": "E1", "note": "Retention and achievement campus vs web AP courses; no personality"}
+{"record_id": "R14174", "suggestion": "exclude", "reason": "E3", "note": "Infants and pre-school children's sleep"}
+{"record_id": "R14176", "suggestion": "exclude", "reason": "E1", "note": "Chronobiology and choice of online learning; no Big Five"}
+{"record_id": "R14177", "suggestion": "maybe", "reason": "", "note": "No abstract; students' anxiety in distance education; measures and outcome unclear"}
+{"record_id": "R14178", "suggestion": "maybe", "reason": "", "note": "No abstract; practitioner piece on virtual high school; nothing clearly fails"}
+{"record_id": "R14179", "suggestion": "exclude", "reason": "E1", "note": "Readiness, willingness and anxiety for distance learning; no personality"}
+{"record_id": "R14181", "suggestion": "exclude", "reason": "E1", "note": "Descriptive profile of distance learners; no personality"}
+{"record_id": "R14182", "suggestion": "maybe", "reason": "", "note": "No abstract; high school students' perceptions of distance learning"}
+{"record_id": "R14183", "suggestion": "exclude", "reason": "E3", "note": "Survey of school district administrators"}
+{"record_id": "R14184", "suggestion": "exclude", "reason": "E1", "note": "Perceptions of variables affecting online performance; no personality"}
+{"record_id": "R14185", "suggestion": "exclude", "reason": "E3", "note": "Institutional report tracking online education"}
+{"record_id": "R14186", "suggestion": "exclude", "reason": "E5", "note": "Meta-analysis"}
+{"record_id": "R14187", "suggestion": "exclude", "reason": "E5", "note": "Literature review"}
+{"record_id": "R14188", "suggestion": "exclude", "reason": "E5", "note": "Overview chapter"}
+{"record_id": "R14189", "suggestion": "exclude", "reason": "E5", "note": "Overview chapter"}
+{"record_id": "R14190", "suggestion": "exclude", "reason": "E1", "note": "Distance learner demographics and learning styles; no Big Five"}
+{"record_id": "R14191", "suggestion": "exclude", "reason": "E1", "note": "Professional experience and online participation; no personality"}
+{"record_id": "R14192", "suggestion": "exclude", "reason": "E5", "note": "Descriptive national report presentation"}
+{"record_id": "R14193", "suggestion": "exclude", "reason": "E1", "note": "Transactional distance in mobile blended learning; no personality"}
+{"record_id": "R14195", "suggestion": "exclude", "reason": "E4", "note": "Personality, game addiction and sleep; no learning outcome"}
+{"record_id": "R14196", "suggestion": "exclude", "reason": "E4", "note": "Personality and Facebook addiction; no learning outcome"}
+{"record_id": "R14198", "suggestion": "exclude", "reason": "E1", "note": "Anxiety scale development; no Big Five"}
+{"record_id": "R14199", "suggestion": "exclude", "reason": "E1", "note": "Chronotype and online learning barriers; no Big Five"}
+{"record_id": "R14202", "suggestion": "exclude", "reason": "E2", "note": "Personality and stress responses in a lab task; not about learning"}
+{"record_id": "R14203", "suggestion": "exclude", "reason": "E4", "note": "No abstract; agreeableness, conscientiousness and effortful control; no learning outcome"}
+{"record_id": "R14204", "suggestion": "exclude", "reason": "E1", "note": "Pain points of pandemic higher education; no personality"}
+{"record_id": "R14207", "suggestion": "exclude", "reason": "E5", "note": "Discussion article on distance learning"}
+{"record_id": "R14210", "suggestion": "maybe", "reason": "", "note": "No abstract; medical students' experience of distance education"}
+{"record_id": "R14212", "suggestion": "exclude", "reason": "E3", "note": "University teachers' evaluations"}
+{"record_id": "R14213", "suggestion": "exclude", "reason": "E1", "note": "Learning format preferences with intelligence and COVID fear; no Big Five"}
+{"record_id": "R14214", "suggestion": "exclude", "reason": "E1", "note": "Dental students' distance learning experience; no personality"}
+{"record_id": "R14215", "suggestion": "exclude", "reason": "E1", "note": "Student involvement in distance education; no personality"}
+{"record_id": "R14220", "suggestion": "exclude", "reason": "E5", "note": "Theoretical book chapter"}
+{"record_id": "R14225", "suggestion": "exclude", "reason": "E1", "note": "COVID-19 impact on students' lives; no personality"}
+{"record_id": "R14226", "suggestion": "exclude", "reason": "E1", "note": "Identity style; no Big Five measure"}
+{"record_id": "R14229", "suggestion": "exclude", "reason": "E1", "note": "Attitudes towards online education; no personality"}
+{"record_id": "R14231", "suggestion": "exclude", "reason": "E1", "note": "Perceptions of online classes; no personality"}
+{"record_id": "R14232", "suggestion": "exclude", "reason": "E1", "note": "Emergency distance education experience; no personality"}
+{"record_id": "R14233", "suggestion": "exclude", "reason": "E1", "note": "Distance learning perceptions; no personality"}
+{"record_id": "R14234", "suggestion": "exclude", "reason": "E1", "note": "Attitudes to online learning by demographics; no personality"}
+{"record_id": "R14235", "suggestion": "exclude", "reason": "E1", "note": "E-learning competencies; no personality"}
+{"record_id": "R14236", "suggestion": "exclude", "reason": "E1", "note": "Students' assessments of distance learning; no personality"}
+{"record_id": "R14237", "suggestion": "exclude", "reason": "E5", "note": "Bibliometric analysis"}
+{"record_id": "R14239", "suggestion": "exclude", "reason": "E5", "note": "Discussion article on digital technology risks"}
+{"record_id": "R14240", "suggestion": "maybe", "reason": "", "note": "No abstract; online chemical engineering education lessons; nothing clearly fails"}
+{"record_id": "R14243", "suggestion": "exclude", "reason": "E6", "note": "Title and abstract in Russian; Big Five scale validation in adults"}
+{"record_id": "R14244", "suggestion": "exclude", "reason": "E1", "note": "Emergency remote interpreting training survey; no personality"}
+{"record_id": "R14246", "suggestion": "maybe", "reason": "", "note": "Russian students; personality traits and attitude to digital educational technologies; outcome eligibility unclear"}
+{"record_id": "R14249", "suggestion": "exclude", "reason": "E1", "note": "Motivation during COVID-19 isolation; no personality"}
+{"record_id": "R14253", "suggestion": "exclude", "reason": "E5", "note": "Discussion of transition to u-learning"}
+{"record_id": "R14254", "suggestion": "exclude", "reason": "E1", "note": "Adaptive readiness and academic adaptation; no Big Five"}
+{"record_id": "R14256", "suggestion": "exclude", "reason": "E1", "note": "Academic motivation online vs offline; no personality"}
+{"record_id": "R14257", "suggestion": "exclude", "reason": "E6", "note": "Abstract in Russian; perseverance only"}
+{"record_id": "R14258", "suggestion": "exclude", "reason": "E1", "note": "Acceptance of distance learning; no personality"}
+{"record_id": "R14260", "suggestion": "exclude", "reason": "E5", "note": "Systematic review"}
+{"record_id": "R14262", "suggestion": "exclude", "reason": "E1", "note": "E-learning challenges; no personality"}
+{"record_id": "R14263", "suggestion": "exclude", "reason": "E1", "note": "E-learning advantages and disadvantages; no personality"}
+{"record_id": "R14264", "suggestion": "exclude", "reason": "E1", "note": "TAM and IDT intention to use e-learning; no personality"}
+{"record_id": "R14265", "suggestion": "exclude", "reason": "E1", "note": "Usability evaluation method; no personality"}
+{"record_id": "R14266", "suggestion": "exclude", "reason": "E3", "note": "Entrepreneurs vs non-entrepreneurs"}
+{"record_id": "R14267", "suggestion": "exclude", "reason": "E2", "note": "Personality, innovativeness and life satisfaction; not about learning"}
+{"record_id": "R14269", "suggestion": "exclude", "reason": "E1", "note": "E-learning challenges in Namibia; no personality"}
+{"record_id": "R14271", "suggestion": "exclude", "reason": "E5", "note": "No abstract; opinion review on curiosity and openness"}
+{"record_id": "R14273", "suggestion": "exclude", "reason": "E1", "note": "Perspectives on ODL; no personality"}
+{"record_id": "R14274", "suggestion": "exclude", "reason": "E2", "note": "Digital detox app users; not about learning"}
+{"record_id": "R14275", "suggestion": "exclude", "reason": "E1", "note": "Continuance intention of online learning; no personality"}
+{"record_id": "R14276", "suggestion": "exclude", "reason": "E3", "note": "Lecturers' online teaching"}
+{"record_id": "R14277", "suggestion": "exclude", "reason": "E1", "note": "Teaching concept on electric mobility; no personality"}
+{"record_id": "R14278", "suggestion": "exclude", "reason": "E1", "note": "Usability preferences for Blackboard; no personality"}
+{"record_id": "R14280", "suggestion": "exclude", "reason": "E1", "note": "E-learning system quality model; no personality"}
+{"record_id": "R14281", "suggestion": "exclude", "reason": "E3", "note": "Workers' entry into self-employment"}
+{"record_id": "R14283", "suggestion": "exclude", "reason": "E3", "note": "Marine gastropods"}
+{"record_id": "R14284", "suggestion": "exclude", "reason": "E1", "note": "Academic website usability; no personality"}
+{"record_id": "R14285", "suggestion": "exclude", "reason": "E3", "note": "Teachers' perceptions"}
+{"record_id": "R14286", "suggestion": "exclude", "reason": "E1", "note": "UTAUT distance learning adoption; no personality"}
+{"record_id": "R14287", "suggestion": "exclude", "reason": "E2", "note": "Mobile banking UX; not about learning"}
+{"record_id": "R14288", "suggestion": "exclude", "reason": "E1", "note": "Perceived usability in adaptive e-learning; no personality"}
+{"record_id": "R14289", "suggestion": "exclude", "reason": "E3", "note": "Logistics couriers"}
+{"record_id": "R14291", "suggestion": "exclude", "reason": "E1", "note": "Attitudinal readiness and well-being in cloud e-learning; no personality"}
+{"record_id": "R14293", "suggestion": "exclude", "reason": "E5", "note": "Qualitative study of e-learning challenges"}
+{"record_id": "R14294", "suggestion": "exclude", "reason": "E4", "note": "Conscientiousness and well-being; no learning outcome"}
+{"record_id": "R14295", "suggestion": "exclude", "reason": "E3", "note": "IT professionals"}
+{"record_id": "R14296", "suggestion": "exclude", "reason": "E2", "note": "No abstract; health information privacy concern; not about learning"}
+{"record_id": "R14297", "suggestion": "exclude", "reason": "E1", "note": "Online learning policy implementation; no personality"}
+{"record_id": "R14298", "suggestion": "exclude", "reason": "E1", "note": "E-learning knowledge sharing and satisfaction; no personality"}
+{"record_id": "R14299", "suggestion": "exclude", "reason": "E1", "note": "E-learning software usability; no personality"}
+{"record_id": "R14300", "suggestion": "exclude", "reason": "E1", "note": "Autonomous learning behaviours and performance; no personality"}
+{"record_id": "R14301", "suggestion": "exclude", "reason": "E1", "note": "Attitudes to distance learning in Greece; no personality"}
+{"record_id": "R14302", "suggestion": "exclude", "reason": "E2", "note": "School uniform customization design; not about learning"}
+{"record_id": "R14304", "suggestion": "exclude", "reason": "E6", "note": "Title and abstract in Portuguese"}
+{"record_id": "R14310", "suggestion": "exclude", "reason": "E2", "note": "No abstract; personality and Facebook use; not about learning"}
+{"record_id": "R14311", "suggestion": "exclude", "reason": "E5", "note": "Handbook"}
+{"record_id": "R14312", "suggestion": "exclude", "reason": "E2", "note": "No abstract; Big Five and Facebook usage; not about learning"}
+{"record_id": "R14313", "suggestion": "exclude", "reason": "E2", "note": "No abstract; personality and mobile phone use; not about learning"}
+{"record_id": "R14314", "suggestion": "exclude", "reason": "E1", "note": "Perceptions before and after transition online; no personality"}
+{"record_id": "R14323", "suggestion": "exclude", "reason": "E1", "note": "Survey of student perceptions of remote teaching; no personality"}
+{"record_id": "R14324", "suggestion": "exclude", "reason": "E4", "note": "No abstract; students' cell phone use, personality and leisure; no learning outcome"}
+{"record_id": "R14331", "suggestion": "exclude", "reason": "E2", "note": "No abstract; personality and social media use; not about learning"}
+{"record_id": "R14340", "suggestion": "exclude", "reason": "E2", "note": "No abstract; personality and susceptibility to distraction; not about learning"}
+{"record_id": "R14342", "suggestion": "exclude", "reason": "E2", "note": "Personality and social media use, national sample; not about learning"}
+{"record_id": "R14343", "suggestion": "exclude", "reason": "E2", "note": "No abstract; neuroticism and attentional performance; not about learning"}
+{"record_id": "R14346", "suggestion": "exclude", "reason": "E1", "note": "Digital distraction, peer learning and performance; no personality"}
