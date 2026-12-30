@@ -1,0 +1,51 @@
+record_id,first_author,year,achievement_source,measure_as_extracted
+R00007,Tokiwa,2025,a_recorded,"average first-attempt correct answer rate on the platform's confirmation tests, all subjects"
+R00019,Eckley,2023,c_self_rated,"self-reported expectation of the highest grade attainable in the remaining online courses during the COVID-19 pandemic, rated as a grade percentage (50% or lower to 85% or higher) and converted to a scale score"
+R00025,Yu,2021,a_recorded,"platform composite learning-outcome score out of 100: assignments 20%, sign-in 5%, audio/video watching progress 20%, chapter learning times 10%, discussions 10%, tests 35%"
+R00034,Siddiquei,2018,b_self_reported_grade,"self-reported GPA of the last semester, from the demographic sheet"
+R00035,Alkis,2018,a_recorded,average grade computed from midterm and final exam scores and assignments (0-100)
+R00036,Bahcekapili,2020,a_recorded,"institutional grade point average, 0-4, for the first semester, obtained from the universities' distance learning centres"
+R00042,Code,2021,a_recorded,"Final percent grade in the course (M = 80.22, SD = 12.4)"
+R00049,Arispe,2012,a_recorded,final course grade in percent
+R00052,Dry,2018,a_recorded,"end-of-semester exam, 60 multiple-choice questions, 55% of final grade, scored as a percentage"
+R00065,Nakayama,2007,a_recorded,"online test scores (OTS), mostly multiple-choice module tests taken through the course's online system, retakes allowed; counted towards the final grade"
+R00105,Logan,2017,a_recorded,"sum of points earned on four timed multiple-choice exams scored automatically by the online course system, 60 minutes each, randomly generated items (mean 574.58, SD 35.23)"
+R00487,Liu,2020,c_self_rated,perceived learning outcome items based on Entwistle and Waterston (1988)
+R00530,Le,2018,a_recorded,"average grade across four mTuner quizzes and one peerScholar writing assignment, obtained from the instructor"
+R00545,Abe,2020,a_recorded,"average of eight timed online quizzes (22-35 items each, M = 28), converted to percentage scores"
+R00663,Zhou,2023,c_self_rated,"11-item core task performance scale adapted from Tsui et al., self-rated"
+R00665,Burton,2006,d_not_stated,"first-year grade point average, the mean grade over 1 to 4 first-year courses, on a 3 (fail) to 7 (high distinction) scale"
+R00852,Daud,2025,b_self_reported_grade,self-documented cumulative GPA for semesters 1 and 2 (means 3.54 and 3.55)
+R01125,Gonzalez-Brignardello,2024,a_recorded,"GPA from the university student database: sum(subject grade x credits) / number of subjects enrolled, first or second quarter"
+R01144,Vasileva-Stojanovska,2015,a_recorded,"Teacher-assigned grade from 1 to 5 at the end of the semester (1 lowest, 5 highest)"
+R01274,Marin,2021,a_recorded,"Centered course total grade (M = 0, SD = 9.47, min -34.3, max 15.6), half from exams and half from assignments/quizzes/in-class activities"
+R01284,Syed Abdul Mutalib,2023,c_self_rated,"11-item self-report Academic Outcomes scale (Martin et al., 2013), five-point Likert"
+R01721,Ogidan,2012,a_recorded,"Academic Achievement Measure (AAM): grade point average over the overall course scores of two consecutive semesters, from the university registry"
+R02051,Theobald,2021,a_recorded,"40-item single-choice computer-based final exam, 0-40 points"
+R02288,Kim,2015,a_recorded,instructor rating of speech performance (speech rating / speaking grade)
+R03790,Ayalon,2023,c_self_rated,"Single self-rating of academic achievements during the pandemic in 2020, 1 (low) to 3 (high)"
+R05720,Yildiz Durak,2022,a_recorded,course average computed by the University Information Management System from one midterm (40%) and one final exam (60%)
+R05724,Kaspar,2024,c_self_rated,"author-developed 4-item perceived online course performance (own evaluation, instructor feedback, peer feedback, and self-rated exam grades); German grade scale inverted so that higher = better"
+R05874,Shiell,2021,b_self_reported_grade,"self-reported final percentage grade in Psychology 1010a (M = 76.28, SD = 10.16); official records could not be obtained"
+R05949,Quigley,2022,c_self_rated,"Online Student Engagement Scale (Dixson 2015), 'Performance' subscale, 2 items ('doing well on the tests', 'getting a good grade'), 5-point"
+R05973,Rodrigues,2024,b_self_reported_grade,"self-reported grades for all numerically graded examinations of the winter semester 2020/21 (up to seven entries), averaged; German scale 1 (best) to 6 (worst), empirical range 1-5, M = 2.012, SD = 0.762"
+R06217,Schniederjans,2005,a_recorded,"sum of four exams, 25 points each, total score out of 100"
+R06233,Li,2023,c_self_rated,"perceived learning scale, 9 items assessing perceived cognitive, affective and psychomotor learning (Rovai, Wighting, Baker & Grooms, 2009), 5-point scale"
+R06257,Tavitiyaman,2022,c_self_rated,"5-item self-reported student performance scale (Edens, 2011), 5-point Likert"
+R06275,Park,2022,a_recorded,"final course grade, percentage (M=89.30, SD=7.30)"
+R06745,Besser,2020,c_self_rated,"single self-report item 'Meeting my standards and expectations', rated for synchronous online learning on a 1-7 scale"
+R06852,Rivers,2021,a_recorded,"scaled standardised end-of-course grade, the official university record, agreed by three instructors across tasks, activities and discussions"
+R06854,Tavitiyaman,2021,c_self_rated,"perceived online learning, 3 items adopted from Marks et al. (2005), 5-point Likert"
+R06897,Kartal,2021,c_self_rated,"Perceived Learning Scale, 9 items measuring cognitive, affective and psychomotor learning (Rovai, Wighting, Baker & Grooms, 2009; Turkish adaptation Albayrak, Gungoren & Horzum, 2014), 7-point"
+R07081,Nakayama,2019,a_recorded,final exam score (FE)
+R07273,Zhao,2026,a_recorded,"50-item fall-management knowledge test (43 single-answer and 7 multiple-answer MCQs), maximum 100 points"
+R07555,Bourrouk,2021,b_self_reported_grade,"English language final grades (0-20 scale) for three semesters, reported by students in the Google Forms questionnaire (3 items)"
+R08191,Petska,2006,a_recorded,"final letter grade in the course, from total points over 11 chapter quizzes (440), 3 exams (600) and 3 writing assignments (240), coded numerically (Table 3: M 10.49, SD 3.235)"
+R08227,Chen,2016,a_recorded,final score: percentage of the 146 one-point quiz questions answered correctly at the end of the course (>=60% to pass)
+R08569,Tabe Bordbar,2013,d_not_stated,"semester average mark (reported M=14.35, SD=2.25, range 9-18)"
+R08573,Myronidou,2023,b_self_reported_grade,"self-reported actual GPA (M=6.77, SD=0.872, Greek 0-10 scale)"
+R08583,Dirzyte,2023,a_recorded,"20-item multiple-choice Python knowledge test (variables, loops, conditionals, functions, general Python), first of three administrations; M=9.278, SD=3.58"
+R08635,Abouzeid,2021,a_recorded,"Total score in the five-week Foundation II module, assessed by a summative exam at the end"
+R08643,Maltsev,2021,a_recorded,score for the online course on the university's 100-point point-rating scale
+R14643,Burton,2010,d_not_stated,"first-year GPA (GPAY1), 7-point scale: Fail 1.5, Pass 4, Credit 5, Distinction 6, High Distinction 7"
+A-15,Elvers,2003,pending,"no trait-achievement correlation reported; r = .41 (C) and -.38 (N) are with a procrastination measure (p. 161)"
